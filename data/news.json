@@ -1,0 +1,164 @@
+{
+ "rows": [
+  {
+   "data": "2026-12-14",
+   "ticker": "MU",
+   "spolka": "Micron",
+   "tytul": "Wyniki Microna 17 grudnia",
+   "streszczenie": "Spółka prognozuje przychody ok. 61,5 mld USD (±1,5 mld) za kwartał. Kurs jest wciąż ok. 40% poniżej czerwcowego szczytu.",
+   "zrodlo": "fourweekmba.com",
+   "url": "https://fourweekmba.com/ai-micron-is-up-158-into-its-dec-17-results-it-guided-61-5b/",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Nvidia blisko tegorocznego dołka",
+   "streszczenie": "10 grudnia kurs zamknął się ok. 125,6 USD, zaledwie 4 centy nad minimum z listopada. Od październikowego rekordu akcje straciły blisko połowę wartości.",
+   "zrodlo": "fourweekmba.com",
+   "url": "https://fourweekmba.com/ai-nvidia-closes-4-cents-off-its-2026-low-5-worst-days-1-8t/",
+   "wydzwiek": "negatywna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "ASML",
+   "spolka": "ASML",
+   "tytul": "ASML w górę o ponad 4%",
+   "streszczenie": "Inwestorzy kupowali akcje w oczekiwaniu na wydatki na produkcję chipów w USA, Europie i Azji.",
+   "zrodlo": "tradingkey.com",
+   "url": "https://www.tradingkey.com/news/market-movers/262346095-market-movers-asml-20261211",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-12-10",
+   "ticker": "SNDK",
+   "spolka": "SanDisk",
+   "tytul": "SanDisk ostrożniej o popycie konsumenckim",
+   "streszczenie": "Zarząd złagodził oczekiwania co do popytu w segmencie konsumenckim, kurs kontynuował spadki po sesji.",
+   "zrodlo": "stocktwits.com",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sndk-stock-extends-slide-overnight-san-disk-s-consumer-demand-outlook-turns-cautious-ceo-says-growth-has-turned-around/cN5FtkZR9U0",
+   "wydzwiek": "negatywna"
+  },
+  {
+   "data": "2026-12-10",
+   "ticker": "ASML",
+   "spolka": "ASML",
+   "tytul": "ASML aktualizuje prognozę sprzedaży",
+   "streszczenie": "Spółka szacuje sprzedaż netto w IV kwartale na ok. 17 mld USD.",
+   "zrodlo": "akm.ru",
+   "url": "https://www.akm.ru/eng/news/asml-updated-its-forecast-of-net-sales-to-17-billion-in-the-fourth-quarter/",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-12-09",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Zamieszanie we władzach Nvidii",
+   "streszczenie": "Jensen Huang został odwołany i po 11 dniach przywrócony na stanowisko CEO, co wywołało dużą zmienność na rynku spółek AI.",
+   "zrodlo": "stocktwits.com",
+   "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7",
+   "wydzwiek": "negatywna"
+  },
+  {
+   "data": "2026-12-09",
+   "ticker": "AVGO",
+   "spolka": "Broadcom",
+   "tytul": "Broadcom bije prognozy, podnosi dywidendę",
+   "streszczenie": "Przychody w IV kwartale wzrosły o 97% r/r do 35,4 mld USD. Dywidenda rośnie o 11% do 0,72 USD, a zarząd zatwierdził skup akcji do 20 mld USD.",
+   "zrodlo": "cryptobriefing.com",
+   "url": "https://cryptobriefing.com/broadcom-beats-estimates-q4-fiscal-2026/",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-12-09",
+   "ticker": "AVGO",
+   "spolka": "Broadcom",
+   "tytul": "Słabsze nastroje mimo dobrych wyników",
+   "streszczenie": "Analitycy zwracają uwagę na spadające marże i rosnące zaangażowanie w finansowanie klientów. Kurs jest ponad 1/3 poniżej czerwcowego szczytu.",
+   "zrodlo": "finviz.com",
+   "url": "https://finviz.com/news/432037/broadcom-beats-and-lifts-its-fy27-ai-target-to-125-billion-but-margin-erosion-and-ballooning-financing-exposure-complicate-the-story",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-05",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Możliwe opóźnienie raportu kwartalnego",
+   "streszczenie": "Według Semafora Nvidia może opóźnić złożenie raportu 10-Q; powód nie jest znany. Kancelarie prawne zbierają inwestorów do pozwów.",
+   "zrodlo": "newsquawk.com",
+   "url": "https://www.newsquawk.com/headlines/asml-asml-na-ceo-says-will-be-able-this-year-to-ship-about-65-low-na-euv-machines-exp-67-via-earnings-call",
+   "wydzwiek": "negatywna"
+  },
+  {
+   "data": "2026-12-04",
+   "ticker": "ANT",
+   "spolka": "Anthropic",
+   "tytul": "Anthropic wyraźnie powyżej ceny z IPO",
+   "streszczenie": "Spółka zadebiutowała na Nasdaq 19 listopada przy cenie 83 USD. Średnia cena docelowa analityków to ok. 131 USD.",
+   "zrodlo": "247wallst.com",
+   "url": "https://247wallst.com/companies/ant/",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-12-03",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Huang przesłuchiwany w Kongresie",
+   "streszczenie": "Prezes Nvidii odpowiadał przed Kongresem w sprawie eksportu zaawansowanych chipów do Chin, co zwiększa niepewność regulacyjną.",
+   "zrodlo": "heygotrade.com",
+   "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-4-2026/",
+   "wydzwiek": "negatywna"
+  },
+  {
+   "data": "2026-12-03",
+   "ticker": "SNDK",
+   "spolka": "SanDisk",
+   "tytul": "Odbicie o 12% w jeden dzień",
+   "streszczenie": "Akcje wzrosły o ponad 12%, gdy analitycy odpierali obawy o ceny pamięci NAND. Od czerwcowego szczytu kurs wciąż jest ok. 2/3 niżej (po splicie 8:1 z 20 listopada).",
+   "zrodlo": "journalarta.com",
+   "url": "https://journalarta.com/en/2026/12/04/sandisk-surges-to-101-12-with-the-next-test-at-122-21/",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-11-23",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Przychody Asbisu mocno w górę",
+   "streszczenie": "Spółka raportuje skokowy wzrost przychodów w październiku dzięki popytowi na serwery i sprzęt pod AI.",
+   "zrodlo": "bankier.pl",
+   "url": "https://www.bankier.pl/gielda/notowania/akcje/ASBIS/wiadomosci",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-11-04",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Zaliczka na dywidendę 0,35 USD",
+   "streszczenie": "Rada dyrektorów zdecydowała o wypłacie zaliczki na poczet dywidendy za 2026 rok.",
+   "zrodlo": "bankier.pl",
+   "url": "https://www.bankier.pl/gielda/notowania/akcje/ASBIS/wiadomosci",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-08-05",
+   "ticker": "SNT",
+   "spolka": "Synektik",
+   "tytul": "Rekordowy kwartał Synektika",
+   "streszczenie": "EBITDA z działalności kontynuowanej wzrosła o 72% r/r do 71,5 mln zł.",
+   "zrodlo": "bankier.pl",
+   "url": "https://www.bankier.pl/gielda/notowania/akcje/SYNEKTIK/wiadomosci",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-07-22",
+   "ticker": "DIG",
+   "spolka": "Digital Network",
+   "tytul": "Przychody DN prawie potrojone",
+   "streszczenie": "Spółka szacuje przychody za II kwartał na 60,9 mln zł, o 198% więcej rok do roku, po przejęciu Braughman Group.",
+   "zrodlo": "strefainwestorow.pl",
+   "url": "https://strefainwestorow.pl/notowania/spolki/PL4FNMD00013/wykres",
+   "wydzwiek": "pozytywna"
+  }
+ ]
+}

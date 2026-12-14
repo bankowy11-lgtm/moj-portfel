@@ -1,0 +1,33 @@
+name: Aktualizacja kursów
+on:
+  schedule:
+    - cron: "23 5 * * 2-6"   # rano (ok. 6:23 w Polsce) – zamknięcia z poprzedniego dnia
+    - cron: "47 16 * * 1-5"  # po sesji na GPW (ok. 17:47)
+    - cron: "37 21 * * 1-5"  # po sesji w USA (ok. 22:37)
+  workflow_dispatch:
+  push:
+    paths: ["data/portfel.json", "scripts/**", ".github/workflows/**"]
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q yfinance pandas
+      - run: python scripts/update.py
+      - name: Commit
+        run: |
+          git config user.name "portfel-bot"
+          git config user.email "portfel-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Aktualizacja danych $(date -u +%F\ %H:%M)"
+          git pull --rebase
+          git push

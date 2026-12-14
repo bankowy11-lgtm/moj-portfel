@@ -1,0 +1,163 @@
+{
+ "aktualizacja": "2026-12-14T20:01:00+01:00",
+ "rows": [
+  {
+   "ticker": "ANT",
+   "nazwa": "Anthropic",
+   "cena": 127.5384,
+   "waluta": "USD",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "ANT"
+  },
+  {
+   "ticker": "GOEV",
+   "nazwa": "Canoo",
+   "cena": 3.0495,
+   "waluta": "USD",
+   "zmiana_1d_pct": null,
+   "uwagi": "Notowania zawieszone, spółka w upadłości (tylko sprzedaż)",
+   "yahoo": ""
+  },
+  {
+   "ticker": "PEO",
+   "nazwa": "Pekao",
+   "cena": 241.6001,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "PEO.WA"
+  },
+  {
+   "ticker": "ASML",
+   "nazwa": "ASML",
+   "cena": 1210.9196,
+   "waluta": "EUR",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "ASML.AS"
+  },
+  {
+   "ticker": "ASB",
+   "nazwa": "Asbis",
+   "cena": 147.4,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "ASB.WA"
+  },
+  {
+   "ticker": "AVGO",
+   "nazwa": "Broadcom",
+   "cena": 353.3475,
+   "waluta": "USD",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "AVGO"
+  },
+  {
+   "ticker": "DIA",
+   "nazwa": "Diagnostyka",
+   "cena": 146.6,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "DIA.WA"
+  },
+  {
+   "ticker": "DIG",
+   "nazwa": "Digital Network",
+   "cena": 300.4,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "DIG.WA"
+  },
+  {
+   "ticker": "MU",
+   "nazwa": "Micron",
+   "cena": 775.1753,
+   "waluta": "USD",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "MU"
+  },
+  {
+   "ticker": "NVDA",
+   "nazwa": "Nvidia",
+   "cena": 126.1048,
+   "waluta": "USD",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "NVDA"
+  },
+  {
+   "ticker": "PFC",
+   "nazwa": "Petrofac",
+   "cena": 0.0862,
+   "waluta": "GBP",
+   "zmiana_1d_pct": null,
+   "uwagi": "Spółka w restrukturyzacji, kurs bez zmian",
+   "yahoo": "PFC.L"
+  },
+  {
+   "ticker": "SNDK",
+   "nazwa": "SanDisk",
+   "cena": 89.5192,
+   "waluta": "USD",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "SNDK"
+  },
+  {
+   "ticker": "S2B",
+   "nazwa": "Syn2bio",
+   "cena": 51.5199,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "S2B.WA"
+  },
+  {
+   "ticker": "SNT",
+   "nazwa": "Synektik",
+   "cena": 312.2,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "",
+   "yahoo": "SNT.WA"
+  },
+  {
+   "ticker": "CASH",
+   "nazwa": "Gotówka",
+   "cena": 1.0,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": ""
+  },
+  {
+   "ticker": "USDPLN",
+   "nazwa": "Kurs USD/PLN",
+   "cena": 4.138,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "kurs przybliżony"
+  },
+  {
+   "ticker": "EURPLN",
+   "nazwa": "Kurs EUR/PLN",
+   "cena": 4.48,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "kurs przybliżony"
+  },
+  {
+   "ticker": "GBPPLN",
+   "nazwa": "Kurs GBP/PLN",
+   "cena": 5.6,
+   "waluta": "PLN",
+   "zmiana_1d_pct": null,
+   "uwagi": "kurs przybliżony"
+  }
+ ]
+}
