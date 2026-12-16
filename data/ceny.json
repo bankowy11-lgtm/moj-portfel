@@ -1,13 +1,13 @@
 {
- "aktualizacja": "2026-12-16T02:19+01:00",
+ "aktualizacja": "2026-12-16T08:48+01:00",
  "rows": [
   {
    "ticker": "ANT",
    "nazwa": "Anthropic",
    "cena": 123.21,
    "waluta": "USD",
-   "zmiana_1d_pct": 1.29,
-   "uwagi": "",
+   "zmiana_1d_pct": null,
+   "uwagi": "kurs nieaktualny",
    "yahoo": "ANT",
    "data_kursu": "2026-12-14"
   },

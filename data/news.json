@@ -1,6 +1,16 @@
 {
  "rows": [
   {
+   "data": "2026-12-16",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Asbis, Orlen, Polimex Mostostal, PZU, PKO BP, Benefit. Analitycy z nowymi prognozami. Ważne poziomy i ceny docelowe",
+   "streszczenie": "",
+   "zrodlo": "Comparic.pl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX19DMFBXeXBkakZjckVKNDZJTV93ci04SDZYdmFrUDlNYnNJb09TS2FvRDFzRVBYNkRqSHNXSGtkbGtKWTFTNTJnZjBYNjZzSmkzN3J3ZVQyY2JmZkhOOEtqdmdqd3ctSDlZaTFadXJBdmhhY0FWa2FhX0xDOXlZYVpleEkwdkJxRS1zTnktdzhBdjFRMDlEczIzWWhXYWRUX0dpdkZmU1RvdkhyQ3pXWHo1R0x4NTA5Ty0zMVcwZXpSUEJNZmRoVg?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-15",
    "ticker": "ANT",
    "spolka": "Anthropic",
@@ -29,6 +39,36 @@
    "zrodlo": "FXMAG",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdkMzMnF4Y1FWaV9zRktYT011T1l2TU9FRlpuLW9BSnZOeEswY0o0T2JBcThtVHp4aFRFSFZXRWFCaGV0Z0oxY1FMT3U5d1M4YllnVzJubExCQUdqQ2hKMVo3LU8zWjhqSGFfa250UDRQZ05Mei1Bd0xvazQwZnF4QkhzYU12Y1FzQmN3a0hONkl4UG1DX21CR3ppUUhZRUZfV04teHV3YVREUWpq?oc=5",
    "wydzwiek": "negatywna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "Akcje banków idą mocno w dół na GPW. Najmocniej traci PKO BP",
+   "streszczenie": "",
+   "zrodlo": "XYZ",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0Zia3dQbmpINU5VQllFNnNGUjBLRndOZXlrd2RjMzlvU1FNZl9IdFN6amp1T2FSZXhFRW9zb1ZMMWU0NzFlRGFVX1Njd3J3d25ERFc5ZVBKZUpTZFhEd1BWVV9rMnpQeWtKMXlOOV83MW5IYVBiSVd2M0FIR2c5Rkc3ck9MRktPWEJhanZaUmVVSFNo?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "OKI w Pekao. Lokata z funduszem i lokata rentierska",
+   "streszczenie": "",
+   "zrodlo": "Analizy.pl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUVRYnNZY0ZqQmpNWEMwRGNaYXVreGxLMnVOOVNjeVB5Y3lYX0dUWU00Z1c2MlBiSWNQbGRZMWx5aVFabmNyQUdWWnl3YngtVnJtcFlMU0VQNE5BbS1Td2dmSHFLU3dOTXVsWUR5Y1BtT2lqTlljcUR2ZTNRRHdoaEpNekxoWHpnWTVRQ1FlUW83TXp4?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "DIA",
+   "spolka": "Diagnostyka",
+   "tytul": "Trwa badanie kliniczne testu na raka trzustki z próbek moczu. Rewolucja w diagnostyce",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZENoT294RkNyelowc3FwUWIzNnh2SnRHRjdTSVVuaUVDNmFaMzI4NVhFeW9MZThWQWx0M2pPaFBpSHRvbkI1YklBNzRoa0pYYklOdHRtd2lKQzBiQjRfQVNlRDc5Zzd5VkxDMk1tR0EwWmFybTJUQ3o0NnE2OVZYamE1eEFFWWtMVlpxT1N2aGRreVU2OXRCWGh0SlhHVXJweTUzd2hxRjBqS1hMVDNZ?oc=5",
+   "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-14",
@@ -91,6 +131,36 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-14",
+   "ticker": "ANT",
+   "spolka": "Anthropic",
+   "tytul": "Akcje Anthropic o krok od rekordu. Analitycy mówią „kupuj”, ale jutro wszystko może się zmienić",
+   "streszczenie": "",
+   "zrodlo": "CrypS.pl",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DZy0yOXYtSS02LTRUSmZiVGZtRGRoR1o5cjNCazdaaFdaRkp1Q1I2S1QxNGMzWXpuY1hXR0ZudENWU0trM0hJQlY2OUVlY0I4enhkVVJHSnc5YW1TN05tdw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-14",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "WIG20 odrabia straty! Budimex zyskuje ponad 5%, Dino i Kęty mocno w górę, a mBank liderem spadków",
+   "streszczenie": "",
+   "zrodlo": "Inwestycje.pl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFBpMVR5b0RuQnBBdGZYVEMtLXA0dkhyalh0SUtkSjRuOFRnRGg5R3ZjQkxzWFN4b2c4cWJZeXA4bnJtWE9GVEIyaUtnZUx0cFB1QWVnRFI1RDdmY043SFJ0S3hWZEtWX092bktVMUZJSzhENU83WTFYVlRJV29FYUZQaDd6cjdxRFJOWlYzdE95eE85MWoxNEN5OG1YeDZJNFczcWpDVEdZZ0FUWENBbVMxZkMtRm1MbnM2MEVCRU4?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-14",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Benefit wchodzi do WIG20. Zmiany w portfelach warszawskich indeksów",
+   "streszczenie": "",
+   "zrodlo": "Inwestycje.pl",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSEgybDNSWGp5dFZJUE1vWGY4WVFNTkQwb3FIaVB1ME5BTE1iZUpPcFZXR29nTGVnN0NkOURoUjAwUnBYQ1BUTDZGdjJfNnZ2NXNxN0xYT0V4NmZLZEJqd3Y0TlhfUUhLbUJfRi05Ry1ocVpKM3kwSTFTc3g1cmxQTEZXSjB1elhXWnRVbEo4WHM5RDZJWWkwNXk0QzY?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-13",
    "ticker": "DIG",
    "spolka": "Digital Network",
@@ -98,6 +168,26 @@
    "streszczenie": "Niemiecka grupa Bauer Media zapowiada przejęcia w trzech segmentach polskiego rynku mediów, w tym reklamy zewnętrznej. Może to zaostrzyć konkurencję lub ożywić transakcje w branży Digital Network.",
    "zrodlo": "Parkiet.com",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNklYbHYycENfNGx6MmF6T2tlSE85MlpvLUpwSUtQV28wVUM3MnM1RXR1VHpKdEsxN2ZRVERZaXVSRU9sQ1VYRVFHNVY3NjBqZ0J2QkFiQVRtTk4wUUpLZGF5N3laNGxnSUpxOTlXVWlaOUpTdkRmbUQ1UTF1NWhpNXBqWmZJUW42UF9meV9SeUlXb1BFV2lRNE1yUQ?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-13",
+   "ticker": "DIA",
+   "spolka": "Diagnostyka",
+   "tytul": "To może być zagrożenie dla bitcoina i banków. Firmy już szykują się na rewolucję",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHRtSkpYQjJsd3JlY2JLMFZRUjZZYWdPODhvTGhFVGlZQkFUSGFiVkpQUjJyeU5JQUR0RGtZcVlKejZ4Sl9JbHZZSnEtODlPUWdkT0pvaG10cnB3YnltMVJqel9qMkZpZmd6eEtDaXdaLW5YSmFWaHc2WjlTNEFmVXJJRFN4WU5lWFBOSlR5aGk4bFlBT0tHa21vTVNIX05GRUpraW9kLTBOTmk3eE1SSU54RW5lRzdXWFptUW5qSHlkd1k?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-13",
+   "ticker": "S2B",
+   "spolka": "Syn2bio",
+   "tytul": "Spółki na GPW, na które warto zwrócić uwagę w dniach 14–20 grudnia",
+   "streszczenie": "",
+   "zrodlo": "XTB.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVUxSUY3aGI5NmJnQXk0NENJVGlpRDB3SXZMTUVtYnozb1dEMlNOX2VRQWRmSUdoRTZFUWp0U2pBZEhiX3hodDB5aU42R1pBNVdyUzlMZjd3aDRoSXhvXzExUU5STmNuTHhnVmdqVHVDbzI4VENvS2VQc2g5QmJNLU9Qd0k0Wl9VYWFsSVlZbVpqNnJUcUNHRG5vSTdRak1TbDl6Uld5VS1idUZEMHlqY290VnpadHlSazBaaHd3N08?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -261,6 +351,86 @@
    "wydzwiek": "negatywna"
   },
   {
+   "data": "2026-12-11",
+   "ticker": "ASML",
+   "spolka": "ASML",
+   "tytul": "ASML Holding NV – akcje, notowania i kurs ASML.NL",
+   "streszczenie": "",
+   "zrodlo": "XTB.com",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMHEteVgtX3RNUG9ySm9jdzBCUndMeV9xMkE2UnBKOWNZNW9taWFlRkNxREpPT1drbGlSNUFoNUFYM2VnS3h6Ym9YWWo?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "AVGO",
+   "spolka": "Broadcom",
+   "tytul": "Broadcom: akcje, notowania i kurs AVGO.US",
+   "streszczenie": "",
+   "zrodlo": "XTB.com",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fejhiQ0d5QmozVXRsaDNYVnFHOUItYlhxdGVNREJiSmhwTjlKVUhoNC15a2x3UW5pdFFodkRsNENKclh0Q19DWmdZRzJvZU9CNGc?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "DIG",
+   "spolka": "Digital Network",
+   "tytul": "Dariusz Stokowski",
+   "streszczenie": "",
+   "zrodlo": "wnp.pl",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VcnRyMlFlRWdsdjM2WDRGZko0RGZlby1OYU1LN3FweHpzOWtUR3ZUNnBCWFhLRDNlRm4tekhwZmpPUlRPcFd2WHpjbU04OWVUbkFCRTFnOElSc1I3SG5WaGF2aDgtT2J2S3JF?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "DIG",
+   "spolka": "Digital Network",
+   "tytul": "Digital Network: akcje, notowania i kurs DIG.PL",
+   "streszczenie": "",
+   "zrodlo": "XTB.com",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15eUw3UkxnLXpoa2NQWEZ0VnJOZnFzTGlWQWtHT0I5dmZIQTl1OTg1R3JRY1FZSXBRdDdtS1RSNUVRc29TZmhWSFJ1aU1oc3hSNGZNbG1Gcw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Nvidia – akcje, kurs i notowania NVDA.US",
+   "streszczenie": "",
+   "zrodlo": "XTB.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwczVBMGRpYlRjZWgxc1luaHpBUlhqZFFvSy1Kby14amhwMHQ2S0tVbWxHS3kxempHUkRqNWhPNFNMRUVXdVRSWnJzcmw1bWc?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "SNDK",
+   "spolka": "SanDisk",
+   "tytul": "Akcje Kioxia spadają przez ryzyka AI: kupić korektę czy czekać dalszych spadków?",
+   "streszczenie": "",
+   "zrodlo": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwbjcxMGVtM195NGtlYWxCTUFLUm1fV3lFd3QxT1cwQ0xKZkdtNnFlVUY0WTlJak9NY0lXQTVkVEphQ2RScHJFM3k1akpVRWVtYjJHcTA2ZlE4VW1hNG9fSWRRWl85OUE?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "S2B",
+   "spolka": "Syn2bio",
+   "tytul": "Syn2bio (S2B) - Notowania - kurs i sesje",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvdThLaWRXeFBGdVJlWG9WYkJZWUx2a2xRT0VYN0hiaXViMTRleGFzeDNMWnhsWEQ2ajVGWVd3TUtUN21OejVMU0JOUDRObFRLOWpIemFRLVZDY1VKTDdsSG1aUVg?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "S2B",
+   "spolka": "Syn2bio",
+   "tytul": "S2B (+1.02%) - Syn2bio SA",
+   "streszczenie": "",
+   "zrodlo": "Stooq",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhUkJERzR3NDI2NkdWdGJRTHZhUHlrLVJRWVltVC1BdFJDVkJucUtEQTJpWTczTWZLWEtkM3EzYV9mMW43UUZ6YmhuQ2I?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-10",
    "ticker": "SNDK",
    "spolka": "SanDisk",
@@ -369,6 +539,26 @@
    "zrodlo": "finviz.com",
    "url": "https://finviz.com/news/432103/nvidia-shares-trade-near-flat-as-delayed-quarterly-filing-discloses-potential-export-control-fines-and-financing-risks",
    "wydzwiek": "negatywna"
+  },
+  {
+   "data": "2026-12-10",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Orlen, KGHM, CD Projekt i 50 innych wykresów. Analiza techniczna akcji z GPW odc. 128",
+   "streszczenie": "",
+   "zrodlo": "pb.pl",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHlKbHpMRzZDcEZyLTJOSS1lYkNzQ0lONmJMYXR3eEdiMjRTUDZaSVhNSHA5aFNTNWVKX1U1R3g2NWlFTGNDczdfZjljRjYwTkc3WmpRanM3X2JFOThPSjFxOS0zSm5GZC1DV2laZnJrc0ZYVXpweWN6eUFWTFVlT1FaX3cyTjJFdTRiYnZqWHZUTXlzeFJCcjVYZTk1X0NranJESm5fOEVDWVk?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-10",
+   "ticker": "SNDK",
+   "spolka": "SanDisk",
+   "tytul": "Wyraźne spadki na Wall Street. AI ciągnie indeksy w dół, Nvidia tanieje",
+   "streszczenie": "",
+   "zrodlo": "pb.pl",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFFiTW5mcUt6WWpHeFhFc2J2OEVseEhYTDRLUEFoTmhGWDNrR0RqSjNkLWF1ZHc2WUNyLV9zWTllalZkSUNwVXJrZ1p0b3JmTUlSZWtrZWN1RFlsTTA0cWF3UVlWa3NqVE54Zk1EWFJWb3lxdnVJMzZQRmJOekVIVE0zQll0QnloTVhTWmM0NGJDQzRPVkU2WWc3cw?oc=5",
+   "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-09",
