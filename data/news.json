@@ -1,6 +1,56 @@
 {
  "rows": [
   {
+   "data": "2026-12-15",
+   "ticker": "ANT",
+   "spolka": "Anthropic",
+   "tytul": "Dlaczego akcje Anthropic rosną?",
+   "streszczenie": "",
+   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlk4T3h3ME5fa0VhYWhDcnQ2cXd3XzZGUXpFTFo3anR0RVpnX045M2xhTmowSEN0S25hb1h2VW9aMEtwWFQ3N0o3YVJwb25zXzRJYWc2Rm5vaVFUZEtORWxYUy1LVXdiMEhrbU9tQ0ZxZFNDaTZzYk9TTzRyVXNsdzRDS05KN2tpVjJMRHEwRDF6SmsxeXc?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "Banki mocno tracą na GPW. Analitycy: przyczyny są fundamentalne",
+   "streszczenie": "",
+   "zrodlo": "pb.pl",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLU1xV3h5Mms1U29Sd2xHSmtBZjNfbG1SY0pJWGdud1BUZDI3Q1IzNnpIN0xGY1lYS1hIeEU5dEUxTU83dFpMR0tqRFl4d21rLU5fSFBUb0JiRkNDekMxem9xT1d2OEFadERhN0RteEFrOWYtdGpRc2thRThrdlVNdlBrNTY?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "Akcje banków idą mocno w dół na GPW. Najmocniej traci PKO BP",
+   "streszczenie": "",
+   "zrodlo": "XYZ",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0Zia3dQbmpINU5VQllFNnNGUjBLRndOZXlrd2RjMzlvU1FNZl9IdFN6amp1T2FSZXhFRW9zb1ZMMWU0NzFlRGFVX1Njd3J3d25ERFc5ZVBKZUpTZFhEd1BWVV9rMnpQeWtKMXlOOV83MW5IYVBiSVd2M0FIR2c5Rkc3ck9MRktPWEJhanZaUmVVSFNo?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "DIA",
+   "spolka": "Diagnostyka",
+   "tytul": "Trwa badanie kliniczne testu na raka trzustki z próbek moczu. Rewolucja w diagnostyce",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZENoT294RkNyelowc3FwUWIzNnh2SnRHRjdTSVVuaUVDNmFaMzI4NVhFeW9MZThWQWx0M2pPaFBpSHRvbkI1YklBNzRoa0pYYklOdHRtd2lKQzBiQjRfQVNlRDc5Zzd5VkxDMk1tR0EwWmFybTJUQ3o0NnE2OVZYamE1eEFFWWtMVlpxT1N2aGRreVU2OXRCWGh0SlhHVXJweTUzd2hxRjBqS1hMVDNZ?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Akcje Nvidia, stopy procentowe i obawy o AI. Skąd wczorajsze spadki na Wall Street?",
+   "streszczenie": "",
+   "zrodlo": "FXMAG",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdkMzMnF4Y1FWaV9zRktYT011T1l2TU9FRlpuLW9BSnZOeEswY0o0T2JBcThtVHp4aFRFSFZXRWFCaGV0Z0oxY1FMT3U5d1M4YllnVzJubExCQUdqQ2hKMVo3LU8zWjhqSGFfa250UDRQZ05Mei1Bd0xvazQwZnF4QkhzYU12Y1FzQmN3a0hONkl4UG1DX21CR3ppUUhZRUZfV04teHV3YVREUWpq?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-14",
    "ticker": "MU",
    "spolka": "Micron",
@@ -341,6 +391,26 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-11",
+   "ticker": "ANT",
+   "spolka": "Anthropic",
+   "tytul": "Anthropic podnosi ocenę ryzyka AI. Dario Amodei krytykuje liderów technologicznych",
+   "streszczenie": "",
+   "zrodlo": "pb.pl",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWnd3ejUwRG9zdDVBZ0lVcG1XSGl1UUZEV2Z3MC1JdDNKZDY1ZlFQejRiWjFZalNpbElBb1lWc3RqajhPY2F6dVp3bnRWTVhpdW5YN3R1X0tfNHM4dFlNelQ5T0RiZUl3NGVDZ2JUbFIyTzVvd0NFd3JfakhHZ0lPZkRma2YyM2tOalhJUFNhclR4akswN2g1cm1McEQ3dTFaRS1VckdMeUJrcE0?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-11",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "ASB (-7.40%) - ASBISc Enterprises PLC",
+   "streszczenie": "",
+   "zrodlo": "Stooq",
+   "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE45anE2clhWTnJvZzJnY09mYUoxZjYydE8wY1JoMEJpRXRodElubU5ZeU5sN045ZGQwc1BCeUJR?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-10",
    "ticker": "SNDK",
    "spolka": "SanDisk",
@@ -448,6 +518,16 @@
    "streszczenie": "",
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHpwZF96TVRuQ0FjaHE2V3lSTW1OQ1hMRWFHR0FrYm1wQmR6MG8zYjkzdkhORDBmQTJFY2dzUnBiMjF3dDJEcFlNcWFMNnUyTEt5c0FmUlE0YmgzaXI2NlU1Um1uOUQzVW9Qazc2X2s4LUEzWDJQbmFmRV9uN0I1M2hlSXJaN3FKVlpnYWpBTnhYcGhVQ0tNOWo3WXlIZVk?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-10",
+   "ticker": "SNDK",
+   "spolka": "SanDisk",
+   "tytul": "Wyraźne spadki na Wall Street. AI ciągnie indeksy w dół, Nvidia tanieje",
+   "streszczenie": "",
+   "zrodlo": "pb.pl",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFFiTW5mcUt6WWpHeFhFc2J2OEVseEhYTDRLUEFoTmhGWDNrR0RqSjNkLWF1ZHc2WUNyLV9zWTllalZkSUNwVXJrZ1p0b3JmTUlSZWtrZWN1RFlsTTA0cWF3UVlWa3NqVE54Zk1EWFJWb3lxdnVJMzZQRmJOekVIVE0zQll0QnloTVhTWmM0NGJDQzRPVkU2WWc3cw?oc=5",
    "wydzwiek": "neutralna"
   },
   {
