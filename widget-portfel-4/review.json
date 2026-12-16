@@ -1,0 +1,74 @@
+{
+  "small": {
+    "code": "WFT",
+    "sees": "Title 'Portfel' top left, big '129 325 zł', green 'dziś +1491' and 'wynik +8126', then after a wide gap 1 stock row 'Digital Network' with '301 zł' left and green '+2,7%' right; no time, no refresh button, no ticker.",
+    "worst": "Only 1 stock and no ticker, time or refresh button, though the request asks for them; a large empty gap sits above the stock row.",
+    "fault": "none"
+  },
+  "wide": {
+    "code": "RFH",
+    "sees": "Left column 'Mój portfel', big '129 325 zł', green 'dziś +1491' and 'wynik +8126'; top right '02:19' and a round refresh button; right column 2 stock rows 'Digital Network 301 zł +2,7%' and 'Synektik 313 zł +1,3%' with a big empty space under the left column.",
+    "worst": "Shows no tickers and no amount change, while the smaller wide-least size shows 'DIG' and '301,00 zł'; the lower left half is empty.",
+    "fault": "none"
+  },
+  "tall": {
+    "code": "VNR",
+    "sees": "'Portfel' with a refresh button top right, '129 325 zł', green 'dziś +1491', 'wynik +8126', grey 'kursy 02:19', then 5 stock rows: Digital Network 301 zł +2,7%, Synektik 313 zł +1,3%, ASML 1215 € 0,0% (white), Nvidia 124 $ -3,1% (red), Asbis 149 zł +7,1%.",
+    "worst": "Rows show no ticker and no amount change, only a rounded percent; ASML shows a neutral '0,0%' while other sizes show '-0,02%' in red.",
+    "fault": "none"
+  },
+  "large": {
+    "code": "FHM",
+    "sees": "Header 'Mój portfel' with '02:19' and a refresh button, '129 325 zł', green 'dziś +1491 zł (+1,2%)' and 'wynik +8126 zł (+6,8%)', then 5 rows with letter circles D, S, A, N, A: name, ticker, price and green/red amount and percent change (DIG, SNT, ASML, NVDA, ASB).",
+    "worst": "'wynik +8126 zł (+6,8%)' does not quite agree with the numbers: 8126 on a cost of 129 325 - 8126 gives 6,7%, unless cash is counted apart; time 02:19 is 13 hours old at 15:00.",
+    "fault": "none"
+  },
+  "small-least": {
+    "code": "CUC",
+    "sees": "'Portfel', big '129 325 zł', green 'dziś +1491' and 'wynik +8126', then 1 stock row 'Digital Network' with '301 zł' and green '+2,7%' sitting close to the bottom edge.",
+    "worst": "The bottom row '301 zł  +2,7%' sits tight to the rounded bottom corners, with no time, ticker or refresh button.",
+    "fault": "none"
+  },
+  "wide-least": {
+    "code": "MKW",
+    "sees": "'Mój portfel' with '02:19' and a refresh button, '129 325 zł', green 'dziś +1491 zł (+1,2%)' and 'wynik +8126 zł (+6,8%)', then 1 stock row 'Digital Network' / 'DIG' with '301,00 zł' and green '+2,66%' at the bottom.",
+    "worst": "Only 1 stock fits and it lacks the amount change; this shorter size shows more detail (ticker, 2 decimals) than the bigger 'wide' size.",
+    "fault": "none"
+  },
+  "wide-flat": {
+    "code": "ZMV",
+    "sees": "Top line '129 325 zł' with green 'dziś +1491' and a refresh button at the right; below it 1 stock row 'Digital Network' / 'DIG' with '301,00 zł' and green '+2,66%'.",
+    "worst": "No 'wynik' result versus cost and no time shown, though the request asks for both; only 1 stock.",
+    "fault": "none"
+  },
+  "tall-least": {
+    "code": "YPS",
+    "sees": "'Portfel' with a refresh button, '129 325 zł', green 'dziś +1491', 'wynik +8126', grey 'kursy 02:19', then 2 stock rows 'Digital Network 301 zł +2,7%' and 'Synektik 313 zł +1,3%' with a wide gap between them.",
+    "worst": "Rows have no ticker or amount change, and the gap between the 2 rows is oddly large while only 2 stocks are shown.",
+    "fault": "none"
+  },
+  "large-least": {
+    "code": "MDF",
+    "sees": "'Mój portfel' with '02:19' and a refresh button, '129 325 zł', green 'dziś +1491 zł (+1,2%)', 'wynik +8126 zł (+6,8%)', then 3 rows: Digital Network DIG 301,00 zł +2,66%, Synektik SNT 313,00 zł +1,29%, ASML ASML 1214,60 € -0,02% (red).",
+    "worst": "Rows show only the percent change, not the amount change the request asks for, and the letter circles of the full large size are gone.",
+    "fault": "none"
+  },
+  "large-high": {
+    "code": "NZK",
+    "sees": "'Mój portfel' with '02:19' and a refresh button, '129 325 zł', green 'dziś' and 'wynik' lines, then 8 rows with letter circles D, S, A, N, A, P, B, M: Digital Network, Synektik, ASML, Nvidia, Asbis, Pekao, Broadcom, Micron, each with ticker, price and green/red amount and percent.",
+    "worst": "ASML and Asbis both get the same 'A' circle so the circles do not tell them apart; 'wynik (+6,8%)' reads as 6,7% by the shown numbers.",
+    "fault": "none"
+  },
+  "small-dark": {
+    "code": "APR",
+    "sees": "On a darker background: 'Portfel', big '129 325 zł', green 'dziś +1491' and 'wynik +8126', then 1 stock row 'Digital Network' with grey '301 zł' and green '+2,7%'; no time or refresh button.",
+    "worst": "Only 1 stock without ticker, time or refresh button, and a big empty gap above the stock row.",
+    "fault": "none"
+  },
+  "large-dark": {
+    "code": "LDX",
+    "sees": "On a darker background: 'Mój portfel' with '02:19' and a refresh button, '129 325 zł', green 'dziś +1491 zł (+1,2%)' and 'wynik +8126 zł (+6,8%)', then 5 rows with circles D, S, A, N, A showing name, ticker, price and green/red amount and percent.",
+    "worst": "'wynik +8126 zł (+6,8%)' does not match the shown value, which gives 6,7%; two different stocks share the same 'A' circle.",
+    "fault": "none"
+  }
+}

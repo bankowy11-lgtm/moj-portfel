@@ -1,0 +1,26 @@
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "Mój portfel",
+ "prompt": "Widget na ekran główny Androida dla aplikacji Mój portfel: wartość portfela, zmiana dnia i wynik względem kosztu, z danych data/*.json na GitHub Pages. Change: Nie chodzi mi o zmianę tła. Tylko bardziej funkcjonalne, taki na przykład jak na załączonym obrazku (lista akcji: nazwa, ticker, kurs, zmiana kwotowa i procentowa na zielono lub czerwono, godzina i odświeżanie)",
+ "look": {
+  "level": 2,
+  "style": "Lista kursów",
+  "idea": "Wartość portfela i jak dziś idzie każda spółka",
+  "hero": "Wartość portfela w zł, pod nią dziś i wynik",
+  "archetype": "color-coded list",
+  "palette": "ciemny grafit, biały tekst, zielony wzrost, czerwony spadek",
+  "type": "default, tytuł 17, wiersze 17 i 13"
+ },
+ "hosts": [
+  "bankowy11-lgtm.github.io"
+ ],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  }
+ ]
+}
