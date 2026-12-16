@@ -1,57 +1,61 @@
 {
- "data": "2026-12-14",
- "skrot": "Portfel jest na plusie (ok. +7%), ale ok. połowa pieniędzy siedzi w 3 spółkach, a ponad 1/3 w półprzewodnikach. W tym tygodniu ważne są wyniki Microna (17 XII).",
+ "data": "2026-12-16",
+ "skrot": "Portfel jest wart ok. 129,3 tys. zł, czyli ok. 6,7% więcej niż kosztował. Prawie połowa siedzi w 3 pozycjach, a 36% w półprzewodnikach — jutro (17 XII) wyniki Microna.",
  "punkty": [
   {
    "typ": "r",
-   "tytul": "Za duża część w kilku spółkach",
-   "tekst": "Digital Network, Synektik z Syn2bio i ASML to razem ok. 48% portfela. Słaby raport jednej z nich odczujesz w całym wyniku."
+   "tytul": "Prawie połowa w trzech pozycjach",
+   "tekst": "Digital Network (ok. 20%), Synektik z Syn2bio (ok. 18%) i ASML (ok. 11%) to razem ok. 49% portfela. Gorszy raport jednej z nich mocno odbije się na całym wyniku."
   },
   {
    "typ": "r",
-   "tytul": "Sektor półprzewodników mocno w dół od szczytów",
-   "tekst": "Nvidia jest ok. 47% poniżej październikowego rekordu, Broadcom ponad 1/3 poniżej czerwcowego. Ten sektor to ponad 1/3 Twoich akcji, więc spadki AI mocno ciągną wynik."
+   "tytul": "Półprzewodniki: 36% portfela i duże straty",
+   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 46 tys. zł. Nvidia (−30%), Micron (−22%) i SanDisk (−55%) dają razem ok. 14,5 tys. zł straty na papierze."
   },
   {
    "typ": "r",
-   "tytul": "Nvidia: niepewność w zarządzie",
-   "tekst": "Odwołanie i przywrócenie CEO w ciągu 11 dni oraz doniesienia o możliwym opóźnieniu raportu kwartalnego zwiększają ryzyko. Masz ją na dwóch kontach, łącznie ok. 13 tys. zł."
+   "tytul": "Nvidia: ryzyka prawne i nadzorcze",
+   "tekst": "Opóźniony raport kwartalny ujawnił słabości kontroli wewnętrznej, wezwanie ławy przysięgłych i ryzyko kar eksportowych. To ok. 10% portfela, na dwóch kontach."
   },
   {
-   "typ": "i",
-   "tytul": "SanDisk −53%: sprawdź, czy teza jest aktualna",
-   "tekst": "Kurs spadł o ok. 2/3 od czerwca po cyklicznym szczycie cen pamięci. Uśrednianie w dół ma sens tylko, jeśli nadal wierzysz w powód zakupu."
+   "typ": "r",
+   "tytul": "Presja na banki na GPW",
+   "tekst": "Citi obniżył rekomendacje dla części polskich banków, a sektor wyraźnie tanieje. Pekao to ok. 9% portfela i wciąż ok. 12% na plusie."
   },
   {
    "typ": "i",
    "tytul": "Wyniki Microna 17 grudnia",
-   "tekst": "Spółka prognozuje ok. 61,5 mld USD przychodów. Reakcja kursu może też poruszyć SanDiskiem i innymi spółkami od pamięci."
+   "tekst": "Rynek będzie patrzył na marżę brutto (prognoza ok. 86%) i prognozę na kolejny kwartał. Micron i SanDisk to razem ok. 10% portfela, więc reakcja kursów pamięci będzie odczuwalna."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (+146%), Digital Network (+37%) i Synektik z Syn2bio dały razem ok. 20 tys. zł zysku. Asbis raportuje rekordowe przychody dzięki serwerom pod AI."
+   "tekst": "Asbis (+149%), Digital Network (+37%) oraz Synektik z Syn2bio (+32%) dały razem ok. 20 tys. zł zysku. Asbis awansuje w grudniowej rewizji indeksów GPW."
   },
   {
    "typ": "p",
-   "tytul": "IKE w pełni wykorzystane",
-   "tekst": "Zyski w IKE są zwolnione z podatku Belki. Od stycznia zaczyna się nowy roczny limit wpłat."
+   "tytul": "Anthropic wchodzi do Nasdaq-100",
+   "tekst": "Pozycja jest ok. 14% na plusie, a od 21 grudnia spółka będzie w Nasdaq-100, co oznacza popyt ze strony funduszy indeksowych. Wycena opiera się jednak na wysokich oczekiwaniach wzrostu, więc wahania mogą być duże."
   },
   {
    "typ": "i",
-   "tytul": "Pomysł: trzon z szerokiego ETF-u",
-   "tekst": "Kolejne wpłaty do szerokiego ETF-u (np. MSCI World lub ACWI) stopniowo zmniejszą zależność od kilku spółek, bez sprzedawania zwycięzców."
+   "tytul": "SanDisk −55%: sprawdź tezę",
+   "tekst": "To największa strata w portfelu (ok. 7 tys. zł). Warto ocenić, czy powód zakupu jest nadal aktualny, zamiast kierować się samą ceną zakupu."
   },
   {
    "typ": "i",
-   "tytul": "Porządki: Canoo i Petrofac",
-   "tekst": "To ok. 200 zł w spółkach w upadłości i restrukturyzacji. Sprzedaż Canoo na zwykłym koncie może dać stratę do rozliczenia w PIT-38 (sprawdź koszt zakupu)."
+   "tytul": "Nowy limit IKE i trzon z ETF-u",
+   "tekst": "Od stycznia rusza nowy roczny limit wpłat na IKE. Kierowanie kolejnych wpłat do szerokiego ETF-u (np. MSCI World lub ACWI) stopniowo zmniejszyłoby zależność od kilku spółek i jednego sektora."
   }
  ],
  "wydarzenia": [
   {
    "data": "2026-12-17",
    "tekst": "Micron publikuje wyniki kwartalne (po sesji w USA)"
+  },
+  {
+   "data": "2026-12-21",
+   "tekst": "Anthropic wchodzi do indeksu Nasdaq-100"
   },
   {
    "data": "2026-12-21",
@@ -68,6 +72,10 @@
   {
    "data": "2027-01-01",
    "tekst": "Nowy roczny limit wpłat na IKE"
+  },
+  {
+   "data": "2027-01-27",
+   "tekst": "ASML publikuje wyniki za IV kwartał 2026"
   }
  ]
 }
