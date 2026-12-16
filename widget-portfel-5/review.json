@@ -1,18 +1,98 @@
 {
-  "small": {"code": "TGQ", "sees": "Title 'Portfel', big '129 325 zł', green 'dziś +1491' and 'wynik +8126', then 1 stock row 'Digital Network' with '301 zł' left and green '+2,7%' right; no refresh, no time.", "worst": "Only 1 stock and no refresh button or update time; a wide empty gap sits between the totals and the stock row.", "fault": "none"},
-  "wide": {"code": "JTF", "sees": "Header with chart icon, 'Mój portfel', '02:19' and a round refresh button; '129 325 zł' with '+1491 zł (+1,17%) · dziś' left, a 'Zysk całkowity +8126 zł +6,8%' box right; 2 rows Digital Network 301,00 zł +2,66% and Synektik 313,00 zł +1,29% with green badges.", "worst": "Total-profit percent does not agree with the numbers: +8126 zł on a cost of 129 325 − 8126 = 121 199 zł is +6,7%, not +6,8% (the daily +1,17% does check out).", "fault": "Zysk całkowity shows +6,8% but +8126 / 121 199 zł = +6,7%."},
-  "tall": {"code": "SWZ", "sees": "'Portfel' with refresh button, '129 325 zł', 'dziś +1491', 'wynik +8126', '3M  −16,2%' over a red falling line chart with end dot, then 3 rows: Digital Network 301 zł +2,7%, Synektik 313 zł +1,3%, ASML 1215 € 0,0%.", "worst": "ASML shows grey '0,0%' while the large size shows it falling −0,02%; no update time anywhere.", "fault": "none"},
-  "large": {"code": "JRY", "sees": "Header icon, 'Mój portfel', '02:19', refresh; '129 325 zł', '+1491 zł (+1,17%) · dziś', 'Zysk całkowity +8126 zł +6,8%' box; 5 range chips 7D 1M 3M(selected) 1R MAX and '−16,2%'; red chart; 4 rows DI/SN/AS/NV with price, ≈ zł and colored badges.", "worst": "Zysk całkowity +6,8% disagrees with +8126 zł on 121 199 zł cost (= +6,7%); also no news section from the mockup.", "fault": "Zysk całkowity shows +6,8% but +8126 / 121 199 zł = +6,7%."},
-  "small-later": {"code": "DZS", "sees": "Same as small: 'Portfel', '129 325 zł', 'dziś +1491', 'wynik +8126', one row Digital Network 301 zł +2,7%; nothing changed after taps.", "worst": "Nothing to tap and nothing changed; only 1 stock and no update time.", "fault": "none"},
-  "wide-later": {"code": "TLP", "sees": "Unchanged from wide: header with icon, '02:19', refresh; '129 325 zł', '+1491 zł (+1,17%) · dziś', profit box '+8126 zł +6,8%', 2 stock rows with green badges.", "worst": "Total-profit +6,8% does not match +8126 zł on 121 199 zł cost, which is +6,7%.", "fault": "Zysk całkowity shows +6,8% but +8126 / 121 199 zł = +6,7%."},
-  "tall-later": {"code": "LJC", "sees": "'Portfel' with refresh, '129 325 zł', 'dziś +1491', 'wynik +8126', now 'Całość  +46,4%' over a green rising chart, then Digital Network 301 zł +2,7%, Synektik 313 zł +1,3%, ASML 1215 € 0,0%.", "worst": "'Całość +46,4%' sits right above 'wynik +8126' (about +6,7%), two very different 'whole' gains with no explanation.", "fault": "none"},
-  "large-later": {"code": "NRY", "sees": "Header, '129 325 zł', '+1491 zł (+1,17%) · dziś', profit box '+8126 zł +6,8%'; MAX chip selected with '+46,4%' and a green rising chart; 4 rows DI/SN/AS/NV with price, ≈ zł and badges.", "worst": "Profit box +6,8% disagrees with +8126 zł on 121 199 zł cost (+6,7%), and MAX +46,4% next to it confuses further.", "fault": "Zysk całkowity shows +6,8% but +8126 / 121 199 zł = +6,7%."},
-  "small-least": {"code": "UFY", "sees": "'Portfel', '129 325 zł', green 'dziś +1491' and 'wynik +8126' in the top half; the lower third of the widget is empty.", "worst": "The bottom third of the tile is blank dark space under the numbers.", "fault": "none"},
-  "wide-least": {"code": "JWG", "sees": "Header icon, 'Mój portfel', '02:19', refresh; '129 325 zł', '+1491 zł (+1,17%) · dziś', 'wynik +8126 zł (+6,8%)'; the right half below the header is empty.", "worst": "'wynik +8126 zł (+6,8%)' is wrong: 8126 on 121 199 zł cost is +6,7%; and the right side is left empty despite the request.", "fault": "wynik shows +6,8% but +8126 / 121 199 zł = +6,7%."},
-  "wide-flat": {"code": "NEP", "sees": "'129 325 zł' and green 'dziś +1491' on one top line with a refresh button at right; below 'Digital Network' / 'DIG' left and '301,00 zł' over a '+2,66%' green badge right.", "worst": "No title, no update time and no total result in this flat size; only 1 stock.", "fault": "none"},
-  "tall-least": {"code": "LFF", "sees": "'Portfel' with refresh, '129 325 zł', 'dziś +1491', 'wynik +8126', '3M −16,2%' over a small red chart, then 1 row Digital Network 301 zł +2,7%.", "worst": "Crowded narrow column; the chart is tiny and only 1 stock fits.", "fault": "none"},
-  "large-least": {"code": "GEX", "sees": "Header icon, 'Mój portfel', '02:19', refresh; '129 325 zł', '+1491 zł (+1,17%) · dziś', 'wynik +8126 zł (+6,8%)', '3M −16,2%' with red chart, 1 row Digital Network DIG 301,00 zł +2,66% badge.", "worst": "'wynik +8126 zł (+6,8%)' does not agree: 8126 / 121 199 zł is +6,7%; no range chips here.", "fault": "wynik shows +6,8% but +8126 / 121 199 zł = +6,7%."},
-  "large-high": {"code": "CPJ", "sees": "Header, '129 325 zł', '+1491 zł (+1,17%) · dziś', profit box '+8126 zł +6,8%', 5 chips with 3M selected and '−16,2%', red chart, 4 rows with price and badge, and a news box 'Najnowsza wiadomość' 'Dlaczego akcje Anthropic rosną?' 'Anthropic · 15.12'.", "worst": "Profit box +6,8% disagrees with +8126 zł on 121 199 zł cost (+6,7%); the rows also drop the ≈ zł conversion and zł change shown in large.", "fault": "Zysk całkowity shows +6,8% but +8126 / 121 199 zł = +6,7%."},
-  "small-dark": {"code": "LDR", "sees": "Near-black tile: 'Portfel', '129 325 zł', 'dziś +1491', 'wynik +8126', Digital Network 301 zł +2,7%.", "worst": "Same as light small: only 1 stock, no refresh or update time, empty gap in the middle.", "fault": "none"},
-  "large-dark": {"code": "FKP", "sees": "Near-black large: header '02:19' and refresh, '129 325 zł', '+1491 zł (+1,17%) · dziś', profit box '+8126 zł +6,8%', 5 chips 3M selected '−16,2%', red chart, 4 rows DI/SN/AS/NV with ≈ zł and badges.", "worst": "Profit box +6,8% does not match +8126 zł on 121 199 zł cost (+6,7%).", "fault": "Zysk całkowity shows +6,8% but +8126 / 121 199 zł = +6,7%."}
+  "small": {
+    "code": "ZLH",
+    "sees": "Title 'Portfel' top left, big '129 325 zł', green 'dziś +1491' and 'wynik +8126' under it, then 1 stock row 'Digital Network' with '301 zł' left and green '+2,7%' right; no icon, refresh or time.",
+    "worst": "Day change and total result are again stacked in one left column with no 'zł', the right side stays empty above the stock row.",
+    "fault": "none"
+  },
+  "wide": {
+    "code": "KMC",
+    "sees": "Header with green chart icon, 'Mój portfel', '02:19' and round refresh button; big '129 325 zł'; green '+1491 zł (+1,17%)' over grey 'dziś' at left, box 'Zysk całkowity +8126 zł +6,8%' at right; 2 stock rows (Digital Network 301,00 zł +2,66%, Synektik 313,00 zł +1,29%) with green pills.",
+    "worst": "The two stock rows are packed tight: the two green pills nearly touch each other and the profit box, and the lower pill sits close to the bottom edge.",
+    "fault": "none"
+  },
+  "tall": {
+    "code": "NRY",
+    "sees": "'Portfel' with refresh button, '129 325 zł', green 'dziś +1491' and 'wynik +8126', '3M' with red '-16,2%', a falling red area chart with end dot, then 3 stock rows: Digital Network 301 zł +2,7%, Synektik 313 zł +1,3%, ASML 1215 € 0,0%.",
+    "worst": "ASML shows '1215 €' with grey '0,0%' and no zł conversion, while the large size shows red -0,02% and ≈ 5416,51 zł; no update time.",
+    "fault": "none"
+  },
+  "large": {
+    "code": "BTB",
+    "sees": "Header icon, 'Mój portfel', '02:19', refresh; '129 325 zł'; green '+1491 zł (+1,17%)' over 'dziś' left and 'Zysk całkowity +8126 zł +6,8%' box right; 5 range chips 7D 1M 3M(selected) 1R MAX with red '-16,2%'; red falling chart; 3 rows DIG, SNT, ASML with price, zł change and colored pills.",
+    "worst": "No news block at all although the request asked for the most important news; only the taller large-high shows one.",
+    "fault": "none"
+  },
+  "small-later": {
+    "code": "SQE",
+    "sees": "Same as small: 'Portfel', '129 325 zł', green 'dziś +1491' and 'wynik +8126', 1 row 'Digital Network' 301 zł with green '+2,7%' at right; nothing changed after taps.",
+    "worst": "Results again sit stacked in one left column without 'zł', and taps changed nothing visible on this size.",
+    "fault": "none"
+  },
+  "wide-later": {
+    "code": "TTU",
+    "sees": "Identical to wide: header with icon, 'Mój portfel', '02:19', refresh; '129 325 zł'; '+1491 zł (+1,17%) dziś' left; 'Zysk całkowity +8126 zł +6,8%' box right; 2 rows with green pills +2,66% and +1,29%.",
+    "worst": "Time still reads 02:19 after taps at 15:49, and the two stock pills nearly touch each other and the bottom edge.",
+    "fault": "none"
+  },
+  "tall-later": {
+    "code": "DKV",
+    "sees": "'Portfel' and refresh, '129 325 zł', 'dziś +1491', 'wynik +8126', now 'Całość' with green '+46,4%', a rising green area chart with end dot, and 3 rows Digital Network +2,7%, Synektik +1,3%, ASML 1215 € 0,0%.",
+    "worst": "The chart's green end dot rises right up under the '+46,4%' label, almost touching it.",
+    "fault": "none"
+  },
+  "large-later": {
+    "code": "UAB",
+    "sees": "Same layout as large but chip 'MAX' selected with green '+46,4%' and a rising green chart; header 02:19, '129 325 zł', +1491 zł (+1,17%) dziś, Zysk całkowity box, 3 rows DIG, SNT, ASML with colored pills.",
+    "worst": "Update time still 02:19 after taps while the clock says 15:49, and no news block is shown.",
+    "fault": "none"
+  },
+  "small-least": {
+    "code": "HAA",
+    "sees": "'Portfel', '129 325 zł', green 'dziś +1491' and 'wynik +8126', and an empty lower third of the widget with nothing in it.",
+    "worst": "Lower third of the widget is empty while results are crammed in a left column.",
+    "fault": "none"
+  },
+  "wide-least": {
+    "code": "AFV",
+    "sees": "Header icon, 'Mój portfel', '02:19', refresh; '129 325 zł'; green '+1491 zł (+1,17%) · dziś' and 'wynik +8126 zł (+6,8%)' stacked left; the right half below the header is empty.",
+    "worst": "All results are stacked in one left column and the right half is empty, exactly what the change request said not to do.",
+    "fault": "none"
+  },
+  "wide-flat": {
+    "code": "TGN",
+    "sees": "Top line '129 325 zł' with green 'dziś +1491' and a refresh button at right; under it 'Digital Network' / 'DIG' left and '301,00 zł' over green pill '+2,66%' right.",
+    "worst": "The total result versus cost (wynik / Zysk całkowity) is missing entirely, and there is no title or time.",
+    "fault": "none"
+  },
+  "tall-least": {
+    "code": "MDB",
+    "sees": "'Portfel' with refresh, '129 325 zł', 'dziś +1491', 'wynik +8126', '3M' with red '-16,2%', a red falling chart, and 1 row 'Digital Network' 301 zł +2,7%.",
+    "worst": "Day change and result are squeezed into small stacked green lines right under the value, crowded together.",
+    "fault": "none"
+  },
+  "large-least": {
+    "code": "VQM",
+    "sees": "Header icon, 'Mój portfel', '02:19', refresh; '129 325 zł'; '+1491 zł (+1,17%) · dziś' and 'wynik +8126 zł (+6,8%)' stacked left; '3M' with red '-16,2%' and red chart; 1 row Digital Network DIG with 301,00 zł and green '+2,66%' pill.",
+    "worst": "No 'Zysk całkowity' box on the right; results are stacked on the left again, against the change request.",
+    "fault": "none"
+  },
+  "large-high": {
+    "code": "UMD",
+    "sees": "Header, '129 325 zł', '+1491 zł (+1,17%) dziś' left and Zysk całkowity box right, 5 chips with 3M selected and '-16,2%', red chart, 4 rows (DIG, SNT, ASML, NVDA) with prices, zł and pills, then a news box 'Najnowsza wiadomość / Dlaczego akcje Anthropic rosną? / Anthropic · 15.12'.",
+    "worst": "The news box sits only a hair above the widget's bottom edge, much tighter than every other margin.",
+    "fault": "none"
+  },
+  "small-dark": {
+    "code": "HKP",
+    "sees": "Darker copy of small: 'Portfel', '129 325 zł', green 'dziś +1491' and 'wynik +8126', 1 row 'Digital Network' 301 zł with '+2,7%' at right.",
+    "worst": "Results stay stacked in one left column without 'zł', no refresh or update time.",
+    "fault": "none"
+  },
+  "large-dark": {
+    "code": "MYQ",
+    "sees": "Darker copy of large: header with icon, 'Mój portfel', '02:19', refresh; '129 325 zł'; +1491 zł (+1,17%) dziś left, Zysk całkowity +8126 zł +6,8% box right; 5 chips with 3M selected, -16,2%, red chart; 3 rows DIG, SNT, ASML.",
+    "worst": "No news block although the request asked for it; update time 02:19 is many hours old.",
+    "fault": "none"
+  }
 }

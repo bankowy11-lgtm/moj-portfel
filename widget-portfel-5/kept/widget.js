@@ -49,7 +49,7 @@ widget = {
   },
   render(ctx) {
     const s = ctx.state, E = edge(ctx), W = ctx.width, H = ctx.height, f = ctx.size, small = f === "small", fsc = ctx.fontScale, quotes = s.quotes || [], ok = s.total > 0 && quotes.length > 0;
-    const inner = W - 2 * E, flat = ok && H < 160 && W >= 250, side = ok && f === "wide" && !flat && W >= 320, roomy = inner >= 300 * fsc;
+    const inner = W - 2 * E, flat = ok && H < 160 && W >= 250, side = ok && f === "wide" && !flat && W >= 320, roomy = inner >= 280 * fsc;
     const when = s.upd ? new Date(s.upd) : null, ymd = d => new Intl.DateTimeFormat("en-CA", { timeZone: ctx.timeZone }).format(d);
     const time = !when || isNaN(when) ? "" : new Intl.DateTimeFormat("pl-PL", ymd(when) === ymd(new Date(ctx.now)) ? { hour: "2-digit", minute: "2-digit", timeZone: ctx.timeZone } : { day: "numeric", month: "short", timeZone: ctx.timeZone }).format(when);
     const refresh = disc("arrowClockwise", "Odśwież", action("refresh"), K.track, K.ink, M, 32);
@@ -67,7 +67,12 @@ widget = {
       return Column(M.fillMaxWidth().heightIn({ min: 48 }).clickable(openUrl(APP)), { verticalArrangement: gap(2) },
         say(money(s.total), size, Bold, K.ink, M, { fontFeatureSettings: "tnum" }), say(dayTxt(full), full ? 15 : 13, Medium, tone(s.day, zl)),
         say("wynik " + sg(s.pl, zl) + (full ? " zł (" + sg(s.plp, p1) + "%)" : ""), full ? 15 : 13, Medium, tone(s.pl, zl))); };
-    const top = (compact = false) => roomy ? Row(M.fillMaxWidth(), { verticalAlignment: middle, horizontalArrangement: gap(12) },
+    const split = inner - 138 >= 200 * fsc;
+    const top = (compact = false) => roomy && !split ? Column(M.fillMaxWidth(), { verticalArrangement: gap(6) },
+        Box(M.fillMaxWidth().heightIn({ min: 40 }).clickable(openUrl(APP)), { contentAlignment: Alignment.CenterStart }, say(money(s.total), 34, Bold, K.ink, M, { fontFeatureSettings: "tnum" })),
+        Row(M.fillMaxWidth(), { verticalAlignment: middle, horizontalArrangement: gap(12) },
+          Column(M.weight(1), { verticalArrangement: gap(2) }, say(s.day == null ? "–" : sg(s.day, zl) + " zł (" + sg(s.dayp, pc) + "%)", 15, Medium, tone(s.day, zl)), say("dziś", 13, Normal, K.soft)), gainBox(true)))
+      : roomy ? Row(M.fillMaxWidth(), { verticalAlignment: middle, horizontalArrangement: gap(12) },
         Column(M.weight(1).heightIn({ min: 48 }).clickable(openUrl(APP)), { verticalArrangement: gap(2) }, say(money(s.total), compact ? 28 : 34, Bold, K.ink, M, { fontFeatureSettings: "tnum" }), say(dayTxt(true), 15, Medium, tone(s.day, zl))), gainBox(compact))
       : hero(inner, inner >= 170 * fsc ? 28 : 20);
     // wykres z zakresami
@@ -83,7 +88,7 @@ widget = {
       say(q.d == null ? "–" : sg(q.d, pc) + "%", size, SemiBold, tone(q.d), M, { fontFeatureSettings: "tnum" }));
     const pricePl = q => q.c * q.f, chgPl = q => q.d == null ? null : pricePl(q) - pricePl(q) / (1 + q.d / 100);
     const avatar = q => Box(M.size(36).background(K.box, CircleShape), { contentAlignment: Alignment.Center }, say(q.t.slice(0, 2), 13, Bold, K.ink));
-    const rowFull = k => q => Row(M.fillMaxWidth().fillParentMaxHeight(1 / k), { verticalAlignment: middle, horizontalArrangement: gap(10) }, avatar(q),
+    const rowFull = k => q => Row(M.fillMaxWidth().fillParentMaxHeight(1 / k), { verticalAlignment: middle, horizontalArrangement: gap(10) }, inner >= 340 * fsc ? avatar(q) : null,
       Column(M.weight(1), { verticalArrangement: gap(2) }, say(q.n, 15, SemiBold, K.ink), say(q.t, 13, Normal, K.soft)),
       Column({ horizontalAlignment: Alignment.End, verticalArrangement: gap(2) }, say(px(q.c) + " " + CUR[q.w], 15, SemiBold, K.ink, M, { fontFeatureSettings: "tnum" }), q.w === "PLN" ? null : say("≈ " + pc.format(pricePl(q)) + " zł", 13, Normal, K.soft, M, { fontFeatureSettings: "tnum" })),
       Column(M.width(76).padding({ end: 2 }), { horizontalAlignment: Alignment.End, verticalArrangement: gap(2) }, pill(q, 13), chgPl(q) == null ? null : say(sg(chgPl(q), pc) + " zł", 13, Normal, tone(q.d), M, { fontFeatureSettings: "tnum" })));
@@ -96,7 +101,7 @@ widget = {
         say(q.d == null ? "–" : sg(q.d, p1) + "%", 13, Medium, tone(q.d, p1), M, { fontFeatureSettings: "tnum" })));
     const rowOne = k => q => Row(M.fillMaxWidth().fillParentMaxHeight(1 / k), { verticalAlignment: middle, horizontalArrangement: gap(10) },
       say(q.n, 15, SemiBold, K.ink, M.weight(1)), say(px(q.c) + " " + CUR[q.w], 15, Medium, K.ink, M, { fontFeatureSettings: "tnum" }), Box(M.width(Math.ceil(72 * fsc)), { contentAlignment: Alignment.CenterEnd }, pill(q, 13)));
-    const list = (w, room, m = M.weight(1).fillMaxWidth(), force) => { const mode = force ?? (w >= 320 * fsc ? "full" : w >= 200 * fsc ? "mid" : "narrow"), pitch = mode === "one" ? 34 : mode === "narrow" ? 52 : mode === "full" ? 47 : 50, k = Math.min(quotes.length, fits(room, pitch, ctx));
+    const list = (w, room, m = M.weight(1).fillMaxWidth(), force) => { const mode = force ?? (w >= 280 * fsc ? "full" : w >= 200 * fsc ? "mid" : "narrow"), pitch = mode === "one" ? 34 : mode === "narrow" ? 52 : mode === "full" ? 47 : 50, k = Math.min(quotes.length, fits(room, pitch, ctx));
       return LazyColumn(m, items(quotes, { key: q => q.t }, (mode === "one" ? rowOne : mode === "full" ? rowFull : mode === "mid" ? rowMid : rowNarrow)(k))); };
     // wiadomości (duży i wysoki widget)
     const newsRow = x => Column(M.fillMaxWidth().clickable(openUrl(x.u)), { verticalArrangement: gap(2) }, say(x.t, 15, Medium, K.ink, M, { maxLines: 2 }), say(x.s + (x.d ? " · " + x.d.slice(8, 10) + "." + x.d.slice(5, 7) : ""), 13, Normal, K.soft));
@@ -116,7 +121,7 @@ widget = {
       return root(Column(pad, { verticalArrangement: gap(6) }, header(inner), hero(inner, inner >= 170 * fsc ? 28 : 20), room >= 50 ? list(inner, room) : Spacer(M.weight(1)))); }
     // wysoki i duży
     const withNews = roomy && H >= 480 && (s.news || []).length > 0, chartH = roomy ? 40 : 44, newsH = withNews ? 100 : 0;
-    const headH = 38 + 6 + (roomy ? 68 : 78) + 6 + (roomy ? 32 : 16) + 6 + chartH + 6;
+    const headH = 38 + 6 + (roomy ? (split ? 68 : 96) : 78) + 6 + (roomy ? 32 : 16) + 6 + chartH + 6;
     return root(Column(pad, { verticalArrangement: gap(6) }, header(inner), top(),
       roomy ? chips() : chartHead(s.range === "1R" ? "1 rok" : s.range === "MAX" ? "Całość" : s.range), chart(M.height(chartH).fillMaxWidth()),
       list(inner, H - (E - 4) - 8 - headH - newsH),
