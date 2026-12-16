@@ -59,14 +59,16 @@ widget = {
         say(big ? "Mój portfel" : "Portfel", big ? 17 : 13, SemiBold, K.ink, M.weight(1)), big && time ? say(time, 13, Normal, K.soft) : null, small ? null : refresh); };
     // wartość, dziś, zysk całkowity
     const dayTxt = full => s.day == null ? "dziś –" : (full ? sg(s.day, zl) + " zł (" + sg(s.dayp, pc) + "%) · dziś" : "dziś " + sg(s.day, zl));
-    const gainBox = () => Column(M.background(K.box, RoundedCornerShape(16)).padding({ horizontal: 12, vertical: 6 }), { verticalArrangement: gap(2) },
-      say("Zysk całkowity", 13, Normal, K.soft), say(sg(s.pl, zl) + " zł", 17, Bold, tone(s.pl, zl), M, { fontFeatureSettings: "tnum" }), say(sg(s.plp, p1) + "%", 13, Medium, tone(s.pl, zl)));
+    const gainBox = compact => Column(M.background(K.box, RoundedCornerShape(16)).padding({ horizontal: 12, vertical: 6 }), { verticalArrangement: gap(2) },
+      say("Zysk całkowity", 13, Normal, K.soft),
+      compact ? Row({ verticalAlignment: Alignment.Bottom, horizontalArrangement: gap(6) }, say(sg(s.pl, zl) + " zł", 17, Bold, tone(s.pl, zl), M, { fontFeatureSettings: "tnum" }), say(sg(s.plp, p1) + "%", 13, Medium, tone(s.pl, zl)))
+        : say(sg(s.pl, zl) + " zł", 17, Bold, tone(s.pl, zl), M, { fontFeatureSettings: "tnum" }), compact ? null : say(sg(s.plp, p1) + "%", 13, Medium, tone(s.pl, zl)));
     const hero = (w, size) => { const full = w >= 190 * fsc;
       return Column(M.fillMaxWidth().heightIn({ min: 48 }).clickable(openUrl(APP)), { verticalArrangement: gap(2) },
         say(money(s.total), size, Bold, K.ink, M, { fontFeatureSettings: "tnum" }), say(dayTxt(full), full ? 15 : 13, Medium, tone(s.day, zl)),
         say("wynik " + sg(s.pl, zl) + (full ? " zł (" + sg(s.plp, p1) + "%)" : ""), full ? 15 : 13, Medium, tone(s.pl, zl))); };
-    const top = () => roomy ? Row(M.fillMaxWidth(), { verticalAlignment: middle, horizontalArrangement: gap(12) },
-        Column(M.weight(1).heightIn({ min: 48 }).clickable(openUrl(APP)), { verticalArrangement: gap(2) }, say(money(s.total), 34, Bold, K.ink, M, { fontFeatureSettings: "tnum" }), say(dayTxt(true), 15, Medium, tone(s.day, zl))), gainBox())
+    const top = (compact = false) => roomy ? Row(M.fillMaxWidth(), { verticalAlignment: middle, horizontalArrangement: gap(12) },
+        Column(M.weight(1).heightIn({ min: 48 }).clickable(openUrl(APP)), { verticalArrangement: gap(2) }, say(money(s.total), compact ? 28 : 34, Bold, K.ink, M, { fontFeatureSettings: "tnum" }), say(dayTxt(true), 15, Medium, tone(s.day, zl))), gainBox(compact))
       : hero(inner, inner >= 170 * fsc ? 28 : 20);
     // wykres z zakresami
     const days = (RANGES.find(r => r[0] === s.range) ?? RANGES[2])[1], series = s.series || [], last = series.at(-1)?.[0] ?? 0, vals = series.filter(x => x[0] >= last - days).map(x => x[1]);
@@ -92,8 +94,10 @@ widget = {
       say(q.n, 13, SemiBold, K.ink, M, { maxLines: 2 }),
       Row(M.fillMaxWidth(), { verticalAlignment: middle, horizontalArrangement: gap(6) }, say((q.c >= 100 ? zl.format(q.c) : px(q.c)) + " " + CUR[q.w], 13, Normal, K.soft, M.weight(1), { fontFeatureSettings: "tnum" }),
         say(q.d == null ? "–" : sg(q.d, p1) + "%", 13, Medium, tone(q.d, p1), M, { fontFeatureSettings: "tnum" })));
-    const list = (w, room, m = M.weight(1).fillMaxWidth()) => { const mode = w >= 320 * fsc ? "full" : w >= 200 * fsc ? "mid" : "narrow", pitch = mode === "narrow" ? 52 : mode === "full" ? 47 : 50, k = Math.min(quotes.length, fits(room, pitch, ctx));
-      return LazyColumn(m, items(quotes, { key: q => q.t }, (mode === "full" ? rowFull : mode === "mid" ? rowMid : rowNarrow)(k))); };
+    const rowOne = k => q => Row(M.fillMaxWidth().fillParentMaxHeight(1 / k), { verticalAlignment: middle, horizontalArrangement: gap(10) },
+      say(q.n, 15, SemiBold, K.ink, M.weight(1)), say(px(q.c) + " " + CUR[q.w], 15, Medium, K.ink, M, { fontFeatureSettings: "tnum" }), Box(M.width(Math.ceil(72 * fsc)), { contentAlignment: Alignment.CenterEnd }, pill(q, 13)));
+    const list = (w, room, m = M.weight(1).fillMaxWidth(), force) => { const mode = force ?? (w >= 320 * fsc ? "full" : w >= 200 * fsc ? "mid" : "narrow"), pitch = mode === "one" ? 34 : mode === "narrow" ? 52 : mode === "full" ? 47 : 50, k = Math.min(quotes.length, fits(room, pitch, ctx));
+      return LazyColumn(m, items(quotes, { key: q => q.t }, (mode === "one" ? rowOne : mode === "full" ? rowFull : mode === "mid" ? rowMid : rowNarrow)(k))); };
     // wiadomości (duży i wysoki widget)
     const newsRow = x => Column(M.fillMaxWidth().clickable(openUrl(x.u)), { verticalArrangement: gap(2) }, say(x.t, 15, Medium, K.ink, M, { maxLines: 2 }), say(x.s + (x.d ? " · " + x.d.slice(8, 10) + "." + x.d.slice(5, 7) : ""), 13, Normal, K.soft));
     const root = x => Surface({ color: K.ground, contentColor: K.ink }, x);
@@ -103,6 +107,8 @@ widget = {
         say(dayTxt(false), 13, Medium, tone(s.day, zl), M.weight(1)), refresh),
       list(inner, H - 16 - 32)));
     const pad = M.fillMaxSize().padding({ horizontal: E, top: E - 4, bottom: 8 });
+    if (side && roomy) return root(Column(pad, { verticalArrangement: gap(6) }, header(inner), top(true),
+      list(inner, H - (E - 4) - 8 - 38 - 6 - 54 - 6, M.weight(1).fillMaxWidth(), "one")));
     if (side) { const lw = Math.round((inner - 16) * 0.42), rw = inner - 16 - lw;
       return root(Column(pad, { verticalArrangement: gap(6) }, header(inner),
         Row(M.weight(1).fillMaxWidth(), { horizontalArrangement: gap(16) }, Column(M.width(lw).fillMaxHeight(), hero(lw, 28)), list(rw, H - (E - 4) - 8 - 38, M.weight(1).fillMaxHeight())))); }
