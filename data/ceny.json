@@ -1,13 +1,13 @@
 {
- "aktualizacja": "2026-12-16T08:48+01:00",
+ "aktualizacja": "2026-12-16T10:37+01:00",
  "rows": [
   {
    "ticker": "ANT",
    "nazwa": "Anthropic",
    "cena": 123.21,
    "waluta": "USD",
-   "zmiana_1d_pct": null,
-   "uwagi": "kurs nieaktualny",
+   "zmiana_1d_pct": 1.29,
+   "uwagi": "",
    "yahoo": "ANT",
    "data_kursu": "2026-12-14"
   },
@@ -23,32 +23,32 @@
   {
    "ticker": "PEO",
    "nazwa": "Pekao",
-   "cena": 240.7,
+   "cena": 229.5,
    "waluta": "PLN",
-   "zmiana_1d_pct": -0.12,
+   "zmiana_1d_pct": -0.78,
    "uwagi": "",
    "yahoo": "PEO.WA",
-   "data_kursu": "2026-12-14"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "ASML",
    "nazwa": "ASML",
-   "cena": 1214.6,
+   "cena": 1223.8,
    "waluta": "EUR",
-   "zmiana_1d_pct": -0.02,
+   "zmiana_1d_pct": 2.2,
    "uwagi": "",
    "yahoo": "ASML.AS",
-   "data_kursu": "2026-12-14"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "ASB",
    "nazwa": "Asbis",
-   "cena": 148.8,
+   "cena": 158.4,
    "waluta": "PLN",
-   "zmiana_1d_pct": 7.13,
+   "zmiana_1d_pct": 2.72,
    "uwagi": "",
    "yahoo": "ASB.WA",
-   "data_kursu": "2026-12-14"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "AVGO",
@@ -65,20 +65,20 @@
    "nazwa": "Diagnostyka",
    "cena": 147.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": 2.01,
+   "zmiana_1d_pct": 0.0,
    "uwagi": "",
    "yahoo": "DIA.WA",
-   "data_kursu": "2026-12-14"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "DIG",
    "nazwa": "Digital Network",
-   "cena": 301.0,
+   "cena": 308.6,
    "waluta": "PLN",
-   "zmiana_1d_pct": 2.66,
+   "zmiana_1d_pct": 2.52,
    "uwagi": "",
    "yahoo": "DIG.WA",
-   "data_kursu": "2026-12-14"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "MU",
@@ -122,22 +122,22 @@
   {
    "ticker": "S2B",
    "nazwa": "Syn2bio",
-   "cena": 51.9,
+   "cena": 52.5,
    "waluta": "PLN",
-   "zmiana_1d_pct": 6.77,
+   "zmiana_1d_pct": -0.94,
    "uwagi": "",
    "yahoo": "S2B.WA",
-   "data_kursu": "2026-12-14"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "SNT",
    "nazwa": "Synektik",
-   "cena": 313.0,
+   "cena": 326.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": 1.29,
+   "zmiana_1d_pct": -0.12,
    "uwagi": "",
    "yahoo": "SNT.WA",
-   "data_kursu": "2026-12-14"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "CASH",
