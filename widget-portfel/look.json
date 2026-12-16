@@ -1,0 +1,7 @@
+{"level": 2, "use": "personal", "core": "portfolio value in PLN, today's change in PLN and %, gain or loss vs cost in PLN and %; tap opens the app", "asked": "none", "theme": null, "manner": null, "build": "rates",
+ "ideas": [
+  {"name": "Wartość z krzywą", "body": "count: hero value, under it an area line of the last 3 months of value", "move": "curve", "holds": "line = value history, its color = up or down today", "own": true, "ground": "#00463C #0F5A4E #B8F28A #FFFFFF, dark #0B2B25", "rows": "position name, value, today %", "fit": 5, "calm": false},
+  {"name": "Dwa paski", "body": "split: hero value, then 2 bands for today and total result", "move": "split", "holds": "band 1 = today, band 2 = vs cost", "own": true, "ground": "#00463C #0F5A4E #B8F28A #FFFFFF, dark #0B2B25", "rows": "label, amount, %", "fit": 4, "calm": false},
+  {"name": "Tabliczki kursów", "body": "list: head with value, rows of positions as price tags", "move": "tag", "holds": "tag = position, its tint = today up or down", "own": true, "ground": "#00463C #0F5A4E #B8F28A #FFFFFF, dark #0B2B25", "rows": "ticker tag, value, today %", "fit": 3, "calm": false},
+  {"name": "Sama liczba", "body": "type alone: value, one box with today and total", "move": "symbol", "holds": "box = today and total result", "own": true, "ground": "#00463C #0F5A4E #B8F28A #FFFFFF, dark #0B2B25", "rows": "none", "fit": 4, "calm": true}
+ ]}
