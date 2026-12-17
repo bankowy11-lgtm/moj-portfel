@@ -1,15 +1,15 @@
 {
- "aktualizacja": "2026-12-17T02:55+01:00",
+ "aktualizacja": "2026-12-17T12:45+01:00",
  "rows": [
   {
    "ticker": "ANT",
    "nazwa": "Anthropic",
-   "cena": 129.22,
+   "cena": 131.4,
    "waluta": "USD",
-   "zmiana_1d_pct": 4.88,
+   "zmiana_1d_pct": 1.69,
    "uwagi": "",
    "yahoo": "ANT",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "GOEV",
@@ -23,80 +23,80 @@
   {
    "ticker": "PEO",
    "nazwa": "Pekao",
-   "cena": 231.3,
+   "cena": 229.2,
    "waluta": "PLN",
-   "zmiana_1d_pct": -3.91,
+   "zmiana_1d_pct": 2.23,
    "uwagi": "",
    "yahoo": "PEO.WA",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-17"
   },
   {
    "ticker": "ASML",
    "nazwa": "ASML",
-   "cena": 1197.4,
+   "cena": 1285.8,
    "waluta": "EUR",
-   "zmiana_1d_pct": -1.42,
+   "zmiana_1d_pct": 4.88,
    "uwagi": "",
    "yahoo": "ASML.AS",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-17"
   },
   {
    "ticker": "ASB",
    "nazwa": "Asbis",
-   "cena": 154.2,
+   "cena": 160.8,
    "waluta": "PLN",
-   "zmiana_1d_pct": 3.63,
+   "zmiana_1d_pct": 2.55,
    "uwagi": "",
    "yahoo": "ASB.WA",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-17"
   },
   {
    "ticker": "AVGO",
    "nazwa": "Broadcom",
-   "cena": 349.95,
+   "cena": 360.68,
    "waluta": "USD",
-   "zmiana_1d_pct": 0.53,
+   "zmiana_1d_pct": 3.07,
    "uwagi": "",
    "yahoo": "AVGO",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "DIA",
    "nazwa": "Diagnostyka",
-   "cena": 147.0,
+   "cena": 144.1,
    "waluta": "PLN",
-   "zmiana_1d_pct": 0.0,
+   "zmiana_1d_pct": -2.11,
    "uwagi": "",
    "yahoo": "DIA.WA",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-17"
   },
   {
    "ticker": "DIG",
    "nazwa": "Digital Network",
-   "cena": 301.0,
+   "cena": 310.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": 0.0,
+   "zmiana_1d_pct": 2.65,
    "uwagi": "",
    "yahoo": "DIG.WA",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-17"
   },
   {
    "ticker": "MU",
    "nazwa": "Micron",
-   "cena": 743.26,
+   "cena": 801.79,
    "waluta": "USD",
-   "zmiana_1d_pct": 0.49,
+   "zmiana_1d_pct": 7.87,
    "uwagi": "",
    "yahoo": "MU",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "NVDA",
    "nazwa": "Nvidia",
    "cena": 119.22,
    "waluta": "USD",
-   "zmiana_1d_pct": -3.56,
-   "uwagi": "",
+   "zmiana_1d_pct": null,
+   "uwagi": "kurs nieaktualny",
    "yahoo": "NVDA",
    "data_kursu": "2026-12-15"
   },
@@ -112,32 +112,32 @@
   {
    "ticker": "SNDK",
    "nazwa": "SanDisk",
-   "cena": 82.25,
+   "cena": 92.01,
    "waluta": "USD",
-   "zmiana_1d_pct": -4.58,
+   "zmiana_1d_pct": 11.87,
    "uwagi": "",
    "yahoo": "SNDK",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-16"
   },
   {
    "ticker": "S2B",
    "nazwa": "Syn2bio",
-   "cena": 53.0,
+   "cena": 51.44,
    "waluta": "PLN",
-   "zmiana_1d_pct": 2.12,
+   "zmiana_1d_pct": -2.17,
    "uwagi": "",
    "yahoo": "S2B.WA",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-17"
   },
   {
    "ticker": "SNT",
    "nazwa": "Synektik",
-   "cena": 326.4,
+   "cena": 331.2,
    "waluta": "PLN",
-   "zmiana_1d_pct": 4.28,
+   "zmiana_1d_pct": 1.47,
    "uwagi": "",
    "yahoo": "SNT.WA",
-   "data_kursu": "2026-12-15"
+   "data_kursu": "2026-12-17"
   },
   {
    "ticker": "CASH",
@@ -150,26 +150,26 @@
   {
    "ticker": "USDPLN",
    "nazwa": "Kurs USD/PLN",
-   "cena": 4.167,
+   "cena": 4.1587,
    "waluta": "PLN",
-   "zmiana_1d_pct": 0.37,
-   "uwagi": "kurs średni NBP z 16.12"
+   "zmiana_1d_pct": -0.2,
+   "uwagi": "kurs średni NBP z 17.12"
   },
   {
    "ticker": "EURPLN",
    "nazwa": "Kurs EUR/PLN",
-   "cena": 4.4677,
+   "cena": 4.4504,
    "waluta": "PLN",
-   "zmiana_1d_pct": 0.18,
-   "uwagi": "kurs średni NBP z 16.12"
+   "zmiana_1d_pct": -0.39,
+   "uwagi": "kurs średni NBP z 17.12"
   },
   {
    "ticker": "GBPPLN",
    "nazwa": "Kurs GBP/PLN",
-   "cena": 5.3263,
+   "cena": 5.3158,
    "waluta": "PLN",
-   "zmiana_1d_pct": -0.1,
-   "uwagi": "kurs średni NBP z 16.12"
+   "zmiana_1d_pct": -0.2,
+   "uwagi": "kurs średni NBP z 17.12"
   }
  ]
 }
