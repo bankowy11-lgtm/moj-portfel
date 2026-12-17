@@ -1,57 +1,57 @@
 {
- "data": "2026-12-16",
- "skrot": "Portfel jest wart ok. 129,3 tys. zł, czyli ok. 6,7% więcej niż kosztował. Prawie połowa siedzi w 3 pozycjach, a 36% w półprzewodnikach — jutro (17 XII) wyniki Microna.",
+ "data": "2026-12-17",
+ "skrot": "Portfel jest wart ok. 129,9 tys. zł, czyli ok. 7,2% więcej niż kosztował. Prawie połowa siedzi w 3 pozycjach, a 35% w półprzewodnikach — dziś wieczorem wyniki Microna.",
  "punkty": [
   {
    "typ": "r",
    "tytul": "Prawie połowa w trzech pozycjach",
-   "tekst": "Digital Network (ok. 20%), Synektik z Syn2bio (ok. 18%) i ASML (ok. 11%) to razem ok. 49% portfela. Gorszy raport jednej z nich mocno odbije się na całym wyniku."
+   "tekst": "Digital Network (ok. 20%), Synektik z Syn2bio (ok. 19%) i ASML (ok. 10,5%) to razem ok. 49% portfela. Słabszy raport jednej z nich mocno odbije się na całym wyniku."
   },
   {
    "typ": "r",
-   "tytul": "Półprzewodniki: 36% portfela i duże straty",
-   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 46 tys. zł. Nvidia (−30%), Micron (−22%) i SanDisk (−55%) dają razem ok. 14,5 tys. zł straty na papierze."
-  },
-  {
-   "typ": "r",
-   "tytul": "Nvidia: ryzyka prawne i nadzorcze",
-   "tekst": "Opóźniony raport kwartalny ujawnił słabości kontroli wewnętrznej, wezwanie ławy przysięgłych i ryzyko kar eksportowych. To ok. 10% portfela, na dwóch kontach."
-  },
-  {
-   "typ": "r",
-   "tytul": "Presja na banki na GPW",
-   "tekst": "Citi obniżył rekomendacje dla części polskich banków, a sektor wyraźnie tanieje. Pekao to ok. 9% portfela i wciąż ok. 12% na plusie."
+   "tytul": "Półprzewodniki: 35% portfela i duże straty",
+   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 46 tys. zł. SanDisk (−57%), Nvidia (−32%) i Micron (−21%) dają razem ok. 15 tys. zł straty na papierze."
   },
   {
    "typ": "i",
-   "tytul": "Wyniki Microna 17 grudnia",
-   "tekst": "Rynek będzie patrzył na marżę brutto (prognoza ok. 86%) i prognozę na kolejny kwartał. Micron i SanDisk to razem ok. 10% portfela, więc reakcja kursów pamięci będzie odczuwalna."
+   "tytul": "Micron raportuje dziś po sesji w USA",
+   "tekst": "Spółka zapowiadała ok. 61,5 mld USD przychodu i marżę brutto ok. 86%, a rynek opcji wycenia ok. 8% ruch kursu. Micron i SanDisk to razem ok. 9,5% portfela, a reakcja może przenieść się na całą branżę pamięci."
+  },
+  {
+   "typ": "r",
+   "tytul": "Nvidia: ryzyka prawne i finansowanie AI",
+   "tekst": "Opóźniony raport ujawnił słabości kontroli wewnętrznej i ryzyko kar eksportowych, a rynek martwi się o finansowanie centrów danych. To ok. 9,6% portfela, na dwóch kontach."
+  },
+  {
+   "typ": "r",
+   "tytul": "Anthropic: podaż akcji po lock-upie",
+   "tekst": "Od 15 grudnia akcjonariusze sprzed IPO mogą sprzedawać pierwszą transzę akcji, kolejne zwalniane są 5 i 19 stycznia. Przeciwwagą są wejście do Nasdaq-100 (21 XII) i pozytywne rekomendacje; pozycja to ok. 4,8% portfela i ok. 20% zysku."
+  },
+  {
+   "typ": "r",
+   "tytul": "Banki na GPW pod presją",
+   "tekst": "Citi obniżył rekomendacje części polskich banków, a sektor wyraźnie tanieje. Pekao to ok. 9% portfela; zysk na pozycji zmalał do ok. 8%."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (+149%), Digital Network (+37%) oraz Synektik z Syn2bio (+32%) dały razem ok. 20 tys. zł zysku. Asbis awansuje w grudniowej rewizji indeksów GPW."
-  },
-  {
-   "typ": "p",
-   "tytul": "Anthropic wchodzi do Nasdaq-100",
-   "tekst": "Pozycja jest ok. 14% na plusie, a od 21 grudnia spółka będzie w Nasdaq-100, co oznacza popyt ze strony funduszy indeksowych. Wycena opiera się jednak na wysokich oczekiwaniach wzrostu, więc wahania mogą być duże."
+   "tekst": "Asbis (+158%), Digital Network (+37%) oraz Synektik z Syn2bio (ok. +37% łącznie) dają razem ok. 21,6 tys. zł zysku. Asbis awansuje w grudniowej rewizji indeksów GPW."
   },
   {
    "typ": "i",
-   "tytul": "SanDisk −55%: sprawdź tezę",
-   "tekst": "To największa strata w portfelu (ok. 7 tys. zł). Warto ocenić, czy powód zakupu jest nadal aktualny, zamiast kierować się samą ceną zakupu."
+   "tytul": "SanDisk −57%: sprawdź tezę",
+   "tekst": "To największa strata w portfelu (ok. 7,2 tys. zł). Warto ocenić, czy powód zakupu jest nadal aktualny, zamiast kierować się samą ceną zakupu; dzisiejszy raport Microna da nowe dane o rynku pamięci."
   },
   {
    "typ": "i",
-   "tytul": "Nowy limit IKE i trzon z ETF-u",
-   "tekst": "Od stycznia rusza nowy roczny limit wpłat na IKE. Kierowanie kolejnych wpłat do szerokiego ETF-u (np. MSCI World lub ACWI) stopniowo zmniejszyłoby zależność od kilku spółek i jednego sektora."
+   "tytul": "IKE: koniec limitu 2026 i trzon z ETF-u",
+   "tekst": "Wpłaty w limicie na 2026 r. trzeba zaksięgować do 31 grudnia, a od stycznia rusza nowy limit. Kierowanie kolejnych wpłat do szerokiego ETF-u (np. MSCI World lub ACWI) stopniowo zmniejszałoby zależność od kilku spółek i jednego sektora; ok. 30% portfela jest w USD, co dodaje ryzyko kursowe."
   }
  ],
  "wydarzenia": [
   {
    "data": "2026-12-17",
-   "tekst": "Micron publikuje wyniki kwartalne (po sesji w USA)"
+   "tekst": "Micron publikuje wyniki kwartalne (po sesji w USA, ok. 22:30 czasu polskiego)"
   },
   {
    "data": "2026-12-21",
@@ -67,11 +67,19 @@
   },
   {
    "data": "2026-12-31",
-   "tekst": "Broadcom wypłaca dywidendę"
+   "tekst": "Ostatni dzień na wpłaty na IKE w limicie za 2026 r.; Broadcom wypłaca dywidendę"
   },
   {
    "data": "2027-01-01",
    "tekst": "Nowy roczny limit wpłat na IKE"
+  },
+  {
+   "data": "2027-01-05",
+   "tekst": "Anthropic: koniec kolejnego lock-upu (do 303 mln akcji)"
+  },
+  {
+   "data": "2027-01-19",
+   "tekst": "Anthropic: koniec kolejnego lock-upu (do 353 mln akcji)"
   },
   {
    "data": "2027-01-27",
