@@ -1,6 +1,56 @@
 {
  "rows": [
   {
+   "data": "2026-12-18",
+   "ticker": "DIA",
+   "spolka": "Diagnostyka",
+   "tytul": "Urteste [URT] – profil spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83V0dCMEJVT2wzMF8taS0ycFJMNUk4ai1MTmx5VGphNDUzQVpvZkpNTHFSU0lYQWJvMmUtZVpDYjlTb0JWNHFIZ0Q5em4zN2F5ZHlYcGhXYWd6bXB4ay0zZg?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-18",
+   "ticker": "DIG",
+   "spolka": "Digital Network",
+   "tytul": "Digital Network wchodzi do mWIG40. Przełomowy rok lidera cyfrowej reklamy zewnętrznej",
+   "streszczenie": "",
+   "zrodlo": "Strefa Inwestorów",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdHM5bG1mUFlZNldyVk16OXFrSERLN3pDNGtxUGNsWWczOTVodVpHdzE1bVF3eThfSGd6YTMwTk5xZUozNWV0c3BIUS1uYnZFaGlzX0JNcGRIdGI3SHdPQ21lZW9qN3lCYllwSEJ1anVXRzhwbjQtQ0xRVTNYSlhUcUlsdEUydkxNLVAyVUpuME44d2FsV1VQZDJGMDZlQ0ZaeE1BMlVSc1FXcktNVVhaeUl5dWVsTkNSX015ZA?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-18",
+   "ticker": "S2B",
+   "spolka": "Syn2bio",
+   "tytul": "Syn2bio chce do 50 mln zł z PARP na kardioznacznik SYN2",
+   "streszczenie": "",
+   "zrodlo": "StockWatch.pl",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFgtcnZCX01xWGg4TkpTeUdCYVp4TFZlQ0g5dzUzNDV0NGNtbVJDM29GdXF6Q3dUY0tWbC1TRFZDTTFhejRSSmFMYm9wNnp3MFFGOUVTLUFBa1BkYllOaXl2QS1kTUt3UzR5UjljOXpTUUFZcUo4T1RoQzJfdkFqQXZIa29RQTdHZEpweTBjNENxSVZ3ZjNILXA4VVFnckdHVm1ZdTBUSU0?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-18",
+   "ticker": "S2B",
+   "spolka": "Syn2bio",
+   "tytul": "Syn2bio: postępy w badaniach klinicznych i wniosek o dofinansowanie dalszych prac nad kardioznacznikiem",
+   "streszczenie": "",
+   "zrodlo": "Strefa Inwestorów",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMUQ2Wk5hUExRbFBJRE1CMjhiREFCUmNTNXdNZmI1M3d0UXRUc3JCV0VnT1ZEV3U3R0oyVEJ1cFRaemVURFJhQmlGRkZjQTZOTzBWZ2cyMmpfR1llT1hfTk1sYVJ6Yms2aDBZaWdXNWFiaHZhTGh6Wnc4cGVHRVhrLVV0TXpHODFxM2lCVDNmb1cxaVliZDFjRzJ1elhTMHo1d3ZYMkl4Y2dSOE5tRlFhbGI0V3YySmJpczhLTE94Zmo?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-18",
+   "ticker": "SNT",
+   "spolka": "Synektik",
+   "tytul": "Synektik [SNT] – analiza techniczna",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCbDBnWmdYZVloN05NVDFhOHpNVllOek5aU2dYOVNNWXp5Zzh1eE83cnFhaXprYUZyM19FdzJ4ZWRpb2JmNm5wODA0cE9pQVJDT0RaZFgyNm83LTlhQ2k1X1I5d1FMYl9Udk9OOURnakpQUQ?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-17",
    "ticker": "ANT",
    "spolka": "Anthropic",
@@ -91,6 +141,116 @@
    "wydzwiek": "pozytywna"
   },
   {
+   "data": "2026-12-17",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "OKI w Pekao. Lokata z funduszem i lokata rentierska",
+   "streszczenie": "",
+   "zrodlo": "Analizy.pl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUVRYnNZY0ZqQmpNWEMwRGNaYXVreGxLMnVOOVNjeVB5Y3lYX0dUWU00Z1c2MlBiSWNQbGRZMWx5aVFabmNyQUdWWnl3YngtVnJtcFlMU0VQNE5BbS1Td2dmSHFLU3dOTXVsWUR5Y1BtT2lqTlljcUR2ZTNRRHdoaEpNekxoWHpnWTVRQ1FlUW83TXp4?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "Bank Polska Kasa Opieki (Pekao) (PEO) - Finanse - wyniki finansowe",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jVE5ZWm5yNW1nNzR1eWJMWDVwaFRNVFZuZ3pMVnJ3REVCdFh0UmNyQ0JhV3NjWmxnZHVneFc3VHBycjItSGg4cXFCdnZ3R1o1eFNXV182VENlVnh2dFgtRmFLM2IyNzdoMldXZV9vX3lkT1A2aXRaRm9pTUNUdkU?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "ASML",
+   "spolka": "ASML",
+   "tytul": "Dzień na rynkach: w Europie na giełdach wzrosty indeksów – rynki czekają na decyzję EBC i BoE",
+   "streszczenie": "",
+   "zrodlo": "Strefa Inwestorów",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTNnRzFZM19sOGpHOFpRQ3B5YXZjLUFKSUZiVHp0ODREQTRGSkRpSkJ0WU5KX2RzX2x6OUNJT1pqRHBvMHJ3TkxTWHJMbXlIci1LTENFSEtSRzkzSDNfT2xuYzNHSjNyS2FtRVd2QW1PRFM3ODFqTE41UGFRQldWUE93Y3Z6elFkTHZkNElkLTJOcU5ENzd5LWRFSEUzTEx0ejlJYi11aUkwT3NNX0M2RWdyNVNFYjgxMGpTNQ?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Asbis, Wasko, XTB, Modivo. Analitycy, wyceny i shorty – kto zyska, kto straci?",
+   "streszczenie": "",
+   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3ZXNlBWR3h2R2RpbHpSMkRKNGVQUmItYkRPOWM0dmZFQ2F4Z3VvOC1YVW52VXZnRnMwT1JSWDdUYy14dnU5Qk4wUXE1MGVKeFlFZ3ppcUh6NkJDbDF6SElxYW14QXdPMlJCeEcxTmgwUjl0Vmhidm1kNUdPN0dQdl9ZVlp1MG5Tc1dWTFhtempPVkl4TVpZeEp0WU9FOXNJbjJrMUxjaWhRbkw4d1VZclM1ZEI?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "DIG",
+   "spolka": "Digital Network",
+   "tytul": "Digital Network [DIG] – profil spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fMk1TanA2MkZ0Rlh5MGNMSDcydVpTSzBZN2N3M2VTV0F5QWMyVnlSZHlwczZWUURMclM0TGdHbFNFNkU0dTFIZDdoNjNhdU9vSjJXZTlRMWprelVpSi1ONzMwTG9XUko1NDlz?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "DIG",
+   "spolka": "Digital Network",
+   "tytul": "Digital Network (DIG) - Kalendarium - terminy",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41Sk9BcmVDeUNPUmhudGxRM1FPSnljZk0tcWwtbHNnOFFOVE0tYU9CQTlvTUVyNlJPUE5qMk80eFhPdUhvU0ZaTWswNWt0V2JUZzNKWmlnbFJFSHBnV0szemd2d0c5cTNjRDhEVnJENXE3Zw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "MU",
+   "spolka": "Micron",
+   "tytul": "Kwartalne wyniki Micron powyżej oczekiwań, ale akcje tracą ponad 5%",
+   "streszczenie": "",
+   "zrodlo": "Strefa Inwestorów",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVHl3MkN5QU9BUERPNUVZLXB5V0NnRVJhOC1XWGpWcTd2cVZCMEJuekgxZ0RabkYtZ2RkM2QzbVdkMWJEcGhWVFNURWhCRm5SaldjdURjLWdqRGJUbm1aN19faHRxVzY2akJjd0d4SGNDaXB6ektaTGU5S0RvYzQ4V1hDLTVhUFJqNTBtOGVtY25TbnJKQTdWb202YVA0Z1hTUWpUYjJHSngyWjNLWmNmYmpxVQ?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "MU",
+   "spolka": "Micron",
+   "tytul": "Akcje Micron spadają mimo rekordowego kwartału i silnych prognoz",
+   "streszczenie": "",
+   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHoyZWZvTTc2MzlaOUJ0OG5qRTltbEJnUFZKT1FJLU8zb2RWSGkzX1FsSnEzWVlwMkZoMjhBWFlfN1UwcmhXNUVWbG0zaFJadjJZS0dlVXJhVFdqOE13NExaUUkwTFFXUk16Q2tramJuNHp4eUFQcU9pY1dtWnozOUg4QThHbWpqRVRKenZndHphaDhrM01ZZWFoZEdaMDdBUlAxaHA3Vzkwdw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "MU",
+   "spolka": "Micron",
+   "tytul": "Przed sesją na Wall Street: odbicie po przecenie. Technologiczne spółki i półprzewodniki znów na oku inwestorów",
+   "streszczenie": "",
+   "zrodlo": "pb.pl",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZlVhODBWSUY4X1RrU19vQ1puaDFUNDI5WXVMWEhBWEVsdGlpazIwbTFFQlRWTVlNUlpjWEpZTUM5X1d4UFBsb1dZcXgzUXM2RVhYWW8wc19VSUZOZVM0RVNFSk5PVnN6UWZDYVV5M1FubkJwX2xlVHdoc0NGdGtIa2s1V2dhT3JHLUdOYjNjVzdhN0ZITnJEV09BNDBHQkpYTFFHOVZEWDM5S0xDdFZEeEwtMlFQaHJBSEhWYlRsRkR6aERVSjVCZmUyUjNvS1I4?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Dlaczego akcje NVIDIA gwałtownie rosną?",
+   "streszczenie": "",
+   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRXlMZ0hSeGc4WGhnZUxLY3pBMHlSOEptb3BnclE3NWtmWEdwamVtMTJJd2k4WlFObTRWZXRmUTBNdkJWU21BbWJsYVRsT2hZQURIdVRJV0hqcUhuczgwaGhrSVh0T1ZrMEI0SGdwQkNtSTNZOEpZWEN0c01pZXAyRXl1S1J2dm1MZGlGY2Qxc09XNklZVUlyaG5rM0UxQmRJ?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "SNT",
+   "spolka": "Synektik",
+   "tytul": "Synektik (SNT) - Kalendarium - terminy",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MNU96NzQyeUl0REFRMFhxcXVpd2RjTG1ZSzMzUjRnbEl0Tjh2ZmtiNzVZVU0zU3JWbmNuNmx2VGxhQXhlTDllSlIteVgzWVVhdWFXNE1nZER0c1ltSzFEUUdobHlQZmtO?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-16",
    "ticker": "ASB",
    "spolka": "Asbis",
@@ -161,6 +321,16 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-16",
+   "ticker": "DIA",
+   "spolka": "Diagnostyka",
+   "tytul": "Diagnostyka [DIA] – profil spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CTFFEZ0lucU1Saks3NHlKVXIwcW5BcXNlUjBSUEhlNFdUUkVGdmsyWHo4X01SZlBjX29ueEFIOHF5NzlBdUZQV3hkX183WDlrX2RVUHJQeEVnTE5SbmNFcTV5anNXZw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-15",
    "ticker": "ANT",
    "spolka": "Anthropic",
@@ -199,6 +369,36 @@
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTUNNbEpZMWpmLWdYamZRSURqamNwajEtNWMtcGFOTW1RN3d1eXVFa0ZVMU9kSkV2LXpocUxIYlFhY0FQV29TVVZwR1E0R2VRcnBGemd4QTNyR3UycUFIa3V3eDJXWVlvanpxTnhkcUIycjFHLW1qWWRRR0RxOENrRGEtanhsUGtVbnVzM29iTFRFa2s1VEJCcFdOYkpWbVlNVHB2RWFIM2NJdVZwOXotUWloQy1BZw?oc=5",
    "wydzwiek": "negatywna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "Akcje banków idą mocno w dół na GPW. Najmocniej traci PKO BP",
+   "streszczenie": "",
+   "zrodlo": "XYZ",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0Zia3dQbmpINU5VQllFNnNGUjBLRndOZXlrd2RjMzlvU1FNZl9IdFN6amp1T2FSZXhFRW9zb1ZMMWU0NzFlRGFVX1Njd3J3d25ERFc5ZVBKZUpTZFhEd1BWVV9rMnpQeWtKMXlOOV83MW5IYVBiSVd2M0FIR2c5Rkc3ck9MRktPWEJhanZaUmVVSFNo?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "ASBISc Enterprises PLC: akcje, notowania i kurs ASB.PL",
+   "streszczenie": "",
+   "zrodlo": "XTB.com",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE52b2w4NWhCVjFvNkM3alUwS1oweC1waG1pQjNibEtDMlk5U0h1QWpCZFF6RU9FU2U2cVRwSENMNEZ4WU43dmZxS3hB?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Wielki zwrot na akcjach Nvidii. Inwestorzy tracą cierpliwość?",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU0xaaU9nRE9LMlZpb0JzdExvaWx1Qm0zdWJBLWtHS3luZUFHNi1tTkdENDExdjZNclVySEdocGs2V2VNQ3pTZWtkUEJHU2pCREZheERRbkNzVkY5R3p5cmRTeUF0Y3hWRG4wRGZsTmtqRl9XY0lvRWRqSWZzU25DR3lMUjJ0VVRqV0l5dXV2Vm01clRzZEZTeTU1MGVRYWpVLVpjd0ZaS2VRajRN?oc=5",
+   "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-14",
@@ -699,66 +899,6 @@
    "zrodlo": "TradingView",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Cd2RnN3VENjFNUWlOOTJfY1E5dkFBZWlFWm1hbFlwYVZJbnFnNU45ZXhKX2RXMDZHdWcxOEFjSjMtRVlpUGdTRV8wcWpGakhsbnJCRTBlVURLakc0VGV4dnYwNVlXYlE?oc=5",
    "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-10",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Dlaczego akcje Broadcom rosną dzisiaj?",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHpwZF96TVRuQ0FjaHE2V3lSTW1OQ1hMRWFHR0FrYm1wQmR6MG8zYjkzdkhORDBmQTJFY2dzUnBiMjF3dDJEcFlNcWFMNnUyTEt5c0FmUlE0YmgzaXI2NlU1Um1uOUQzVW9Qazc2X2s4LUEzWDJQbmFmRV9uN0I1M2hlSXJaN3FKVlpnYWpBTnhYcGhVQ0tNOWo3WXlIZVk?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-10",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Raport 10-Q Nvidii: możliwe kary eksportowe i wezwanie sądowe",
-   "streszczenie": "Opóźniony raport kwartalny ostrzega przed możliwymi karami za naruszenie kontroli eksportu i ujawnia wezwanie ławy przysięgłych ws. kontaktów z firmą Megaspeed. Trwa wewnętrzne dochodzenie wobec kadry, a pensja podstawowa CEO została obniżona do 1 USD.",
-   "zrodlo": "finviz.com",
-   "url": "https://finviz.com/news/432103/nvidia-shares-trade-near-flat-as-delayed-quarterly-filing-discloses-potential-export-control-fines-and-financing-risks",
-   "wydzwiek": "negatywna"
-  },
-  {
-   "data": "2026-12-10",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Orlen, KGHM, CD Projekt i 50 innych wykresów. Analiza techniczna akcji z GPW odc. 128",
-   "streszczenie": "",
-   "zrodlo": "pb.pl",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHlKbHpMRzZDcEZyLTJOSS1lYkNzQ0lONmJMYXR3eEdiMjRTUDZaSVhNSHA5aFNTNWVKX1U1R3g2NWlFTGNDczdfZjljRjYwTkc3WmpRanM3X2JFOThPSjFxOS0zSm5GZC1DV2laZnJrc0ZYVXpweWN6eUFWTFVlT1FaX3cyTjJFdTRiYnZqWHZUTXlzeFJCcjVYZTk1X0NranJESm5fOEVDWVk?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-10",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "Wyraźne spadki na Wall Street. AI ciągnie indeksy w dół, Nvidia tanieje",
-   "streszczenie": "",
-   "zrodlo": "pb.pl",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFFiTW5mcUt6WWpHeFhFc2J2OEVseEhYTDRLUEFoTmhGWDNrR0RqSjNkLWF1ZHc2WUNyLV9zWTllalZkSUNwVXJrZ1p0b3JmTUlSZWtrZWN1RFlsTTA0cWF3UVlWa3NqVE54Zk1EWFJWb3lxdnVJMzZQRmJOekVIVE0zQll0QnloTVhTWmM0NGJDQzRPVkU2WWc3cw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-10",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Wyniki Broadcom: czy akcje AVGO są niedowartościowane?",
-   "streszczenie": "",
-   "zrodlo": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSTlwWkxtV1dxY2RKUVRrSEE3cTljdTNKdnZxR0NjZFNqMGNNZ1E4cHJvQzB0Qk9nVU8yTjNrUE9tZE84OUNsdkR1RTdJc1p6bV9mY1dYdlVHRXpKcjJ6clByY3ZkeVl0aTY2YVZpc1o4c0NCa3BENDhaQXJVSXZTU0ZPNmJreTRqSmJGb3daRGNMdDkyeUlhWW9iMVBWQ0FVWEJET25oeHJLSkVt?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-09",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Zamieszanie we władzach Nvidii",
-   "streszczenie": "Jensen Huang został odwołany i po 11 dniach przywrócony na stanowisko CEO, co wywołało dużą zmienność na rynku spółek AI.",
-   "zrodlo": "stocktwits.com",
-   "url": "https://stocktwits.com/news-articles/markets/equity/avgo-stock-gains-after-hours-broadcom-tops-q4-estimates-as-ai-silicon-surge-fuels-record-quarter/cN5ZknRR9D7",
-   "wydzwiek": "negatywna"
   }
  ]
 }
