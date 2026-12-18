@@ -2,1303 +2,1298 @@
  "opis": "Wartość obecnego składu portfela w kolejnych dniach (symulacja wstecz).",
  "rows": [
   {
-   "data": "2025-12-17",
-   "wartosc_pln": 86646.19,
-   "koszt_pln": 121199.72
-  },
-  {
    "data": "2025-12-18",
-   "wartosc_pln": 88025.08,
+   "wartosc_pln": 87472.33,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-19",
-   "wartosc_pln": 89377.9,
+   "wartosc_pln": 89012.74,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-22",
-   "wartosc_pln": 90649.95,
+   "wartosc_pln": 90304.73,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-23",
-   "wartosc_pln": 91386.1,
+   "wartosc_pln": 91182.48,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-24",
-   "wartosc_pln": 91407.58,
+   "wartosc_pln": 91220.09,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-25",
-   "wartosc_pln": 91407.58,
+   "wartosc_pln": 91220.09,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-26",
-   "wartosc_pln": 91564.28,
+   "wartosc_pln": 91411.03,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-29",
-   "wartosc_pln": 91695.53,
+   "wartosc_pln": 91492.89,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-30",
-   "wartosc_pln": 92213.64,
+   "wartosc_pln": 92019.05,
    "koszt_pln": 121199.72
   },
   {
    "data": "2025-12-31",
-   "wartosc_pln": 92137.63,
+   "wartosc_pln": 91875.07,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-01",
-   "wartosc_pln": 92137.63,
+   "wartosc_pln": 91875.07,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-02",
-   "wartosc_pln": 93846.86,
+   "wartosc_pln": 93612.02,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-05",
-   "wartosc_pln": 94575.1,
+   "wartosc_pln": 94264.03,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-06",
-   "wartosc_pln": 95376.36,
+   "wartosc_pln": 95071.6,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-07",
-   "wartosc_pln": 95398.03,
+   "wartosc_pln": 95088.49,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-08",
-   "wartosc_pln": 95209.76,
+   "wartosc_pln": 94701.17,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-09",
-   "wartosc_pln": 96894.17,
+   "wartosc_pln": 96609.95,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-12",
-   "wartosc_pln": 96526.44,
+   "wartosc_pln": 96373.82,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-13",
-   "wartosc_pln": 96872.35,
+   "wartosc_pln": 96762.84,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-14",
-   "wartosc_pln": 96018.12,
+   "wartosc_pln": 95642.44,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-15",
-   "wartosc_pln": 97030.73,
+   "wartosc_pln": 96711.5,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-16",
-   "wartosc_pln": 98155.58,
+   "wartosc_pln": 97992.57,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-19",
-   "wartosc_pln": 97217.01,
+   "wartosc_pln": 97054.06,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-20",
-   "wartosc_pln": 96899.57,
+   "wartosc_pln": 96393.37,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-21",
-   "wartosc_pln": 98201.81,
+   "wartosc_pln": 97626.09,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-22",
-   "wartosc_pln": 99098.22,
+   "wartosc_pln": 98464.3,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-23",
-   "wartosc_pln": 98482.29,
+   "wartosc_pln": 97754.39,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-26",
-   "wartosc_pln": 98952.0,
+   "wartosc_pln": 98316.04,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-27",
-   "wartosc_pln": 99691.21,
+   "wartosc_pln": 99198.2,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-28",
-   "wartosc_pln": 99145.36,
+   "wartosc_pln": 98664.54,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-29",
-   "wartosc_pln": 99681.18,
+   "wartosc_pln": 99154.23,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-01-30",
-   "wartosc_pln": 100159.24,
+   "wartosc_pln": 99639.52,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-02",
-   "wartosc_pln": 101855.95,
+   "wartosc_pln": 101331.16,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-03",
-   "wartosc_pln": 101463.49,
+   "wartosc_pln": 100741.53,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-04",
-   "wartosc_pln": 98776.69,
+   "wartosc_pln": 97835.79,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-05",
-   "wartosc_pln": 97548.15,
+   "wartosc_pln": 96650.13,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-06",
-   "wartosc_pln": 100068.36,
+   "wartosc_pln": 99572.17,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-09",
-   "wartosc_pln": 100780.76,
+   "wartosc_pln": 100483.4,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-10",
-   "wartosc_pln": 99734.09,
+   "wartosc_pln": 99376.08,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-11",
-   "wartosc_pln": 100788.7,
+   "wartosc_pln": 100471.64,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-12",
-   "wartosc_pln": 100219.98,
+   "wartosc_pln": 99697.05,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-13",
-   "wartosc_pln": 99586.18,
+   "wartosc_pln": 98955.38,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-16",
-   "wartosc_pln": 99564.33,
+   "wartosc_pln": 98934.61,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-17",
-   "wartosc_pln": 99518.1,
+   "wartosc_pln": 99017.1,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-18",
-   "wartosc_pln": 101323.46,
+   "wartosc_pln": 100839.7,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-19",
-   "wartosc_pln": 101454.58,
+   "wartosc_pln": 100977.1,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-20",
-   "wartosc_pln": 102367.77,
+   "wartosc_pln": 101864.66,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-23",
-   "wartosc_pln": 102201.21,
+   "wartosc_pln": 101659.08,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-24",
-   "wartosc_pln": 102325.22,
+   "wartosc_pln": 101695.44,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-25",
-   "wartosc_pln": 102740.35,
+   "wartosc_pln": 102232.74,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-26",
-   "wartosc_pln": 101444.37,
+   "wartosc_pln": 100746.78,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-02-27",
-   "wartosc_pln": 101046.44,
+   "wartosc_pln": 100310.13,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-02",
-   "wartosc_pln": 101054.01,
+   "wartosc_pln": 100299.36,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-03",
-   "wartosc_pln": 98338.61,
+   "wartosc_pln": 97476.28,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-04",
-   "wartosc_pln": 101034.97,
+   "wartosc_pln": 100241.66,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-05",
-   "wartosc_pln": 100530.6,
+   "wartosc_pln": 100017.46,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-06",
-   "wartosc_pln": 98174.08,
+   "wartosc_pln": 97615.96,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-09",
-   "wartosc_pln": 99980.84,
+   "wartosc_pln": 99704.08,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-10",
-   "wartosc_pln": 101941.35,
+   "wartosc_pln": 101610.81,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-11",
-   "wartosc_pln": 102372.87,
+   "wartosc_pln": 102020.58,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-12",
-   "wartosc_pln": 100492.3,
+   "wartosc_pln": 100036.67,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-13",
-   "wartosc_pln": 101254.59,
+   "wartosc_pln": 100536.63,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-16",
-   "wartosc_pln": 102157.35,
+   "wartosc_pln": 101490.66,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-17",
-   "wartosc_pln": 101726.39,
+   "wartosc_pln": 100997.14,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-18",
-   "wartosc_pln": 102861.83,
+   "wartosc_pln": 102035.52,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-19",
-   "wartosc_pln": 101977.93,
+   "wartosc_pln": 101216.87,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-20",
-   "wartosc_pln": 99554.35,
+   "wartosc_pln": 98625.4,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-23",
-   "wartosc_pln": 100731.01,
+   "wartosc_pln": 100019.29,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-24",
-   "wartosc_pln": 100393.88,
+   "wartosc_pln": 99612.84,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-25",
-   "wartosc_pln": 100740.33,
+   "wartosc_pln": 99969.86,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-26",
-   "wartosc_pln": 98530.97,
+   "wartosc_pln": 97583.99,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-27",
-   "wartosc_pln": 97333.02,
+   "wartosc_pln": 96216.84,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-30",
-   "wartosc_pln": 96274.65,
+   "wartosc_pln": 95021.51,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-03-31",
-   "wartosc_pln": 100112.95,
+   "wartosc_pln": 99155.87,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-01",
-   "wartosc_pln": 102495.35,
+   "wartosc_pln": 101623.0,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-02",
-   "wartosc_pln": 101660.8,
+   "wartosc_pln": 100802.89,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-03",
-   "wartosc_pln": 101501.44,
+   "wartosc_pln": 100646.7,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-06",
-   "wartosc_pln": 101790.81,
+   "wartosc_pln": 100933.85,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-07",
-   "wartosc_pln": 100404.09,
+   "wartosc_pln": 99911.46,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-08",
-   "wartosc_pln": 104621.44,
+   "wartosc_pln": 104438.08,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-09",
-   "wartosc_pln": 105701.55,
+   "wartosc_pln": 105596.23,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-10",
-   "wartosc_pln": 107766.8,
+   "wartosc_pln": 107964.61,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-13",
-   "wartosc_pln": 108972.24,
+   "wartosc_pln": 109319.06,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-14",
-   "wartosc_pln": 111126.16,
+   "wartosc_pln": 111488.11,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-15",
-   "wartosc_pln": 110737.85,
+   "wartosc_pln": 111385.47,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-16",
-   "wartosc_pln": 110453.3,
+   "wartosc_pln": 111133.2,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-17",
-   "wartosc_pln": 112821.79,
+   "wartosc_pln": 113645.25,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-20",
-   "wartosc_pln": 113076.12,
+   "wartosc_pln": 113777.32,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-21",
-   "wartosc_pln": 111821.2,
+   "wartosc_pln": 112567.4,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-22",
-   "wartosc_pln": 113192.96,
+   "wartosc_pln": 114310.9,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-23",
-   "wartosc_pln": 111392.97,
+   "wartosc_pln": 112469.16,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-24",
-   "wartosc_pln": 112286.59,
+   "wartosc_pln": 113413.16,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-27",
-   "wartosc_pln": 113336.5,
+   "wartosc_pln": 114375.59,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-28",
-   "wartosc_pln": 111403.75,
+   "wartosc_pln": 112114.18,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-29",
-   "wartosc_pln": 111671.44,
+   "wartosc_pln": 112485.27,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-04-30",
-   "wartosc_pln": 111581.8,
+   "wartosc_pln": 112616.35,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-01",
-   "wartosc_pln": 112343.76,
+   "wartosc_pln": 113448.5,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-04",
-   "wartosc_pln": 113105.14,
+   "wartosc_pln": 114118.36,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-05",
-   "wartosc_pln": 113907.6,
+   "wartosc_pln": 115121.27,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-06",
-   "wartosc_pln": 115994.2,
+   "wartosc_pln": 117160.05,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-07",
-   "wartosc_pln": 116230.23,
+   "wartosc_pln": 117162.02,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-08",
-   "wartosc_pln": 119002.5,
+   "wartosc_pln": 120248.42,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-11",
-   "wartosc_pln": 119856.2,
+   "wartosc_pln": 121075.94,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-12",
-   "wartosc_pln": 118561.05,
+   "wartosc_pln": 119621.11,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-13",
-   "wartosc_pln": 120613.75,
+   "wartosc_pln": 121633.16,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-14",
-   "wartosc_pln": 121568.38,
+   "wartosc_pln": 123000.47,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-15",
-   "wartosc_pln": 119517.31,
+   "wartosc_pln": 120695.42,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-18",
-   "wartosc_pln": 118080.16,
+   "wartosc_pln": 119174.24,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-19",
-   "wartosc_pln": 117016.76,
+   "wartosc_pln": 117935.54,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-20",
-   "wartosc_pln": 119837.31,
+   "wartosc_pln": 120884.98,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-21",
-   "wartosc_pln": 120944.37,
+   "wartosc_pln": 121928.64,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-22",
-   "wartosc_pln": 120830.03,
+   "wartosc_pln": 121807.57,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-25",
-   "wartosc_pln": 121909.92,
+   "wartosc_pln": 122882.2,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-26",
-   "wartosc_pln": 122752.06,
+   "wartosc_pln": 123868.08,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-27",
-   "wartosc_pln": 121606.09,
+   "wartosc_pln": 122719.69,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-28",
-   "wartosc_pln": 123479.44,
+   "wartosc_pln": 124680.9,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-05-29",
-   "wartosc_pln": 124853.61,
+   "wartosc_pln": 126420.24,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-01",
-   "wartosc_pln": 126533.91,
+   "wartosc_pln": 128336.96,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-02",
-   "wartosc_pln": 127882.34,
+   "wartosc_pln": 130080.0,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-03",
-   "wartosc_pln": 129290.9,
+   "wartosc_pln": 131457.58,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-04",
-   "wartosc_pln": 128578.86,
+   "wartosc_pln": 129643.1,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-05",
-   "wartosc_pln": 125427.65,
+   "wartosc_pln": 125883.46,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-08",
-   "wartosc_pln": 127679.38,
+   "wartosc_pln": 128342.07,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-09",
-   "wartosc_pln": 128008.13,
+   "wartosc_pln": 128585.33,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-10",
-   "wartosc_pln": 126865.67,
+   "wartosc_pln": 127075.61,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-11",
-   "wartosc_pln": 130961.65,
+   "wartosc_pln": 131420.6,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-12",
-   "wartosc_pln": 133362.8,
+   "wartosc_pln": 133755.27,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-15",
-   "wartosc_pln": 136652.9,
+   "wartosc_pln": 137261.36,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-16",
-   "wartosc_pln": 136074.25,
+   "wartosc_pln": 136367.51,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-17",
-   "wartosc_pln": 135664.46,
+   "wartosc_pln": 136253.15,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-18",
-   "wartosc_pln": 140318.76,
+   "wartosc_pln": 141257.98,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-19",
-   "wartosc_pln": 141354.36,
+   "wartosc_pln": 142295.86,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-22",
-   "wartosc_pln": 144688.25,
+   "wartosc_pln": 145274.51,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-23",
-   "wartosc_pln": 139507.88,
+   "wartosc_pln": 139873.46,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-24",
-   "wartosc_pln": 138030.03,
+   "wartosc_pln": 138433.83,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-25",
-   "wartosc_pln": 144300.16,
+   "wartosc_pln": 144643.98,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-26",
-   "wartosc_pln": 141340.27,
+   "wartosc_pln": 141421.86,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-29",
-   "wartosc_pln": 141997.85,
+   "wartosc_pln": 142219.34,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-06-30",
-   "wartosc_pln": 146496.31,
+   "wartosc_pln": 146818.14,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-01",
-   "wartosc_pln": 144024.99,
+   "wartosc_pln": 144188.27,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-02",
-   "wartosc_pln": 140892.12,
+   "wartosc_pln": 140887.8,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-03",
-   "wartosc_pln": 143285.72,
+   "wartosc_pln": 143281.41,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-06",
-   "wartosc_pln": 144975.77,
+   "wartosc_pln": 145223.91,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-07",
-   "wartosc_pln": 144431.67,
+   "wartosc_pln": 144621.41,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-08",
-   "wartosc_pln": 147484.57,
+   "wartosc_pln": 148013.33,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-09",
-   "wartosc_pln": 148961.15,
+   "wartosc_pln": 149723.1,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-10",
-   "wartosc_pln": 153024.49,
+   "wartosc_pln": 153771.5,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-13",
-   "wartosc_pln": 150094.06,
+   "wartosc_pln": 150536.29,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-14",
-   "wartosc_pln": 152641.61,
+   "wartosc_pln": 153182.86,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-15",
-   "wartosc_pln": 150770.26,
+   "wartosc_pln": 151406.63,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-16",
-   "wartosc_pln": 146907.33,
+   "wartosc_pln": 147167.1,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-17",
-   "wartosc_pln": 143460.76,
+   "wartosc_pln": 143653.36,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-20",
-   "wartosc_pln": 142805.89,
+   "wartosc_pln": 143137.18,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-21",
-   "wartosc_pln": 145899.97,
+   "wartosc_pln": 146389.07,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-22",
-   "wartosc_pln": 146408.64,
+   "wartosc_pln": 147094.11,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-23",
-   "wartosc_pln": 146520.34,
+   "wartosc_pln": 147123.49,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-24",
-   "wartosc_pln": 144096.29,
+   "wartosc_pln": 144499.85,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-27",
-   "wartosc_pln": 141900.74,
+   "wartosc_pln": 142327.14,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-28",
-   "wartosc_pln": 138401.81,
+   "wartosc_pln": 138786.41,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-29",
-   "wartosc_pln": 136090.94,
+   "wartosc_pln": 136273.91,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-30",
-   "wartosc_pln": 140409.87,
+   "wartosc_pln": 140921.08,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-07-31",
-   "wartosc_pln": 139607.56,
+   "wartosc_pln": 140142.74,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-03",
-   "wartosc_pln": 140799.53,
+   "wartosc_pln": 141388.41,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-04",
-   "wartosc_pln": 145220.78,
+   "wartosc_pln": 146297.61,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-05",
-   "wartosc_pln": 145657.49,
+   "wartosc_pln": 146732.31,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-06",
-   "wartosc_pln": 144351.75,
+   "wartosc_pln": 145466.78,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-07",
-   "wartosc_pln": 144774.33,
+   "wartosc_pln": 146026.18,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-10",
-   "wartosc_pln": 145209.36,
+   "wartosc_pln": 146358.16,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-11",
-   "wartosc_pln": 145888.85,
+   "wartosc_pln": 146921.22,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-12",
-   "wartosc_pln": 147108.99,
+   "wartosc_pln": 148141.64,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-13",
-   "wartosc_pln": 150191.85,
+   "wartosc_pln": 151259.29,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-14",
-   "wartosc_pln": 150803.67,
+   "wartosc_pln": 151406.25,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-17",
-   "wartosc_pln": 151158.33,
+   "wartosc_pln": 151747.88,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-18",
-   "wartosc_pln": 147403.89,
+   "wartosc_pln": 147764.28,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-19",
-   "wartosc_pln": 147829.66,
+   "wartosc_pln": 147863.23,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-20",
-   "wartosc_pln": 146890.38,
+   "wartosc_pln": 146952.19,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-21",
-   "wartosc_pln": 146004.66,
+   "wartosc_pln": 146147.78,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-24",
-   "wartosc_pln": 143318.08,
+   "wartosc_pln": 143282.59,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-25",
-   "wartosc_pln": 144495.96,
+   "wartosc_pln": 144423.27,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-26",
-   "wartosc_pln": 144130.18,
+   "wartosc_pln": 144036.39,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-27",
-   "wartosc_pln": 146127.54,
+   "wartosc_pln": 146329.27,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-28",
-   "wartosc_pln": 144752.49,
+   "wartosc_pln": 144903.37,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-08-31",
-   "wartosc_pln": 145098.72,
+   "wartosc_pln": 145278.95,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-01",
-   "wartosc_pln": 143708.37,
+   "wartosc_pln": 143876.54,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-02",
-   "wartosc_pln": 143855.26,
+   "wartosc_pln": 143978.01,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-03",
-   "wartosc_pln": 144038.74,
+   "wartosc_pln": 143973.23,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-04",
-   "wartosc_pln": 148516.63,
+   "wartosc_pln": 148465.0,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-07",
-   "wartosc_pln": 152807.63,
+   "wartosc_pln": 152756.08,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-08",
-   "wartosc_pln": 153156.37,
+   "wartosc_pln": 153302.81,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-09",
-   "wartosc_pln": 155010.78,
+   "wartosc_pln": 155079.44,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-10",
-   "wartosc_pln": 153955.07,
+   "wartosc_pln": 153957.85,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-11",
-   "wartosc_pln": 153837.02,
+   "wartosc_pln": 153861.43,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-14",
-   "wartosc_pln": 151456.06,
+   "wartosc_pln": 151155.96,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-15",
-   "wartosc_pln": 152368.75,
+   "wartosc_pln": 151965.52,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-16",
-   "wartosc_pln": 154768.14,
+   "wartosc_pln": 154369.73,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-17",
-   "wartosc_pln": 159010.29,
+   "wartosc_pln": 158755.86,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-18",
-   "wartosc_pln": 164245.68,
+   "wartosc_pln": 164187.35,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-21",
-   "wartosc_pln": 167035.94,
+   "wartosc_pln": 167073.49,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-22",
-   "wartosc_pln": 167818.41,
+   "wartosc_pln": 167891.63,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-23",
-   "wartosc_pln": 165072.97,
+   "wartosc_pln": 164964.36,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-24",
-   "wartosc_pln": 163538.88,
+   "wartosc_pln": 163339.86,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-25",
-   "wartosc_pln": 164859.64,
+   "wartosc_pln": 164708.52,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-28",
-   "wartosc_pln": 163046.25,
+   "wartosc_pln": 162832.5,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-29",
-   "wartosc_pln": 164923.79,
+   "wartosc_pln": 164816.28,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-09-30",
-   "wartosc_pln": 165330.63,
+   "wartosc_pln": 165148.18,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-01",
-   "wartosc_pln": 165724.33,
+   "wartosc_pln": 165394.07,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-02",
-   "wartosc_pln": 165819.59,
+   "wartosc_pln": 165711.89,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-05",
-   "wartosc_pln": 166511.41,
+   "wartosc_pln": 166547.2,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-06",
-   "wartosc_pln": 165392.56,
+   "wartosc_pln": 165686.6,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-07",
-   "wartosc_pln": 165929.19,
+   "wartosc_pln": 166238.75,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-08",
-   "wartosc_pln": 162317.47,
+   "wartosc_pln": 162306.9,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-09",
-   "wartosc_pln": 162938.93,
+   "wartosc_pln": 162955.7,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-12",
-   "wartosc_pln": 164258.16,
+   "wartosc_pln": 164141.5,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-13",
-   "wartosc_pln": 161941.63,
+   "wartosc_pln": 161875.62,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-14",
-   "wartosc_pln": 159239.97,
+   "wartosc_pln": 158958.28,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-15",
-   "wartosc_pln": 156148.31,
+   "wartosc_pln": 155829.88,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-16",
-   "wartosc_pln": 156087.95,
+   "wartosc_pln": 155468.08,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-19",
-   "wartosc_pln": 153448.63,
+   "wartosc_pln": 152940.21,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-20",
-   "wartosc_pln": 154114.57,
+   "wartosc_pln": 153602.07,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-21",
-   "wartosc_pln": 154629.66,
+   "wartosc_pln": 154184.77,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-22",
-   "wartosc_pln": 146889.04,
+   "wartosc_pln": 146161.09,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-23",
-   "wartosc_pln": 145276.03,
+   "wartosc_pln": 144510.71,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-26",
-   "wartosc_pln": 148656.71,
+   "wartosc_pln": 148037.65,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-27",
-   "wartosc_pln": 150815.83,
+   "wartosc_pln": 150453.03,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-28",
-   "wartosc_pln": 151577.93,
+   "wartosc_pln": 151402.19,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-29",
-   "wartosc_pln": 150924.69,
+   "wartosc_pln": 150615.22,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-10-30",
-   "wartosc_pln": 144268.28,
+   "wartosc_pln": 143589.23,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-02",
-   "wartosc_pln": 140708.15,
+   "wartosc_pln": 139950.89,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-03",
-   "wartosc_pln": 143793.79,
+   "wartosc_pln": 143229.55,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-04",
-   "wartosc_pln": 140727.26,
+   "wartosc_pln": 140039.16,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-05",
-   "wartosc_pln": 132161.26,
+   "wartosc_pln": 130809.34,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-06",
-   "wartosc_pln": 136216.57,
+   "wartosc_pln": 134899.52,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-09",
-   "wartosc_pln": 136880.39,
+   "wartosc_pln": 136072.89,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-10",
-   "wartosc_pln": 136993.79,
+   "wartosc_pln": 136432.72,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-11",
-   "wartosc_pln": 139620.26,
+   "wartosc_pln": 139318.02,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-12",
-   "wartosc_pln": 139923.31,
+   "wartosc_pln": 139996.31,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-13",
-   "wartosc_pln": 138248.77,
+   "wartosc_pln": 137976.38,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-16",
-   "wartosc_pln": 134843.97,
+   "wartosc_pln": 134298.27,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-17",
-   "wartosc_pln": 131565.93,
+   "wartosc_pln": 131184.12,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-18",
-   "wartosc_pln": 131094.89,
+   "wartosc_pln": 130961.72,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-19",
-   "wartosc_pln": 131838.65,
+   "wartosc_pln": 131556.82,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-20",
-   "wartosc_pln": 122411.44,
+   "wartosc_pln": 121268.8,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-23",
-   "wartosc_pln": 131308.05,
+   "wartosc_pln": 130351.29,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-24",
-   "wartosc_pln": 127089.95,
+   "wartosc_pln": 125873.55,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-25",
-   "wartosc_pln": 122660.67,
+   "wartosc_pln": 121435.37,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-26",
-   "wartosc_pln": 125159.45,
+   "wartosc_pln": 123938.07,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-27",
-   "wartosc_pln": 128096.5,
+   "wartosc_pln": 127111.47,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-11-30",
-   "wartosc_pln": 131629.5,
+   "wartosc_pln": 130883.14,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-01",
-   "wartosc_pln": 133639.59,
+   "wartosc_pln": 133255.86,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-02",
-   "wartosc_pln": 132128.75,
+   "wartosc_pln": 131714.14,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-03",
-   "wartosc_pln": 134938.08,
+   "wartosc_pln": 134597.76,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-04",
-   "wartosc_pln": 133369.89,
+   "wartosc_pln": 132474.34,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-07",
-   "wartosc_pln": 129879.16,
+   "wartosc_pln": 128846.78,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-08",
-   "wartosc_pln": 128661.59,
+   "wartosc_pln": 127666.58,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-09",
-   "wartosc_pln": 130470.01,
+   "wartosc_pln": 129562.59,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-10",
-   "wartosc_pln": 127851.16,
+   "wartosc_pln": 127072.41,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-11",
-   "wartosc_pln": 127918.24,
+   "wartosc_pln": 127714.1,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-14",
-   "wartosc_pln": 129540.89,
+   "wartosc_pln": 129280.53,
    "koszt_pln": 121199.72
   },
   {
    "data": "2026-12-15",
-   "wartosc_pln": 129923.31,
+   "wartosc_pln": 129700.59,
    "koszt_pln": 121199.72
   },
   {
@@ -1308,7 +1303,12 @@
   },
   {
    "data": "2026-12-17",
-   "wartosc_pln": 137882.43,
+   "wartosc_pln": 135164.19,
+   "koszt_pln": 121199.72
+  },
+  {
+   "data": "2026-12-18",
+   "wartosc_pln": 135164.19,
    "koszt_pln": 121199.72
   }
  ]
