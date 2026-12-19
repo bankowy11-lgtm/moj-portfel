@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-19T01:53+01:00",
+ "aktualizacja": "2026-12-19T11:50+01:00",
  "rows": [
   {
    "ticker": "ANT",
@@ -23,32 +23,32 @@
   {
    "ticker": "PEO",
    "nazwa": "Pekao",
-   "cena": 229.2,
+   "cena": 231.8,
    "waluta": "PLN",
-   "zmiana_1d_pct": 2.23,
+   "zmiana_1d_pct": 1.13,
    "uwagi": "",
    "yahoo": "PEO.WA",
-   "data_kursu": "2026-12-17"
+   "data_kursu": "2026-12-18"
   },
   {
    "ticker": "ASML",
    "nazwa": "ASML",
-   "cena": 1299.0,
+   "cena": 1322.6,
    "waluta": "EUR",
-   "zmiana_1d_pct": 5.95,
+   "zmiana_1d_pct": 1.82,
    "uwagi": "",
    "yahoo": "ASML.AS",
-   "data_kursu": "2026-12-17"
+   "data_kursu": "2026-12-18"
   },
   {
    "ticker": "ASB",
    "nazwa": "Asbis",
-   "cena": 165.4,
+   "cena": 162.1,
    "waluta": "PLN",
-   "zmiana_1d_pct": 5.48,
+   "zmiana_1d_pct": -2.0,
    "uwagi": "",
    "yahoo": "ASB.WA",
-   "data_kursu": "2026-12-17"
+   "data_kursu": "2026-12-18"
   },
   {
    "ticker": "AVGO",
@@ -63,22 +63,22 @@
   {
    "ticker": "DIA",
    "nazwa": "Diagnostyka",
-   "cena": 143.0,
+   "cena": 143.4,
    "waluta": "PLN",
-   "zmiana_1d_pct": -2.85,
+   "zmiana_1d_pct": 0.28,
    "uwagi": "",
    "yahoo": "DIA.WA",
-   "data_kursu": "2026-12-17"
+   "data_kursu": "2026-12-18"
   },
   {
    "ticker": "DIG",
    "nazwa": "Digital Network",
-   "cena": 318.0,
+   "cena": 313.4,
    "waluta": "PLN",
-   "zmiana_1d_pct": 5.3,
+   "zmiana_1d_pct": -1.45,
    "uwagi": "",
    "yahoo": "DIG.WA",
-   "data_kursu": "2026-12-17"
+   "data_kursu": "2026-12-18"
   },
   {
    "ticker": "MU",
@@ -122,20 +122,20 @@
   {
    "ticker": "S2B",
    "nazwa": "Syn2bio",
-   "cena": 52.0,
+   "cena": 51.56,
    "waluta": "PLN",
-   "zmiana_1d_pct": -1.1,
+   "zmiana_1d_pct": -0.85,
    "uwagi": "",
    "yahoo": "S2B.WA",
-   "data_kursu": "2026-12-17"
+   "data_kursu": "2026-12-18"
   },
   {
    "ticker": "SNT",
    "nazwa": "Synektik",
    "cena": 334.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": 2.33,
-   "uwagi": "",
+   "zmiana_1d_pct": null,
+   "uwagi": "kurs nieaktualny",
    "yahoo": "SNT.WA",
    "data_kursu": "2026-12-17"
   },
