@@ -1,57 +1,57 @@
 {
- "data": "2026-12-18",
- "skrot": "Portfel jest wart ok. 135,2 tys. zł, czyli ok. 11,5% więcej niż kosztował (+4% od wczoraj dzięki odbiciu spółek AI). Prawie połowa siedzi w 3 pozycjach, a ok. 38% w półprzewodnikach, które po wynikach Microna mogą dziś oddać część wzrostów.",
+ "data": "2026-12-19",
+ "skrot": "Portfel jest wart ok. 139,1 tys. zł, czyli ok. 14,7% więcej niż kosztował (+9% w tydzień, wczoraj praktycznie bez zmian). Prawie połowa siedzi w Digital Network, Synektiku z Syn2bio i ASML, a ok. 37% w półprzewodnikach.",
  "punkty": [
   {
    "typ": "r",
-   "tytul": "Prawie połowa w trzech pozycjach",
-   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18%) i Nvidia (ok. 10,6%) to razem ok. 48% portfela, a ASML dokłada kolejne ok. 10%. Przy takiej koncentracji jedna słabsza informacja ze spółki mocno odbija się na całym wyniku."
+   "tytul": "Koncentracja w kilku nazwach",
+   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18%) i ASML (ok. 11%) to razem ok. 48% portfela, a Nvidia i Asbis dokładają po ok. 10%. Pięć pozycji to ponad 2/3 wartości, więc pojedyncza zła wiadomość mocno odbija się na całości."
   },
   {
    "typ": "r",
-   "tytul": "Półprzewodniki: ok. 38% portfela i duże wahania",
-   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 51 tys. zł; wczoraj sektor zyskał 7–12% w jeden dzień, a tydzień wcześniej mocno tracił. SanDisk (ok. −50%) i Nvidia (ok. −22%) wciąż dają razem ok. 10 tys. zł straty na papierze."
+   "tytul": "Półprzewodniki: ok. 37% i duża zmienność",
+   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 51 tys. zł; w ciągu tygodnia sektor potrafił zmieniać się o 5–12% dziennie w obie strony. SanDisk (ok. −52%), Nvidia (ok. −20%) i Micron (ok. −15%) dają razem ok. 11,7 tys. zł straty na papierze."
   },
   {
    "typ": "r",
-   "tytul": "Micron: rekordowy kwartał, a kurs w dół",
-   "tekst": "Przychody ok. 63,6 mld USD i prognoza ok. 68 mld USD przebiły oczekiwania, ale akcje traciły po sesji ok. 5%, a prezes wskazał na wpływ kontroli eksportu i słabszego rynku konsumenckiego. Ceny w aplikacji jeszcze tego nie uwzględniają; reakcja może objąć też SanDisk."
+   "tytul": "Micron: rekord, ale rynek chciał więcej",
+   "tekst": "Po rekordowym kwartale i skupie akcji za 36 mld USD kurs stracił wczoraj ok. 6%, a kilka banków obniżyło ceny docelowe. To przypomina, że przy wysokich oczekiwaniach nawet bardzo dobre wyniki nie gwarantują wzrostu, co dotyczy też SanDisk."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (+162%), Digital Network (+37%) oraz Synektik z Syn2bio (ok. +37% łącznie) dają razem ok. 22 tys. zł zysku, więcej niż cały zysk portfela. Diagnostyka wygrała wieloletni kontrakt laboratoryjny w Szczecinie (ok. 18 mln zł rocznie)."
+   "tekst": "Asbis (ok. +176%), Digital Network (ok. +45%) oraz Synektik z Syn2bio (ok. +40% łącznie) dają razem ok. 24 tys. zł zysku, więcej niż cały zysk portfela. Digital Network wchodzi do mWIG40, co zwiększa widoczność spółki dla funduszy."
   },
   {
    "typ": "p",
-   "tytul": "Anthropic i Nvidia odbijają",
-   "tekst": "Doniesienia o ok. 17 mld USD finansowania zakupu chipów przez Anthropic podbiły wczoraj Nvidię o ok. 12%, a nowe rekomendacje banków wspierają kurs Anthropic (ok. +28% na pozycji, ok. 5% portfela). Rozmowy są wstępne i niepotwierdzone, a 5 stycznia kończy się kolejny lock-up."
+   "tytul": "Anthropic powyżej 2 bln USD wyceny",
+   "tekst": "Kurs wzrósł wczoraj o ok. 13% przed wejściem do Nasdaq-100 (21 grudnia); pozycja ma ok. +43% i ok. 5% portfela. Część popytu pochodzi z funduszy indeksowych, a 5 i 19 stycznia kończą się kolejne lock-upy, więc zmienność może pozostać wysoka."
   },
   {
    "typ": "r",
-   "tytul": "Ryzyko walutowe i regulacyjne",
-   "tekst": "Ok. 32% portfela jest w USD i ok. 10% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Dodatkowo zapowiadane w USA zasady dotyczące eksportu chipów do Chin dotyczą bezpośrednio Nvidii, ASML i Microna."
+   "tytul": "Waluty i regulacje",
+   "tekst": "Ok. 32% portfela jest w USD i ok. 11% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Polityka USA wobec eksportu chipów do Chin wciąż się zmienia i bezpośrednio dotyczy Nvidii, ASML i Microna."
   },
   {
    "typ": "i",
    "tytul": "SanDisk i Nvidia: sprawdź tezę",
-   "tekst": "Analitycy tną ceny docelowe (Wells Fargo dla SanDisk z 163 do 100 USD), a Citi spodziewa się słabszego rynku pamięci w I połowie 2027 r. Warto ocenić, czy pierwotny powód zakupu jest aktualny, zamiast kierować się samą ceną zakupu."
+   "tekst": "Analitycy tną ceny docelowe w pamięciach, a SanDisk widzi słabszy rynek konsumencki w 2027 r. Warto ocenić, czy pierwotny powód zakupu jest aktualny, zamiast kierować się samą ceną zakupu."
   },
   {
    "typ": "i",
-   "tytul": "Syn2bio: ważne dane na przełomie roku",
-   "tekst": "Wyniki analizy pośredniej badania III fazy SYN2 i wniosek do FDA spodziewane są na przełomie grudnia i stycznia; to zdarzenie binarne dla kursu (ok. 2,5% portfela). Spółka ubiega się też o do 50 mln zł dotacji z PARP."
+   "tytul": "Syn2bio: zdarzenie binarne na przełomie roku",
+   "tekst": "Wyniki analizy pośredniej badania SYN2 i wniosek do FDA spodziewane są na przełomie grudnia i stycznia, a spółka ubiega się o do 50 mln zł z PARP. Pozycja to ok. 2,4% portfela, ale reakcja kursu może być bardzo silna w obie strony."
   },
   {
    "typ": "i",
-   "tytul": "IKE: ostatnie dni limitu 2026",
-   "tekst": "Wpłaty w limicie na 2026 r. muszą być zaksięgowane do 31 grudnia, od stycznia rusza nowy limit. Kierowanie kolejnych wpłat do szerokiego ETF-u (np. MSCI World lub ACWI) jako trzonu i ustalenie limitu na jedną spółkę (np. 10%) stopniowo zmniejszałoby zależność od kilku nazw i jednego sektora."
+   "tytul": "IKE do 31.12, od stycznia OKI",
+   "tekst": "Wpłaty w limicie IKE na 2026 r. muszą być zaksięgowane do 31 grudnia, a od 1 stycznia startują Osobiste Konta Inwestycyjne (Pekao zapowiada ofertę na początek stycznia). Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu i limit na jedną spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw."
   }
  ],
  "wydarzenia": [
   {
    "data": "2026-12-21",
-   "tekst": "Anthropic wchodzi do indeksu Nasdaq-100; Broadcom: dzień ustalenia prawa do dywidendy 0,72 USD"
+   "tekst": "Anthropic wchodzi do indeksu Nasdaq-100; Digital Network w mWIG40 po korekcie indeksów; Broadcom: dzień ustalenia prawa do dywidendy 0,72 USD"
   },
   {
    "data": "2026-12-23",
@@ -63,7 +63,7 @@
   },
   {
    "data": "2027-01-01",
-   "tekst": "Nowy roczny limit wpłat na IKE"
+   "tekst": "Wchodzi w życie ustawa o OKI (Osobiste Konta Inwestycyjne); nowy roczny limit wpłat na IKE"
   },
   {
    "data": "2027-01-05",
