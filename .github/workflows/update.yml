@@ -4,6 +4,7 @@ on:
     - cron: "23 5 * * 2-6"   # rano (ok. 6:23 w Polsce) – zamknięcia z poprzedniego dnia
     - cron: "47 16 * * 1-5"  # po sesji na GPW (ok. 17:47)
     - cron: "37 21 * * 1-5"  # po sesji w USA (ok. 22:37)
+    - cron: "7 8-20 * * 1-5" # co godzinę w trakcie sesji (ok. 9:07–21:07), tylko kursy
   workflow_dispatch:
   push:
     paths: ["data/portfel.json", "scripts/**", ".github/workflows/**"]
@@ -22,6 +23,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -q yfinance pandas
       - run: python scripts/update.py
+        env:
+          SKIP_NEWS: ${{ github.event.schedule == '7 8-20 * * 1-5' && '1' || '0' }}
       - name: Commit
         run: |
           git config user.name "portfel-bot"

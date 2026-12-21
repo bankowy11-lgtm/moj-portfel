@@ -7,6 +7,7 @@ data/ceny.json, data/historia.json and data/news.json.
 import datetime as dt
 import email.utils
 import json
+import os
 import pathlib
 import re
 import urllib.parse
@@ -212,7 +213,8 @@ def main():
     ceny = update_prices(ceny, hist, fx)
     save("ceny", ceny)
     save("historia", build_history(portfel, ceny, hist, fx))
-    save("news", update_news(portfel))
+    if os.environ.get("SKIP_NEWS") != "1":  # godzinowe przebiegi w trakcie sesji: tylko kursy
+        save("news", update_news(portfel))
 
 
 if __name__ == "__main__":
