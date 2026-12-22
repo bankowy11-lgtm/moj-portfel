@@ -1,65 +1,57 @@
 {
- "data": "2026-12-19",
- "skrot": "Portfel jest wart ok. 139,1 tys. zł, czyli ok. 14,7% więcej niż kosztował (+9% w tydzień, wczoraj praktycznie bez zmian). Prawie połowa siedzi w Digital Network, Synektiku z Syn2bio i ASML, a ok. 37% w półprzewodnikach.",
+ "data": "2026-12-22",
+ "skrot": "Portfel jest wart ok. 138,4 tys. zł, czyli ok. 14,2% więcej niż kosztował (ok. +6% w tydzień, w poniedziałek praktycznie bez zmian). Pięć pozycji to prawie 70% wartości, a półprzewodniki ok. 37%.",
  "punkty": [
   {
    "typ": "r",
    "tytul": "Koncentracja w kilku nazwach",
-   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18%) i ASML (ok. 11%) to razem ok. 48% portfela, a Nvidia i Asbis dokładają po ok. 10%. Pięć pozycji to ponad 2/3 wartości, więc pojedyncza zła wiadomość mocno odbija się na całości."
+   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18%), ASML i Nvidia (po ok. 11%) oraz Asbis (ok. 10%) to razem ok. 69% portfela. Przy takiej strukturze wynik całości zależy głównie od kilku spółek i ich pojedynczych komunikatów."
   },
   {
    "typ": "r",
-   "tytul": "Półprzewodniki: ok. 37% i duża zmienność",
-   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 51 tys. zł; w ciągu tygodnia sektor potrafił zmieniać się o 5–12% dziennie w obie strony. SanDisk (ok. −52%), Nvidia (ok. −20%) i Micron (ok. −15%) dają razem ok. 11,7 tys. zł straty na papierze."
+   "tytul": "Półprzewodniki: ok. 37% i wciąż duże wahania",
+   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 51 tys. zł. SanDisk (ok. −52%), Nvidia (ok. −20%) i Micron (ok. −16%) dają razem ok. 11,8 tys. zł straty na papierze, a ceny pamięci NAND spadły od października mniej więcej o połowę."
   },
   {
    "typ": "r",
-   "tytul": "Micron: rekord, ale rynek chciał więcej",
-   "tekst": "Po rekordowym kwartale i skupie akcji za 36 mld USD kurs stracił wczoraj ok. 6%, a kilka banków obniżyło ceny docelowe. To przypomina, że przy wysokich oczekiwaniach nawet bardzo dobre wyniki nie gwarantują wzrostu, co dotyczy też SanDisk."
+   "tytul": "Anthropic: koniec efektu indeksu",
+   "tekst": "W pierwszym dniu w Nasdaq-100 kurs spadł o ok. 4% na zamknięciu, po wcześniejszym rajdzie napędzanym zakupami funduszy pasywnych. Pozycja wciąż ma ok. +37% (ok. 5% portfela), ale 5 i 19 stycznia oraz 2 lutego wygasają kolejne lock-upy, a spółka ma też toczące się spory prawne o prawa autorskie."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (ok. +176%), Digital Network (ok. +45%) oraz Synektik z Syn2bio (ok. +40% łącznie) dają razem ok. 24 tys. zł zysku, więcej niż cały zysk portfela. Digital Network wchodzi do mWIG40, co zwiększa widoczność spółki dla funduszy."
+   "tekst": "Asbis (ok. +171%), Digital Network (ok. +43%) oraz Synektik z Syn2bio (ok. +39% łącznie) dają razem ok. 23,7 tys. zł zysku, więcej niż cały zysk portfela. Asbis drugi raz z rzędu przekroczył 1 mld USD miesięcznych przychodów (listopad: ok. 1,03 mld USD, +161% r/r)."
   },
   {
    "typ": "p",
-   "tytul": "Anthropic powyżej 2 bln USD wyceny",
-   "tekst": "Kurs wzrósł wczoraj o ok. 13% przed wejściem do Nasdaq-100 (21 grudnia); pozycja ma ok. +43% i ok. 5% portfela. Część popytu pochodzi z funduszy indeksowych, a 5 i 19 stycznia kończą się kolejne lock-upy, więc zmienność może pozostać wysoka."
+   "tytul": "ASML i Broadcom stabilniejsze w sektorze",
+   "tekst": "ASML (ok. +15%) i Broadcom (ok. +9%) są na plusie, a analitycy Wells Fargo i JPMorgan wskazują je jako mocniejsze nazwy na 2027 r. To częściowo równoważy słabość spółek pamięciowych w tej samej grupie."
   },
   {
    "typ": "r",
-   "tytul": "Waluty i regulacje",
-   "tekst": "Ok. 32% portfela jest w USD i ok. 11% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Polityka USA wobec eksportu chipów do Chin wciąż się zmienia i bezpośrednio dotyczy Nvidii, ASML i Microna."
+   "tytul": "Waluty",
+   "tekst": "Ok. 32% portfela jest w USD i ok. 11% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Dolar kosztuje obecnie ok. 4,14 zł."
   },
   {
    "typ": "i",
-   "tytul": "SanDisk i Nvidia: sprawdź tezę",
-   "tekst": "Analitycy tną ceny docelowe w pamięciach, a SanDisk widzi słabszy rynek konsumencki w 2027 r. Warto ocenić, czy pierwotny powód zakupu jest aktualny, zamiast kierować się samą ceną zakupu."
+   "tytul": "SanDisk i Micron: sprawdź tezę",
+   "tekst": "Rynek pamięci jest cykliczny: rekordowe wyniki nie zatrzymały spadków po słabszej prognozie dla NAND. Warto ocenić, czy pierwotny powód zakupu jest nadal aktualny, zamiast kierować się samą ceną zakupu."
   },
   {
    "typ": "i",
    "tytul": "Syn2bio: zdarzenie binarne na przełomie roku",
-   "tekst": "Wyniki analizy pośredniej badania SYN2 i wniosek do FDA spodziewane są na przełomie grudnia i stycznia, a spółka ubiega się o do 50 mln zł z PARP. Pozycja to ok. 2,4% portfela, ale reakcja kursu może być bardzo silna w obie strony."
+   "tekst": "Wyniki analizy pośredniej badania SYN2 i decyzja w sprawie do 50 mln zł z PARP mogą pojawić się w najbliższych tygodniach. Pozycja to ok. 2,4% portfela, ale reakcja kursu może być bardzo silna w obie strony."
   },
   {
    "typ": "i",
    "tytul": "IKE do 31.12, od stycznia OKI",
-   "tekst": "Wpłaty w limicie IKE na 2026 r. muszą być zaksięgowane do 31 grudnia, a od 1 stycznia startują Osobiste Konta Inwestycyjne (Pekao zapowiada ofertę na początek stycznia). Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu i limit na jedną spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw."
+   "tekst": "Wpłaty w limicie IKE na 2026 r. muszą być zaksięgowane do 31 grudnia, a od stycznia startują Osobiste Konta Inwestycyjne. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu i limit na jedną spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw."
   }
  ],
  "wydarzenia": [
   {
-   "data": "2026-12-21",
-   "tekst": "Anthropic wchodzi do indeksu Nasdaq-100; Digital Network w mWIG40 po korekcie indeksów; Broadcom: dzień ustalenia prawa do dywidendy 0,72 USD"
-  },
-  {
-   "data": "2026-12-23",
-   "tekst": "Nvidia: oczekiwana wypłata dywidendy ok. 0,25 USD na akcję (termin do potwierdzenia)"
-  },
-  {
    "data": "2026-12-31",
-   "tekst": "Ostatni dzień na wpłaty na IKE w limicie za 2026 r.; Broadcom wypłaca dywidendę"
+   "tekst": "Ostatni dzień na wpłaty na IKE w limicie za 2026 r.; Broadcom wypłaca dywidendę 0,72 USD na akcję"
   },
   {
    "data": "2027-01-01",
@@ -78,8 +70,16 @@
    "tekst": "Anthropic: koniec kolejnego lock-upu (do 353 mln akcji)"
   },
   {
+   "data": "2027-01-20",
+   "tekst": "Asbis: wstępne przychody za grudzień 2026 (data przybliżona, zwykle ok. 20. dnia miesiąca)"
+  },
+  {
    "data": "2027-01-27",
    "tekst": "ASML publikuje wyniki za IV kwartał 2026"
+  },
+  {
+   "data": "2027-02-02",
+   "tekst": "Anthropic: koniec kolejnego lock-upu (do 353 mln akcji)"
   }
  ]
 }
