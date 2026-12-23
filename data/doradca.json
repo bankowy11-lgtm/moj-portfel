@@ -1,51 +1,51 @@
 {
- "data": "2026-12-22",
- "skrot": "Portfel jest wart ok. 138,4 tys. zł, czyli ok. 14,2% więcej niż kosztował (ok. +6% w tydzień, w poniedziałek praktycznie bez zmian). Pięć pozycji to prawie 70% wartości, a półprzewodniki ok. 37%.",
+ "data": "2026-12-23",
+ "skrot": "Portfel jest wart ok. 138,2 tys. zł, ok. 14% więcej niż kosztował (ok. +4,6% w tydzień). Wtorkowa przecena chipów i Anthropic po ustawie eksportowej w USA nie jest jeszcze w kursach i może obniżyć wycenę o ok. 2–2,5 tys. zł.",
  "punkty": [
   {
    "typ": "r",
+   "tytul": "Ustawa eksportowa uderza w półprzewodniki",
+   "tekst": "Kongres USA przyjął ustawę zaostrzającą eksport chipów AI i narzędzi do ich produkcji do Chin; we wtorek indeks spółek chipowych stracił ok. 5%, Nvidia ok. 5%, ASML 2–4%. Półprzewodniki to ok. 37% portfela (ok. 51 tys. zł), więc taki jeden czynnik polityczny działa na ponad jedną trzecią wartości naraz."
+  },
+  {
+   "typ": "r",
    "tytul": "Koncentracja w kilku nazwach",
-   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18%), ASML i Nvidia (po ok. 11%) oraz Asbis (ok. 10%) to razem ok. 69% portfela. Przy takiej strukturze wynik całości zależy głównie od kilku spółek i ich pojedynczych komunikatów."
+   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18%), ASML, Nvidia i Asbis (po ok. 10–11%) to razem ok. 69% portfela. Wynik całości zależy więc głównie od kilku spółek i ich pojedynczych komunikatów."
   },
   {
    "typ": "r",
-   "tytul": "Półprzewodniki: ok. 37% i wciąż duże wahania",
-   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 51 tys. zł. SanDisk (ok. −52%), Nvidia (ok. −20%) i Micron (ok. −16%) dają razem ok. 11,8 tys. zł straty na papierze, a ceny pamięci NAND spadły od października mniej więcej o połowę."
+   "tytul": "Anthropic: druga sesja spadków",
+   "tekst": "Po wejściu do Nasdaq-100 kurs stracił ok. 4%, a we wtorek kolejne ok. 7% (do ok. 138 USD). Pozycja (ok. 5% portfela) wciąż ma kilkadziesiąt procent zysku, ale od 5 stycznia wygasają kolejne lock-upy, co może zwiększać podaż akcji."
   },
   {
    "typ": "r",
-   "tytul": "Anthropic: koniec efektu indeksu",
-   "tekst": "W pierwszym dniu w Nasdaq-100 kurs spadł o ok. 4% na zamknięciu, po wcześniejszym rajdzie napędzanym zakupami funduszy pasywnych. Pozycja wciąż ma ok. +37% (ok. 5% portfela), ale 5 i 19 stycznia oraz 2 lutego wygasają kolejne lock-upy, a spółka ma też toczące się spory prawne o prawa autorskie."
+   "tytul": "Pamięci nadal najsłabsze",
+   "tekst": "SanDisk (ok. −52%), Nvidia (ok. −20%) i Micron (ok. −16%) dają razem ok. 11,8 tys. zł straty na papierze. Ustawa eksportowa dokłada presji do i tak słabszego sentymentu wobec cen pamięci NAND."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (ok. +171%), Digital Network (ok. +43%) oraz Synektik z Syn2bio (ok. +39% łącznie) dają razem ok. 23,7 tys. zł zysku, więcej niż cały zysk portfela. Asbis drugi raz z rzędu przekroczył 1 mld USD miesięcznych przychodów (listopad: ok. 1,03 mld USD, +161% r/r)."
+   "tekst": "Asbis (ok. +175%), Digital Network (ok. +40%) oraz Synektik z Syn2bio (ok. +41% łącznie) dają ok. 23,8 tys. zł zysku, więcej niż cały zysk portfela. Asbis dalej rozbudowuje ofertę dla centrów danych AI, m.in. rozszerzając umowę z VAST Data na Bliski Wschód i Afrykę."
   },
   {
    "typ": "p",
-   "tytul": "ASML i Broadcom stabilniejsze w sektorze",
-   "tekst": "ASML (ok. +15%) i Broadcom (ok. +9%) są na plusie, a analitycy Wells Fargo i JPMorgan wskazują je jako mocniejsze nazwy na 2027 r. To częściowo równoważy słabość spółek pamięciowych w tej samej grupie."
+   "tytul": "Synektik: rok obrotowy z mocnym wzrostem",
+   "tekst": "W raporcie rocznym za 2025/26 grupa pokazała ok. 32% wzrostu przychodów, do ok. 899 mln zł; wysoki zysk netto w dużej części wynika jednak z jednorazowego wydzielenia Syn2bio. Przy ocenie pozycji lepiej patrzeć na zysk z działalności kontynuowanej i przychody powtarzalne."
   },
   {
    "typ": "r",
    "tytul": "Waluty",
-   "tekst": "Ok. 32% portfela jest w USD i ok. 11% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Dolar kosztuje obecnie ok. 4,14 zł."
+   "tekst": "Ok. 32% portfela jest w USD i ok. 11% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Dolar kosztuje ok. 4,14 zł, euro ok. 4,43 zł."
   },
   {
    "typ": "i",
-   "tytul": "SanDisk i Micron: sprawdź tezę",
-   "tekst": "Rynek pamięci jest cykliczny: rekordowe wyniki nie zatrzymały spadków po słabszej prognozie dla NAND. Warto ocenić, czy pierwotny powód zakupu jest nadal aktualny, zamiast kierować się samą ceną zakupu."
-  },
-  {
-   "typ": "i",
-   "tytul": "Syn2bio: zdarzenie binarne na przełomie roku",
-   "tekst": "Wyniki analizy pośredniej badania SYN2 i decyzja w sprawie do 50 mln zł z PARP mogą pojawić się w najbliższych tygodniach. Pozycja to ok. 2,4% portfela, ale reakcja kursu może być bardzo silna w obie strony."
+   "tytul": "Sprawdź tezę dla spółek chipowych",
+   "tekst": "Warto ocenić, czy pierwotny powód zakupu SanDisk, Microna i Nvidii jest nadal aktualny przy nowych ograniczeniach eksportowych, zamiast kierować się ceną zakupu. Przydatne punkty kontrolne to wyniki ASML (27.01) i SanDisk (ok. 28.01)."
   },
   {
    "typ": "i",
    "tytul": "IKE do 31.12, od stycznia OKI",
-   "tekst": "Wpłaty w limicie IKE na 2026 r. muszą być zaksięgowane do 31 grudnia, a od stycznia startują Osobiste Konta Inwestycyjne. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu i limit na jedną spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw."
+   "tekst": "Wpłaty w limicie IKE za 2026 r. muszą być zaksięgowane do 31 grudnia, a od stycznia startują Osobiste Konta Inwestycyjne. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu i limit na jedną spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw i jednego sektora."
   }
  ],
  "wydarzenia": [
@@ -76,6 +76,10 @@
   {
    "data": "2027-01-27",
    "tekst": "ASML publikuje wyniki za IV kwartał 2026"
+  },
+  {
+   "data": "2027-01-28",
+   "tekst": "SanDisk: wyniki za II kwartał roku obrotowego 2027 (data szacunkowa, niepotwierdzona)"
   },
   {
    "data": "2027-02-02",
