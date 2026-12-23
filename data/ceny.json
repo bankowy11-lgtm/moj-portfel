@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-23T22:17+01:00",
+ "aktualizacja": "2026-12-23T22:37+01:00",
  "rows": [
   {
    "ticker": "ANT",
@@ -122,10 +122,10 @@
   {
    "ticker": "S2B",
    "nazwa": "Syn2bio",
-   "cena": 52.12,
+   "cena": 52.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": null,
-   "uwagi": "kurs nieaktualny",
+   "zmiana_1d_pct": 0.81,
+   "uwagi": "",
    "yahoo": "S2B.WA",
    "data_kursu": "2026-12-23"
   },
