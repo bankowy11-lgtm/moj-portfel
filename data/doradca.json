@@ -1,51 +1,51 @@
 {
- "data": "2026-12-23",
- "skrot": "Portfel jest wart ok. 138,2 tys. zł, ok. 14% więcej niż kosztował (ok. +4,6% w tydzień). Wtorkowa przecena chipów i Anthropic po ustawie eksportowej w USA nie jest jeszcze w kursach i może obniżyć wycenę o ok. 2–2,5 tys. zł.",
+ "data": "2026-12-24",
+ "skrot": "Portfel jest wart ok. 135,0 tys. zł (wg kursów z 22.12), ok. 11% więcej niż kosztował i ok. 2% więcej niż tydzień temu. Środowe odbicie Nvidii, Broadcomu i Anthropic (jeszcze nie w kursach) może dodać ok. 1,5 tys. zł.",
  "punkty": [
   {
    "typ": "r",
-   "tytul": "Ustawa eksportowa uderza w półprzewodniki",
-   "tekst": "Kongres USA przyjął ustawę zaostrzającą eksport chipów AI i narzędzi do ich produkcji do Chin; we wtorek indeks spółek chipowych stracił ok. 5%, Nvidia ok. 5%, ASML 2–4%. Półprzewodniki to ok. 37% portfela (ok. 51 tys. zł), więc taki jeden czynnik polityczny działa na ponad jedną trzecią wartości naraz."
+   "tytul": "Półprzewodniki ponad 1/3 portfela",
+   "tekst": "ASML, Nvidia, Broadcom, Micron i SanDisk to ok. 36,5% wartości (ok. 49 tys. zł). Ustawa o kontroli eksportu chipów czeka na podpis prezydenta, który ostrzega przed wojną handlową, więc ten jeden czynnik polityczny może jeszcze mocno poruszyć dużą część portfela."
   },
   {
    "typ": "r",
    "tytul": "Koncentracja w kilku nazwach",
-   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18%), ASML, Nvidia i Asbis (po ok. 10–11%) to razem ok. 69% portfela. Wynik całości zależy więc głównie od kilku spółek i ich pojedynczych komunikatów."
+   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 19%), ASML i Nvidia (po ok. 10%) oraz Asbis (ok. 10%) to razem ok. 68% portfela. Wynik całości zależy głównie od kilku spółek i ich pojedynczych komunikatów."
   },
   {
    "typ": "r",
-   "tytul": "Anthropic: druga sesja spadków",
-   "tekst": "Po wejściu do Nasdaq-100 kurs stracił ok. 4%, a we wtorek kolejne ok. 7% (do ok. 138 USD). Pozycja (ok. 5% portfela) wciąż ma kilkadziesiąt procent zysku, ale od 5 stycznia wygasają kolejne lock-upy, co może zwiększać podaż akcji."
+   "tytul": "Pamięci wciąż pod kreską",
+   "tekst": "SanDisk (ok. −55%), Nvidia (ok. −24%) i Micron (ok. −18%) dają razem ok. 13 tys. zł straty na papierze. Po ostrzeżeniu Microna o słabszym popycie na NAND sentyment do pamięci pozostaje kruchy."
   },
   {
    "typ": "r",
-   "tytul": "Pamięci nadal najsłabsze",
-   "tekst": "SanDisk (ok. −52%), Nvidia (ok. −20%) i Micron (ok. −16%) dają razem ok. 11,8 tys. zł straty na papierze. Ustawa eksportowa dokłada presji do i tak słabszego sentymentu wobec cen pamięci NAND."
+   "tytul": "Anthropic: duża zmienność",
+   "tekst": "Po dwóch sesjach spadków o ok. 4% i 7% kurs w środę wzrósł o ok. 11% po pozytywnych rekomendacjach Citi i Jefferies. Pozycja (ok. 5% portfela) ma ok. 28% zysku, a od 5 stycznia wygasają kolejne lock-upy, które mogą zwiększać podaż akcji."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (ok. +175%), Digital Network (ok. +40%) oraz Synektik z Syn2bio (ok. +41% łącznie) dają ok. 23,8 tys. zł zysku, więcej niż cały zysk portfela. Asbis dalej rozbudowuje ofertę dla centrów danych AI, m.in. rozszerzając umowę z VAST Data na Bliski Wschód i Afrykę."
+   "tekst": "Asbis (ok. +158%), Digital Network (ok. +40%) oraz Synektik z Syn2bio (ok. +41% łącznie) dają ok. 22,8 tys. zł zysku, więcej niż cały zysk portfela (ok. 13,8 tys. zł)."
   },
   {
    "typ": "p",
-   "tytul": "Synektik: rok obrotowy z mocnym wzrostem",
-   "tekst": "W raporcie rocznym za 2025/26 grupa pokazała ok. 32% wzrostu przychodów, do ok. 899 mln zł; wysoki zysk netto w dużej części wynika jednak z jednorazowego wydzielenia Syn2bio. Przy ocenie pozycji lepiej patrzeć na zysk z działalności kontynuowanej i przychody powtarzalne."
+   "tytul": "Synektik: rekordowa dywidenda",
+   "tekst": "Zarząd rekomenduje 12 zł na akcję (dzień dywidendy 29.01, wypłata 04.02), co przy obecnej liczbie akcji daje ok. 780 zł wpływu na IKE bez podatku. Zysk z działalności kontynuowanej wyniósł ok. 166 mln zł, a wysoki zysk jednostkowy wynika głównie z jednorazowego wydzielenia Syn2bio."
   },
   {
    "typ": "r",
-   "tytul": "Waluty",
-   "tekst": "Ok. 32% portfela jest w USD i ok. 11% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Dolar kosztuje ok. 4,14 zł, euro ok. 4,43 zł."
+   "tytul": "Waluty i stopy",
+   "tekst": "Ok. 31% portfela jest w USD i ok. 11% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Wyższa od oczekiwań inflacja PCE w USA wzmacnia oczekiwania na styczniową podwyżkę stóp Fed, co zwykle ciąży wycenom spółek technologicznych."
   },
   {
    "typ": "i",
    "tytul": "Sprawdź tezę dla spółek chipowych",
-   "tekst": "Warto ocenić, czy pierwotny powód zakupu SanDisk, Microna i Nvidii jest nadal aktualny przy nowych ograniczeniach eksportowych, zamiast kierować się ceną zakupu. Przydatne punkty kontrolne to wyniki ASML (27.01) i SanDisk (ok. 28.01)."
+   "tekst": "Warto ocenić, czy pierwotny powód zakupu SanDisk, Microna i Nvidii jest nadal aktualny przy nowych ograniczeniach eksportowych i słabszym rynku NAND, zamiast kierować się ceną zakupu. Punkty kontrolne to wyniki ASML (27.01) i SanDisk (ok. 28.01)."
   },
   {
    "typ": "i",
    "tytul": "IKE do 31.12, od stycznia OKI",
-   "tekst": "Wpłaty w limicie IKE za 2026 r. muszą być zaksięgowane do 31 grudnia, a od stycznia startują Osobiste Konta Inwestycyjne. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu i limit na jedną spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw i jednego sektora."
+   "tekst": "Wpłaty w limicie IKE za 2026 r. muszą być zaksięgowane do 31 grudnia. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu i limit na jedną spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw i jednego sektora."
   }
  ],
  "wydarzenia": [
@@ -82,8 +82,16 @@
    "tekst": "SanDisk: wyniki za II kwartał roku obrotowego 2027 (data szacunkowa, niepotwierdzona)"
   },
   {
+   "data": "2027-01-29",
+   "tekst": "Synektik: dzień dywidendy (12 zł na akcję, jeśli zatwierdzi walne zgromadzenie)"
+  },
+  {
    "data": "2027-02-02",
    "tekst": "Anthropic: koniec kolejnego lock-upu (do 353 mln akcji)"
+  },
+  {
+   "data": "2027-02-04",
+   "tekst": "Synektik: planowana wypłata dywidendy 12 zł na akcję"
   }
  ]
 }

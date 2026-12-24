@@ -2,133 +2,53 @@
  "rows": [
   {
    "data": "2026-12-23",
+   "ticker": "ANT",
+   "spolka": "Anthropic",
+   "tytul": "Anthropic odbija o ok. 11% po serii pozytywnych rekomendacji",
+   "streszczenie": "Po dwóch spadkowych sesjach kurs wzrósł o blisko 11%; Citi (cel 185 USD) i Jefferies (165 USD) podtrzymały ocenę „Kupuj”, a rynek pozytywnie przyjął nowe modele Claude zaprezentowane na początku tygodnia.",
+   "zrodlo": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-12-23",
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Nvidia odrabia straty; Trump nie podpisał jeszcze ustawy eksportowej",
+   "streszczenie": "Kurs Nvidii wzrósł o ok. 4% po wtorkowej przecenie. Prezydent Trump nie podpisał ustawy o kontroli eksportu chipów i ostrzegł, że może ona wywołać wojnę handlową, a USA i Chiny przedłużyły rozejm handlowy do lipca 2027 r.",
+   "zrodlo": "StockTitan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-12-23",
    "ticker": "PEO",
    "spolka": "Pekao",
    "tytul": "Bank Pekao sfinansuje ok. 65 proc. inwestycji Portu Lotniczego Gdańsk",
-   "streszczenie": "",
+   "streszczenie": "Według doniesień Pekao ma sfinansować ok. 65% nakładów na rozbudowę Portu Lotniczego Gdańsk. To kolejny duży projekt infrastrukturalny w kredytach korporacyjnych banku.",
    "zrodlo": "StockWatch.pl",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3VSNUIwUzlvOEFTeXZ6M0xKVE80V3VoMm9hSXA3amFSdGlId0ZxQjdscFFrMTFEZXdLSTVDYXhLVjlOSzVLcEJLeTM5OXMyOGVNMkVVQmtjTGpVZHM3SU0tOHdITUpTNHdpQTNnN2JETUcxb3pCX2dxTk96QWR0bzl2MUhJanA2ZVdEWFV6SHNfTjhkc3dlU1hiZk5ZZHAxcEhwUnlZejRnRW1vSDVj?oc=5",
    "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-23",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "OKI w Pekao. Lokata z funduszem i lokata rentierska",
-   "streszczenie": "",
-   "zrodlo": "Analizy.pl",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUVRYnNZY0ZqQmpNWEMwRGNaYXVreGxLMnVOOVNjeVB5Y3lYX0dUWU00Z1c2MlBiSWNQbGRZMWx5aVFabmNyQUdWWnl3YngtVnJtcFlMU0VQNE5BbS1Td2dmSHFLU3dOTXVsWUR5Y1BtT2lqTlljcUR2ZTNRRHdoaEpNekxoWHpnWTVRQ1FlUW83TXp4?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "Nadchodzi nowa wojna handlowa? Tym razem nie chodzi o cła!",
-   "streszczenie": "",
-   "zrodlo": "DNA Rynków",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dQbUxMeklfbkpPQVJZQS1IVW82SWNrVl9wRGwxOHVDcl9MblRiNG1fUWNNQ011Zjl2N09WUmI5TXZSOWJJdU1SRGNSdFZQMENXZ1JuSERjZmNuU3BXbzAxcWRfUXFYWGE4b0FxWmVWVkc2UnJqMkN3My04dzExa0xPTVc?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
    "ticker": "AVGO",
    "spolka": "Broadcom",
-   "tytul": "Erste podwyższa oceny Broadcom, SpaceX i Inditex; pozytywne prognozy na 2027",
-   "streszczenie": "",
+   "tytul": "Erste podnosi rekomendację dla Broadcom do „Kupuj”; pozytywne prognozy na 2027",
+   "streszczenie": "Analitycy Erste Group podnieśli rekomendację dla Broadcom do „Kupuj”, wskazując na mocny popyt na układy i sieci do centrów danych AI oraz dobre perspektywy na 2027 r. W środę kurs rósł o ok. 3% razem z odbiciem spółek chipowych.",
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHBScWo4Z2JsdXpJVVFhalE2UFVVMDNFdzgxZ0pTVnFkcXJRZ0JHX2JjMjFfcGl1MldqTnRNZkFfNmVYOGF2eTlEZk45ek1ocXN2djUzeWR1T1hzZVd4S2RsTGlla29CTzA2T0VvQm1aRW5IQzBaUFNyWVlZTkdOeVZjQjgtamJiSFRuWFFNSE9LOVdvZDBqZ1V5X05Id2N3M1ppdTNvNXBubnhkOEJqMUNJMGpFWFpadTBpQWVOaFZhUVYtU1FrLS1n?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Synektik rekomenduje 12 zł dywidendy na akcję. Spółka konsekwentnie dzieli się zyskami z akcjonariuszami",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUwzTUhsR2JtejFXT0xYMkxyaEp5WFV4M3VyY1N2WEtFal83Ym1ickpkRnFNRm9oOURwX2hsQ3pYN0FkVDJfLXZFblk0X3RzOWtfRS0xQThhUXhsbTVGeTczbkdHN2dmWEdEQjJJSGtPVDBOemp3dVhuMjFsUjJUUHR6aEtoeENHcUZhN0wweUtiS0VHdkZ2Mnc4SE9xaF9ENmFOVUNrdmdnYkhiWnFOQzFsVDBRSmxrb2hhN0RUZ1ozTGs?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "Kurs ASML mocno w dół. Nowe restrykcje USA, Chiński rynek i nowe przepisy budzą obawy",
-   "streszczenie": "",
-   "zrodlo": "Comparic.pl",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX21NTlNmVG5EbmQwM0d6UTBSTXp1VnBxazBQOFI1Vm0taG8ydXpZQ2JNcEVmVW5QLVBWaUpnblZNWm1zZkVod2hieWxZc3NFVFh3eGFVYXBVdFRjUlREbTBIbEFTa3pDX1gyVWFQSUpId2c3SUtLTHVKSnd1bE9pTUFSRG5ZdTdEUU5SVk8yQ2ZwdkdaS3RNMk1WWFJhdU9OdFhVbGJVSQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Erste Group podnosi ocenę akcji Broadcom na fali wzrostów AI Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODRjOWZFOGJsVk9nN3FFQmR0YTJLeUM4bmZlNld1a1BDYnZfTFFTYWNUOFAtNzBMaE9idnpfNUtwY0FCTHB2azM2eF9OYlc2Rmg0OWh6RjVwTnF6Tks5Zkc2SGVvQ3lnYnpFUGFNZEJ3QXNmUVUtdHAxV0FUWkl0VlRPLTc5NjNOM0dWX01CQlBnTGxjUEdQbmlXUlFvQ0paR2RmZGdNV3hhWFNuTkVnTFRKMUNfUUg3eXdR?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "pozytywna"
   },
   {
    "data": "2026-12-23",
    "ticker": "SNT",
    "spolka": "Synektik",
-   "tytul": "Synektik rekomenduje 12 zł dywidendy na akcję",
-   "streszczenie": "",
-   "zrodlo": "StockWatch.pl",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjFUQ2l3dnU2a3pyeVRBUGt2QW13RjFwNkt5U0poWFQ1YkZsSl9aUFhnbG0tdm5qTGZnS3dsNmFEN2xtWFYwRVNuWll1YnQ5TFJYd0ZFd1JPVmx4R3lfTDNmMFhweWJNWnVpM1BoeWtDOUxfRjBoVDg2SnN3allnU0o3MWR6d1RQcHZ3ckk1OVFTbzJkV3RSZkktSzhEZUFib3c?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik z najwyższą w historii dywidendą i potencjałem na jeszcze wyższe przyszłe dywidendy",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rdHRBc1AxZ0ZKTndtRGwzZDFtQUh4QWZITldXOXJhYmM3ZFR1cDBFTVl2Z3I1Q0ZxSFV2b0k4MVowa2Q5YVBWc0xZaWdYMHNSSzladGt5OVNRWlVwNVhRbEl3WV9Yc05Tak1yQzRn?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik zadeklarował dywidendę. Chce ją wypłacić w lutym",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkJpbWo5WW9hTzZRR3Z2akFOc1dVZ2s5ck03cVlocTRVYU9YRmg5dzRmMHFZOHRXYnRPYlRtSVhBWW1KU3BSQW9vblgwX3lsd0x5SDgxdVpkZDhvU3pWT2dCUThETGhTUmtyX3R5VWNKVXY3bHotR0twMUwzOG5oUjhldy1KXzBNMzFUajZlSl9MOGYtcDRF?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik po rekordowym roku płaci więcej. Zarząd chce 102,3 mln zł dla akcjonariuszy",
-   "streszczenie": "",
+   "tytul": "Synektik rekomenduje rekordową dywidendę 12 zł na akcję (102,3 mln zł)",
+   "streszczenie": "Zarząd rekomenduje 12 zł dywidendy na akcję (łącznie ok. 102,3 mln zł, o 12% więcej niż rok wcześniej); dzień dywidendy to 29 stycznia, a wypłata 4 lutego 2027 r. Ostateczną decyzję podejmie walne zgromadzenie.",
    "zrodlo": "Parkiet.com",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTl9ZdUdzang1VVR4Z0JDYTlFUTdUSlZ3cS1CU1otV3NhSkNkZTBkZlh5anFSX0JGNm5oYzRYMEdjbDlZSFlkRjREYlFNaVFuVGloMUowd0ZPeWRuRkRUeUhwZ2lSQVk0aV9qSGhUakEteGJwTC1sVFVMdXlSajBkY1lRem1PaVVoWWc?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Akcje Broadcom rosną po podwyższeniu rekomendacji do „Kupuj”",
-   "streszczenie": "",
-   "zrodlo": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHR3Zlhld2xjOWlONHZORmR2SkpuVjBIaDk4QjB2TUFVbTVkU0I2OTlFYlZVdlRWSDg0WmppLURSWU9DZUljcDA4WWJhVGVGNUNYTlZSSWxkOUJmdkY0SElpXzhDUnp5QmNOMnctT3JRckMtdDhtclp2Z2FFT19PMzg0RjRKZ2Y3RjFhTG9BeUhnOGZmMHUxVGtCN1VVRzVYcm1qRmln?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Ustawa Kongresu uderza w branżę tech. Akcje Nvidii i AMD gwałtownie spadają",
-   "streszczenie": "",
-   "zrodlo": "Bankier.pl",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlVFUWNUTG14cWZWbzBPVE5iVk1tc2RxNmRFck5sa0FjYURhbzV2UzFuRUJxS2RfbkNKSDlWSVM2WkJ2Xy1jdno4V0s4VkVkaXpJTk9kTTZ4SjNYVzh4SzVieXMzQlJKU3RlaGQ1Z0hBM05xZmFxU3NJeGpWQ2djQXlvcUhoNFQwQXctZjVzXzBxRUhrajRycWJHd3VfelZXcWw1SzNuWGhjbUZsT3Y5eEN4UXk0SThyTGtZUg?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "pozytywna"
   },
   {
    "data": "2026-12-22",
@@ -201,33 +121,13 @@
    "wydzwiek": "neutralna"
   },
   {
-   "data": "2026-12-22",
+   "data": "2026-12-21",
    "ticker": "ASML",
    "spolka": "ASML",
-   "tytul": "Dlaczego akcje ASML spadają? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWIwQi1DeTdFSWxicmZ4MFA1MURBVlJYWldyT0dpYW5FTzRuMHR5M1hFM3NlUURLajFaUHZyZTd6MGhWMnA4eXp1aDRla2s2azVSeUFLZDVvY1MwY2ZtalhHQkhYMmMyQ1d1SGN0SXpzZ3V6X1BKM0lyQ3ZPT0t3UEVtdGRtbnB1LUczcG5TSVViZw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Asbis rozszerzył umowę dystrybucyjną z VAST Data o rynki Bliskiego Wsch. i Afryki Płn.",
-   "streszczenie": "",
-   "zrodlo": "Inwestycje.pl",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU0Ywd3NmZDRaMTRDZFJpNUhGWmlMeFl3ejFnWC1HZ2pnOUlrSHM4WnJjTDVSQXZGcU5TRS04SzhjYUJpYUhZdm41UWtwVXNjNXF6UW10dWlhekJSalFBQzFBVGdPZ2dLQlFLUEsxTEFBdU1VSmVqQ0pON2cyVFJVVjRvT3hubkxZeDlZMDVQV1Q0ZDdacWhGT3dwUWlNVFJTN0hfdjJiZlpubl90Q3kzVTRBWFM?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Niepokój o eksport chipów do Chin. Nvidia i Nasdaq tracą na Wall Street",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFRQaFVfVkh4Uklldk9EVHpMdXBZVG03bU5aR0NEQWxvQ05keGQ2dmxfUGYxMThJeWF5a3FQM3JGZElLZWVQOG5aMWdIUGZldzExQXE5LU1DSU5uYkdHY0M5RS1admJaYS1qVllNeEd3Mmo5djcyQm16SzY1NnR5Y0ZhNWpNcU11MFVYeUFNb0k4REtVOXZQNFBnaGw?oc=5",
+   "tytul": "ASML zakończył program skupu akcji własnych",
+   "streszczenie": "ASML poinformował o zakończeniu programu skupu akcji ogłoszonego w styczniu 2026 r.; w ostatnim tygodniu kupił ok. 365 tys. akcji za ok. 457 mln EUR. Nowe plany zwrotu kapitału spółka może przedstawić przy wynikach 27 stycznia.",
+   "zrodlo": "GlobeNewswire / Finviz",
+   "url": "https://finviz.com/news/435531/asml-reports-transactions-and-completion-of-its-current-share-buyback-program",
    "wydzwiek": "neutralna"
   },
   {
@@ -268,66 +168,6 @@
    "streszczenie": "Prezes Nvidii Jensen Huang ma otrzymywać symboliczne 1 USD rocznej pensji; według artykułu stracił też część przyznanych wcześniej akcji o wartości ok. 189 mln USD. To informacja z zakresu wynagrodzeń zarządu, bez wpływu na bieżące wyniki spółki.",
    "zrodlo": "PPE",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHFMdUE5VVRNZzNwMDhnNEtId3pqRVN2VDJPQzFvaVhlUzhWMGR6TjBLVUVOZ0UwOUdlMG5tRFBaVnR0WWF2cV9tLXBmUWdqTGdzSDJSUHo3ZmRTNUFIYlFGLWkxal9meWFaUkxNYU1vN0tZR2dwRldoZ1dEVW5YOXhMa1FOdkxlTVFxbHVabTFMYW9nbFRmQVpGc1kyYWJpUEZ4RUJvOHEzMmxaMm9KdUJULW5pdlc2RHhTcVE1RzIyYXBnUk83MkNB?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Mapa GPW: CD Projekt, PGE, Asbis, Quercus i Spyrosoft w centrum uwagi",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTZpSUNWTVFVRmJUVmFhUFFsSjVqTVlJVnYzYlV3SFVpWC00OTN5N0NXb2xiNFZGTDNhN2J5d1dHRzktbk1pRVM2aFl5RHVwazZCb2lxMEZYenBjMGJYVHk1R0ZTbkYyZ1cteVc3VkdTN2dPbTZzSl9HalhuOFljTTFkT253cnB6NTdxSEVWUVk5elhlZVE?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "ASBIS z kolejnym miliardem usd miesięcznej sprzedaży w listopadzie. Przychody +168%",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTNFOUNscU5qZndId3MzeWMxZzNrMUgxQnVVcVRidG1Ha3hSRS1YdzZHclpSbVJubEhvNE94RGczWlNaSWF2Tlo2ZTNqdTdWd0pRbERucXhtSnJhaGV3UHQwTVZqTERrTUZmVXRJbUNnSkRwdkotNGlFRkI4SDRhMldKaUhQTVFpSXh3OG5SbDlTRFFjbF9rdDVSeExaRDlZQVM5MjkyYzAwYWltSE1LVzZMTHpwZ0NoWHpVWXFxV1FDUQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Dlaczego akcje NVIDIA rosną dzisiaj? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZU5fZEk4dk1GeGlBbFgxdjBQeUZHYnBSQVFmcUJTVksxWHNNeEZRVU1jdHFQN3lQcTJHaFpZY3dDWVVvN0NWdFVVc0tsU01IbElOb2kxTW12SnFXZkdGUFRrSlFreUliR1NtYTktaFNFcTRtdnd2NndGaXJMZXFGbXlIUS1IMER5Um1hOHJTR1Fock5BWEp1UFlYT0I?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "Dlaczego akcje SanDisk spadają dzisiaj? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTc3SGxaR21Sa2gwdHRmbEwwNXNQNV9ZeVhCRVFmalFOZzJxMFE2TFE0WGlib2lGckNtdldTam50eHJmcDFCNmR1Y0tkZFozWFQ5SzlYYjVvNE8ta0RVRGVLVEs4Vl96ZWE3aEJJczZsaExpYTdtTEVYbzZSTjhFeUI0Y1p6azQ4dFdJcTh2VE83UnhSSGpXaFN0M3BMVU9n?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "SanDisk (SNDK.US): akcje, notowania i kurs",
-   "streszczenie": "",
-   "zrodlo": "XTB.com",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53cTl3NTROanBZbzRHLV9keW9tSzdaTE9LbmVDbV9YOU5BUW54ajRkSnNHc09fRURsWUxiSUlkSlEwMDdwS045eEVLRWI?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Świąteczny tydzień na GPW, w grze KGHM, Asbis i CD Projekt Red",
-   "streszczenie": "",
-   "zrodlo": "StockWatch.pl",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2xjdVZYQ2k3anlZQWFHc3QyY3F0SWIyS2Z5RUpoOTRORDlkME1iZTFaYWlKUDZXN09qT3lCdDFvdmhzblMwWVJuYnZwMVg0TGwwLXpmeVI0SS1NeV9nWnpJbW5CREY0em9SenNRajhQckVFM2NXblVhQVU4LWFzSWxxZFFRZEtJYUNtSUIyWjlvQ3hBVVo0UXczX0pxN29xWlB3MHMtZ2RyeGpqdk00?oc=5",
    "wydzwiek": "neutralna"
   },
   {
