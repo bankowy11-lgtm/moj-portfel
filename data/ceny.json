@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-25T13:20+01:00",
+ "aktualizacja": "2026-12-25T16:39+01:00",
  "rows": [
   {
    "ticker": "ANT",
@@ -33,12 +33,12 @@
   {
    "ticker": "ASML",
    "nazwa": "ASML",
-   "cena": 1262.2,
+   "cena": 1271.8,
    "waluta": "EUR",
-   "zmiana_1d_pct": null,
-   "uwagi": "kurs nieaktualny",
+   "zmiana_1d_pct": 0.76,
+   "uwagi": "",
    "yahoo": "ASML.AS",
-   "data_kursu": "2026-12-23"
+   "data_kursu": "2026-12-24"
   },
   {
    "ticker": "ASB",
