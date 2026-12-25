@@ -81,6 +81,16 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-24",
+   "ticker": "MU",
+   "spolka": "Micron",
+   "tytul": "Pięć spółek technologicznych na radarze Bank of America. Jedna ma ogromny potencjał",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2FIMUMyTUpZZ19lcVZkS1drR2diS0lZZFdrQzBseHBpZnlPV19fSkNBa01CQ2tIUVByRmpGd0YtdHQ2b2k3blRjbWpsN1ZVQjJrNWJSUzcwV3lfNE1iWi1GNW1FS1R5N0VsOC1yNWZ4UG9hNG5HSXJPVmlSeFBSVFZsX3VBM0d6XzgtbHZnVEVlb2RiZ01FdE1Pejc2cTZtcldPbno0b1h2dVl3NVdsRjM3Mzc5UnhiUGdYRG9ra0V5MWkyZVE?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-23",
    "ticker": "ANT",
    "spolka": "Anthropic",
@@ -228,6 +238,56 @@
    "streszczenie": "",
    "zrodlo": "Parkiet.com",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTl9ZdUdzang1VVR4Z0JDYTlFUTdUSlZ3cS1CU1otV3NhSkNkZTBkZlh5anFSX0JGNm5oYzRYMEdjbDlZSFlkRjREYlFNaVFuVGloMUowd0ZPeWRuRkRUeUhwZ2lSQVk0aV9qSGhUakEteGJwTC1sVFVMdXlSajBkY1lRem1PaVVoWWc?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-23",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "Bank Polska Kasa Opieki (Pekao) (PEO) – notowania i pełny przegląd spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqQ1JENTlZOWFCNHNrY2REQk1kR3RCRnBNY0N0LWZhdWhHZjNQUEs4V1RibG9YNXdtRWZYblZnWHNaZEE5bUxvTzhUTTFOWjBuRUVJTGhsbW83Z3FEaEZZdmVLdlhCZk9XMG1oempac1FpT3dF?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-23",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "Prognozy dywidend na 2027 r. dla 9 banków z GPW",
+   "streszczenie": "",
+   "zrodlo": "StockWatch.pl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXA3c1ZISHFOWHptNmcxTFQtQU1pTkgwM1dlLW05T2lQa0YySk5adDZRWG1ER25QbkltZHVITTA4c0phdnh0ZkNLeXR2S3NHMWdkTTJ2a2swY0ItbVlSMkY1emRaVVhvY2o0dXBYVG5SdVhRckNnb1JyLXJFWVVFbHBUZldvOTVVQThDNVQ4dHhHNWp1R3FselMzc2syZkh2Z1NfbWQ3Q093MXBxNU9kUDkyNVpqY0U?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-23",
+   "ticker": "DIG",
+   "spolka": "Digital Network",
+   "tytul": "Digital Network (DIG) – notowania i pełny przegląd spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zUkJ0ZEdIaGZBUC1hMC1teXBXcGlDcDdfRkU4OU01NGVaUmVvVEVZaUo5ZnlFTUxTSllBVFp4Q0hON29MYllKN0xrUzVQdW1NMlZDV3FVdFFTYU9EaGVCbUt3?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-23",
+   "ticker": "SNT",
+   "spolka": "Synektik",
+   "tytul": "Synektik (SNT) – notowania i pełny przegląd spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tQzJIUE5EMU5WZl8yVFd2MjIxT0xjekhoNFZCcTRNV1c5LTBTdkZTbDIydnd6WFFCMEszS0F4WFFIb2JCb2k3bTRwNWtCNi1SXzBQTW1wVEs?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-23",
+   "ticker": "SNT",
+   "spolka": "Synektik",
+   "tytul": "SYNEKTIK (SNT)",
+   "streszczenie": "",
+   "zrodlo": "Interia Biznes",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GMjhYaElIYV9CVHdVTUJwZnE3QkxTOVdIenNrUjVVeU9tR1lCV2tRT0V6bVJidTFJTGtwZklHeGpQYUhJdmc1cWx5eFJvaV93SjlMczA2ZnpxakZfR3VfT2JWXzRoT2d1bkRGT2NfaDgtcWEwakZBaGRCOFk?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -391,6 +451,16 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-22",
+   "ticker": "AVGO",
+   "spolka": "Broadcom",
+   "tytul": "Ten producent chipów najlepiej poradzi sobie z nowymi ograniczeniami eksportowymi USA",
+   "streszczenie": "",
+   "zrodlo": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aTGN5MG5sUTFfcnZOc3BKWmJhODlEam9wU2dGNjZZTlJCTzZhR2lPZTQxcTFLOUFWOF9jRlBKREVjM0MwWG9zRE5uaFk1eXIzdTBmQjV3cUlrTW1RV1lVQ3BHM3I1Zw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-21",
    "ticker": "ASML",
    "spolka": "ASML",
@@ -508,6 +578,36 @@
    "streszczenie": "",
    "zrodlo": "Stooq",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mMmpSRjJ3emFnNHlVU09yMUhLTVh1THk4N3o4NWNPZXNSUnk1OFdhY2s5UHhzN3dHZ0JyNjZUVDBIcW9qLTFpOXg2STY?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-21",
+   "ticker": "ANT",
+   "spolka": "Anthropic",
+   "tytul": "Dlaczego akcje Anthropic spadają dzisiaj? Przez Investing.com",
+   "streszczenie": "",
+   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVF92cWwtd3BHNTNib2pNT09nMXA0d0prdDVGTmZzRmJUbHhrQ0J1Umx3UG91MDRZY3JQOFVVU1ZHOUZ3VmZxRDFIVlZGVWhDcnMyZDFuc01xVDJVbjhValBNNTV2Si1waTVyOWdGWFB3SnFLejVZYmo3VTIzTUMzTmkyalNzQ0o1Y2NSRF9IZkVzTGpqVUo4d3gxdEF0cUNMbk1F?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-21",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "OKI 2027 – gdzie założyć konto? Porównanie ofert banków, brokerów i TFI [aktualizowany]",
+   "streszczenie": "",
+   "zrodlo": "Analizy.pl",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mZ1hIVnVwZ0hqc211bXJBdVRfcWh6ZFR4NFB3SWlFSC1fN2VjVFdzNHd2RUc0SWNfSWxwU1J0NldzNlh1cVFIVkoydjJGcmdBTXdnellnZTVpX2NDOTE3bFctbXVVWmhFZmc?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-21",
+   "ticker": "MU",
+   "spolka": "Micron",
+   "tytul": "Akcje Micron mocno tracą, ale UBS widzi 38 proc. potencjału",
+   "streszczenie": "",
+   "zrodlo": "Comparic.pl",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlhfQUhRYkg2eXJrOU1IRHd6YVJNZmdCYmdKcmxua1VTcXZGQnZhcTRrZTlDVGJFOEJRQ2o4S0p5emJod2hicVhOUFRNakZrUURiZ1hDT2RMZXRtc3NMU3RPM2NYOHNka0tidjE0bjVCSGFJaFhDbW5Sd1p1NGlpV2xOYVM?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -799,26 +899,6 @@
    "zrodlo": "Bankier.pl",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdFpqTkFoNC1SQUFsU0h6bmpzaEI1a2NCa040aWFHNXVEdmRFQnNhMWVMZkhpdzhGc19za1V0Wk0wNkk4MUxyU25sOFRseUZwX2RaSURHNFNjcDV2REVfYVU5LVlweU5MVWxGN0hYUW4ydG94aEhUM0xFZGkza3NRQTFGa2xKRGhzNGc?oc=5",
    "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-17",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Wells Fargo wskazuje Broadcom jako faworyta; Musk dementuje wspólny chip ze SpaceX",
-   "streszczenie": "Wells Fargo uznało Broadcom za jedną ze swoich głównych spółek, szacując przychody z chipów AI w roku obrotowym 2027 na ok. 144 mld USD. Elon Musk zaprzeczył doniesieniom o wspólnym programie chipów AI SpaceX i Broadcomu; kurs zyskał tego dnia ok. 8%.",
-   "zrodlo": "Neo Reports",
-   "url": "https://neoreports.substack.com/p/daily-ai-investment-brief-261218",
-   "wydzwiek": "pozytywna"
-  },
-  {
-   "data": "2026-12-17",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "Wells Fargo: ASML najlepszym wyborem wśród producentów sprzętu do chipów",
-   "streszczenie": "Wells Fargo wskazało ASML jako faworyta w segmencie sprzętu półprzewodnikowego, wskazując na potencjał marży brutto powyżej 57% i mocne zamówienia na 2028 r. Akcje zyskały ok. 5%.",
-   "zrodlo": "Neo Reports",
-   "url": "https://neoreports.substack.com/p/daily-ai-investment-brief-261218",
-   "wydzwiek": "pozytywna"
   }
  ]
 }
