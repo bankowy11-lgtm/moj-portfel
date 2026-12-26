@@ -1,51 +1,51 @@
 {
- "data": "2026-12-25",
- "skrot": "Portfel jest wart ok. 137,2 tys. zł (wg kursów z 23.12), ok. 13% więcej niż kosztował, czyli ok. 16 tys. zł zysku na papierze. Kluczowe ryzyko na przełom roku to zapowiedziane przez Trumpa podpisanie ustawy o eksporcie chipów i możliwa odpowiedź Chin.",
+ "data": "2026-12-26",
+ "skrot": "Portfel jest wart ok. 137,6 tys. zł (ceny z 23–24.12, kursy NBP z 23.12), ok. 13,6% powyżej kosztu, czyli ok. 16,4 tys. zł zysku na papierze. Do 1 stycznia Trump ma podpisać ustawę o eksporcie chipów, a Chiny, Holandia i Japonia ją krytykują – to główne ryzyko dla ok. 36,5% portfela w półprzewodnikach.",
  "punkty": [
   {
    "typ": "r",
-   "tytul": "Ustawa chipowa przesądzona",
-   "tekst": "Trump zapowiedział, że podpisze ustawę zakazującą eksportu najmocniejszych chipów AI do Chin (termin do 1.01), a Pekin grozi odwetem, np. w metalach ziem rzadkich. Półprzewodniki to ok. 36,5% portfela (ok. 50 tys. zł), więc ten jeden czynnik polityczny może mocno poruszyć dużą część wartości."
+   "tytul": "Ustawa chipowa tuż przed podpisem",
+   "tekst": "Trump potwierdził, że podpisze ustawę ograniczającą eksport chipów AI i maszyn do ich produkcji do Chin (termin do 1.01), choć sugeruje, że może ją łagodzić. Chiny zapowiadają odwet, a Holandia i Japonia krytykują objęcie przepisami zagranicznych producentów, co bezpośrednio dotyczy ASML."
+  },
+  {
+   "typ": "r",
+   "tytul": "Półprzewodniki to ponad 1/3 portfela",
+   "tekst": "Nvidia, ASML, Broadcom, Micron i SanDisk to razem ok. 36,5% wartości (ok. 50 tys. zł). Jeden czynnik polityczny – kontrola eksportu – może więc jednocześnie poruszyć pięć pozycji."
   },
   {
    "typ": "r",
    "tytul": "Koncentracja w kilku nazwach",
-   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18,5%), Nvidia (ok. 11%), ASML (ok. 10%) i Asbis (ok. 10%) to razem ok. 69% portfela. Wynik całości zależy głównie od kilku spółek i ich pojedynczych komunikatów."
+   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18,5%), Nvidia (ok. 11%), ASML (ok. 10,5%) i Asbis (ok. 10%) to razem ok. 69% portfela. Wynik całości zależy głównie od komunikatów tych kilku spółek."
   },
   {
    "typ": "r",
    "tytul": "Pamięci i Nvidia pod kreską",
-   "tekst": "SanDisk (ok. −54%), Nvidia (ok. −20%) i Micron (ok. −20%) dają razem ok. 12,4 tys. zł straty na papierze. Analitycy dalej tną ceny docelowe dla pamięci, a S&P obniżyło rating kredytowy Nvidii do AA- z powodu zastrzeżeń do ładu korporacyjnego."
+   "tekst": "SanDisk (ok. −54%), Nvidia (ok. −20%) i Micron (ok. −20%) dają razem ok. 12,3 tys. zł straty na papierze. Insiderzy Microna i Broadcomu sprzedawali w grudniu akcje, co samo w sobie nie przesądza o kierunku, ale warto to odnotować."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (ok. +163%), Digital Network (ok. +42%) oraz Synektik z Syn2bio (ok. +41% łącznie) dają ok. 23,5 tys. zł zysku, czyli więcej niż cały zysk portfela (ok. 16 tys. zł). Bez nich portfel byłby na niewielkim minusie."
+   "tekst": "Asbis (ok. +163%), Digital Network (ok. +42%) oraz Synektik z Syn2bio (ok. +41% łącznie) dają ok. 23,6 tys. zł zysku, więcej niż cały zysk portfela. Bez nich portfel byłby na niewielkim minusie."
   },
   {
    "typ": "p",
-   "tytul": "Synektik: dywidenda i walne 22.01",
-   "tekst": "Walne zgromadzenie 22 stycznia zagłosuje nad dywidendą 12 zł na akcję, co przy obecnej liczbie akcji daje ok. 780 zł wpływu na IKE bez podatku. Wysoki zysk za rok obrotowy wynika w dużej części z jednorazowego wydzielenia Syn2bio."
-  },
-  {
-   "typ": "r",
-   "tytul": "Anthropic: zmienność i lock-upy",
-   "tekst": "Po silnym odbiciu 23.12 (ok. +11%) pozycja (ok. 5,4% portfela) ma ok. 42% zysku. Od 5 stycznia wygasają kolejne lock-upy, które mogą zwiększać podaż akcji i wahania kursu."
-  },
-  {
-   "typ": "r",
-   "tytul": "Waluty",
-   "tekst": "Ok. 31,5% portfela jest w USD i ok. 10,5% w EUR, więc umocnienie złotego obniża wycenę niezależnie od kursów akcji. Wycena wg kursów NBP z 23.12, kurs Microna jest częściowo nieaktualny."
+   "tytul": "Rozejm USA–Chiny przedłużony",
+   "tekst": "Przedłużenie rozejmu handlowego o pół roku, do 10.07.2027, ogranicza ryzyko nowych ceł i przerw w dostawach metali ziem rzadkich. To częściowa przeciwwaga dla ustawy chipowej; portfel odrobił od 22.12 ok. 2,1% (do ok. 137,6 tys. zł)."
   },
   {
    "typ": "i",
-   "tytul": "Sprawdź tezę dla spółek chipowych",
-   "tekst": "Warto ocenić, czy pierwotny powód zakupu SanDisk, Microna i Nvidii jest nadal aktualny przy nowych ograniczeniach eksportowych i słabszym rynku NAND, zamiast kierować się ceną zakupu. Punkty kontrolne to wyniki ASML (27.01) i SanDisk (ok. 28.01)."
+   "tytul": "Anthropic: rekord i lock-upy",
+   "tekst": "Kurs zamknął 24.12 na rekordzie 157,05 USD, a pozycja (ok. 5,5% portfela) ma ok. 46% zysku. Od 5 stycznia wygasają kolejne lock-upy, które mogą zwiększać podaż akcji i wahania – warto z góry ustalić, jaki udział tej jednej spółki jest akceptowalny."
   },
   {
    "typ": "i",
-   "tytul": "IKE do 31.12, od stycznia OKI",
-   "tekst": "Wpłaty w limicie IKE za 2026 r. muszą być zaksięgowane do 31 grudnia. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu i limit na jedną spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw i jednego sektora."
+   "tytul": "Waluty i Synektik",
+   "tekst": "Ok. 31,6% portfela jest w USD i ok. 10,5% w EUR, więc mocniejszy złoty obniża wycenę niezależnie od akcji. Walne Synektiku 22.01 zagłosuje nad dywidendą 12 zł na akcję (ok. 780 zł na IKE), wypłacaną ze zysku zawyżonego jednorazowo przez wydzielenie Syn2bio."
+  },
+  {
+   "typ": "i",
+   "tytul": "IKE do 31.12, ETF jako trzon",
+   "tekst": "Wpłaty w limicie IKE za 2026 r. muszą być zaksięgowane do 31 grudnia, a od stycznia rusza OKI i nowy limit. Kierowanie nowych wpłat do szerokiego ETF-u i limit na spółkę (np. 10%) stopniowo zmniejszałyby zależność od kilku nazw i jednego sektora."
   }
  ],
  "wydarzenia": [
@@ -63,7 +63,7 @@
   },
   {
    "data": "2027-01-10",
-   "tekst": "Start przedłużonego rozejmu handlowego USA–Chiny (do 10.07.2027) i koniec obecnego chińskiego komunikatu o eksporcie metali ziem rzadkich"
+   "tekst": "Pierwotny koniec rozejmu handlowego USA–Chiny – przedłużony do 10.07.2027"
   },
   {
    "data": "2027-01-15",

@@ -1,6 +1,16 @@
 {
  "rows": [
   {
+   "data": "2026-12-25",
+   "ticker": "ASML",
+   "spolka": "ASML",
+   "tytul": "Holandia i Japonia krytykują amerykańską ustawę chipową; Chiny zapowiadają odpowiedź",
+   "streszczenie": "Holenderski minister handlu nazwał część ustawy dotyczącą wyrównania kontroli eksportu przez sojuszników „niepotrzebną”, a Pekin grozi „zdecydowanymi” krokami. Ustawa obejmuje też zagranicznych producentów maszyn, m.in. ASML, a Trump ma czas na podpis do 1 stycznia.",
+   "zrodlo": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+   "wydzwiek": "negatywna"
+  },
+  {
    "data": "2026-12-24",
    "ticker": "AVGO",
    "spolka": "Broadcom",
@@ -22,73 +32,33 @@
   },
   {
    "data": "2026-12-24",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Prezes Broadcom Hock Tan sprzedał akcje za 17,2 mln $ Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlJVdnhFN0hCYzhjTVh5WFczMDN0b1Rmd1AzSzB0S1hZMUdLOWNKVXliM3JwYkg3dm5oUVBNMGZGQ2VrdHkyYnE5TEs5RTA0aUdhUHdTVWt4aU5XVDFidDJ1dGxKUHRFZ0lnaTRULWI4Z2huSTdfYVF6VXR1ZU1PUl9NZDJsRm9LcjU0U3VHV3lPWWpfOWRvd2k5QmlSVmgwbGtZbkdld0JBS3o4NTlhSHdTdnJlZw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Dyrektor finansowa Broadcom sprzedała akcje za 310 227 $ Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGFnNUtoc3VDREUtSHBXVi1aOVItSUNCaU0tQjZEUzJ5dlc1RlNxMDhkV055b2xLRVVNdkdXN29tdnRTLWd4V0pMeHhMQWFnN3ozVFVkRS1Fc2hfdmdQeUhRTDloWFBmdHdnTzRtTTE5UzNjZ01lclpWWXBtM0VnaVQ0ejQ5b2tfcnhITUp4Ry1sZWpMZFcwajVKd3hjdFdPTVhxamY2RzhybHVxX3FOamhCOUtWTElQX2g0?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
    "ticker": "MU",
    "spolka": "Micron",
-   "tytul": "Dyrektor Micron, MaryAnn Wright, sprzedała akcje za 3,9 mln $ Przez Investing.com",
-   "streszczenie": "",
+   "tytul": "Dyrektor Microna MaryAnn Wright sprzedała akcje za ok. 3,9 mln USD",
+   "streszczenie": "Według formularza Form 4 członkini rady dyrektorów sprzedała w dniach 21–23 grudnia łącznie 5 tys. akcji po ok. 769–799 USD. Po transakcjach nadal posiada bezpośrednio ponad 18 tys. akcji.",
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2VPUV84d1BLak9qM0t4RGlGaU9uQXFRUWxWMzFxdEhlRVlERFRrb1lTZEJXQ29UY3ZyZFlRY29fREJoRl9nUzNwN183eDdiZ1NOb3ZOVndQYVR1MTNYTWEtUnpoc083Vjdrb2xrX080OV9tbDFhaU5NbUtvYl9zY1IzRWJaTzlwOU1UWWFJc0haa2h3U3c5S2t5S0h6S3ZuMlIxMm0xRlhINkhyRjZHWV9lWjQ4cFZMRjhOczRB?oc=5",
    "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-24",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Dlaczego akcje NVIDIA rosną dzisiaj? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOamxNMW9CRUl0WGdNSURpU1FwcWZ0Ti1xU2JHSHBockhaUlIyVEdVYlVVNE1rRzU1SnhONDhNbTZKeXg0Q1R3X1o0blVZdW1iMlZlVzR6dWNqMW5ORE1sUXRnRGRyanFPMXlkUXNjOVI1VFM0TldnMjhpSElVaHJ4Wm1vSS0waDJjcmVnMmdiNzZyOXllaF9nQ0FNVy0?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "Dlaczego akcje SanDisk rosną dzisiaj? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1duMWotTkZQUTZBSF9SamdraTgydUhVdlVFZmgxc2ZRZ2FBOWZlMXp3VzdaSGdVUDZaY21LLTg0WnRMQjZDTEVJdVlNMnFRd1VjM3FqYnNkbVZpS0tINmNLRmczd0xXM1h1TElNdjM4Z08xWnp1anpTYVpUbWY1M05TMmRTNEwzV2ZCbjllb2x4Y05sRUkyVGpOcGNGUQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Syn2bio (S2B) - Notowania - kurs i sesje",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvdThLaWRXeFBGdVJlWG9WYkJZWUx2a2xRT0VYN0hiaXViMTRleGFzeDNMWnhsWEQ2ajVGWVd3TUtUN21OejVMU0JOUDRObFRLOWpIemFRLVZDY1VKTDdsSG1aUVg?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
    "ticker": "MU",
    "spolka": "Micron",
-   "tytul": "Pięć spółek technologicznych na radarze Bank of America. Jedna ma ogromny potencjał",
-   "streszczenie": "",
+   "tytul": "Bank of America wskazuje pięć spółek chipowych na 2027 r., wśród nich Micron i Broadcom",
+   "streszczenie": "BofA umieściło Microna i Broadcom na liście pięciu ulubionych spółek półprzewodnikowych na 2027 r., obok m.in. Marvella i Synopsysa. Jednocześnie bank obniżył wcześniej cenę docelową Broadcomu do 425 USD.",
    "zrodlo": "Parkiet.com",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2FIMUMyTUpZZ19lcVZkS1drR2diS0lZZFdrQzBseHBpZnlPV19fSkNBa01CQ2tIUVByRmpGd0YtdHQ2b2k3blRjbWpsN1ZVQjJrNWJSUzcwV3lfNE1iWi1GNW1FS1R5N0VsOC1yNWZ4UG9hNG5HSXJPVmlSeFBSVFZsX3VBM0d6XzgtbHZnVEVlb2RiZ01FdE1Pejc2cTZtcldPbno0b1h2dVl3NVdsRjM3Mzc5UnhiUGdYRG9ra0V5MWkyZVE?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "pozytywna"
+  },
+  {
+   "data": "2026-12-24",
+   "ticker": "ANT",
+   "spolka": "Anthropic",
+   "tytul": "Anthropic zamyka skróconą sesję na rekordzie 157,05 USD (+2,7%)",
+   "streszczenie": "Kurs wzrósł drugi dzień z rzędu i ustanowił rekordowe zamknięcie. W tle była nowa wersja modelu Claude oraz podtrzymana przez Jefferies rekomendacja „Kupuj” z ceną docelową 165 USD.",
+   "zrodlo": "Kalkine Media",
+   "url": "https://kalkine.com/news/general-news/why-did-anthropic-nasdaqant-stock-close-at-a-record-usd-15705-after-claude-opus-56-launched",
+   "wydzwiek": "pozytywna"
   },
   {
    "data": "2026-12-23",
@@ -152,183 +122,23 @@
   },
   {
    "data": "2026-12-23",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "Nadchodzi nowa wojna handlowa? Tym razem nie chodzi o cła!",
-   "streszczenie": "",
-   "zrodlo": "DNA Rynków",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dQbUxMeklfbkpPQVJZQS1IVW82SWNrVl9wRGwxOHVDcl9MblRiNG1fUWNNQ011Zjl2N09WUmI5TXZSOWJJdU1SRGNSdFZQMENXZ1JuSERjZmNuU3BXbzAxcWRfUXFYWGE4b0FxWmVWVkc2UnJqMkN3My04dzExa0xPTVc?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "ASBIS (ASB)",
-   "streszczenie": "",
-   "zrodlo": "Interia Biznes",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNUE0a3FCZGxFRG41UkZqOVZtUlZad0N0QzJ4bEpZOHZnUks2ZTJvUG54NGJIUVRwSVg4LXZqZTBBRkpuTHZLYWJFd1BtNklhSUVkRlJ2S1RHdDF6Q2dGd0VyOUZpSU1KSTE2MnJ6TXF6VFVRcjAyQ2lESEs?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Akcje Broadcom rosną po podwyższeniu rekomendacji do „Kupuj”",
-   "streszczenie": "",
-   "zrodlo": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHR3Zlhld2xjOWlONHZORmR2SkpuVjBIaDk4QjB2TUFVbTVkU0I2OTlFYlZVdlRWSDg0WmppLURSWU9DZUljcDA4WWJhVGVGNUNYTlZSSWxkOUJmdkY0SElpXzhDUnp5QmNOMnctT3JRckMtdDhtclp2Z2FFT19PMzg0RjRKZ2Y3RjFhTG9BeUhnOGZmMHUxVGtCN1VVRzVYcm1qRmln?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "DIG",
-   "spolka": "Digital Network",
-   "tytul": "Digital Network (DIG) - Finanse - wyniki finansowe",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5keDg1czF1MGZWdlE0cGFwRF92T3oxTUdkSnR6VVVPdkthNGhtSDBjQUhaUjU4TlZRNDBUWW0tTG1nWWxzN0lHc2kzak1pT3dBaHJ6U2JNOW1kd29hcVA1czY3Rm5mWks1VmRpZw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Synektik rekomenduje 12 zł dywidendy na akcję. Spółka konsekwentnie dzieli się zyskami z akcjonariuszami",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUwzTUhsR2JtejFXT0xYMkxyaEp5WFV4M3VyY1N2WEtFal83Ym1ickpkRnFNRm9oOURwX2hsQ3pYN0FkVDJfLXZFblk0X3RzOWtfRS0xQThhUXhsbTVGeTczbkdHN2dmWEdEQjJJSGtPVDBOemp3dVhuMjFsUjJUUHR6aEtoeENHcUZhN0wweUtiS0VHdkZ2Mnc4SE9xaF9ENmFOVUNrdmdnYkhiWnFOQzFsVDBRSmxrb2hhN0RUZ1ozTGs?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Synektik rekomenduje 12 zł dywidendy na akcję",
-   "streszczenie": "",
-   "zrodlo": "StockWatch.pl",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjFUQ2l3dnU2a3pyeVRBUGt2QW13RjFwNkt5U0poWFQ1YkZsSl9aUFhnbG0tdm5qTGZnS3dsNmFEN2xtWFYwRVNuWll1YnQ5TFJYd0ZFd1JPVmx4R3lfTDNmMFhweWJNWnVpM1BoeWtDOUxfRjBoVDg2SnN3allnU0o3MWR6d1RQcHZ3ckk1OVFTbzJkV3RSZkktSzhEZUFib3c?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik z najwyższą w historii dywidendą i potencjałem na jeszcze wyższe przyszłe dywidendy",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rdHRBc1AxZ0ZKTndtRGwzZDFtQUh4QWZITldXOXJhYmM3ZFR1cDBFTVl2Z3I1Q0ZxSFV2b0k4MVowa2Q5YVBWc0xZaWdYMHNSSzladGt5OVNRWlVwNVhRbEl3WV9Yc05Tak1yQzRn?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik zadeklarował dywidendę. Chce ją wypłacić w lutym",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkJpbWo5WW9hTzZRR3Z2akFOc1dVZ2s5ck03cVlocTRVYU9YRmg5dzRmMHFZOHRXYnRPYlRtSVhBWW1KU3BSQW9vblgwX3lsd0x5SDgxdVpkZDhvU3pWT2dCUThETGhTUmtyX3R5VWNKVXY3bHotR0twMUwzOG5oUjhldy1KXzBNMzFUajZlSl9MOGYtcDRF?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik po rekordowym roku płaci więcej. Zarząd chce 102,3 mln zł dla akcjonariuszy",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTl9ZdUdzang1VVR4Z0JDYTlFUTdUSlZ3cS1CU1otV3NhSkNkZTBkZlh5anFSX0JGNm5oYzRYMEdjbDlZSFlkRjREYlFNaVFuVGloMUowd0ZPeWRuRkRUeUhwZ2lSQVk0aV9qSGhUakEteGJwTC1sVFVMdXlSajBkY1lRem1PaVVoWWc?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Bank Polska Kasa Opieki (Pekao) (PEO) – notowania i pełny przegląd spółki",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqQ1JENTlZOWFCNHNrY2REQk1kR3RCRnBNY0N0LWZhdWhHZjNQUEs4V1RibG9YNXdtRWZYblZnWHNaZEE5bUxvTzhUTTFOWjBuRUVJTGhsbW83Z3FEaEZZdmVLdlhCZk9XMG1oempac1FpT3dF?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
    "ticker": "PEO",
    "spolka": "Pekao",
    "tytul": "Prognozy dywidend na 2027 r. dla 9 banków z GPW",
-   "streszczenie": "",
+   "streszczenie": "StockWatch zestawił prognozy dywidend z zysków za 2026 r. dla dziewięciu banków z GPW. Pekao w strategii na lata 2025–2027 zakłada wypłatę 50–75% zysku, więc należy do grupy banków z wysoką oczekiwaną stopą dywidendy.",
    "zrodlo": "StockWatch.pl",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXA3c1ZISHFOWHptNmcxTFQtQU1pTkgwM1dlLW05T2lQa0YySk5adDZRWG1ER25QbkltZHVITTA4c0phdnh0ZkNLeXR2S3NHMWdkTTJ2a2swY0ItbVlSMkY1emRaVVhvY2o0dXBYVG5SdVhRckNnb1JyLXJFWVVFbHBUZldvOTVVQThDNVQ4dHhHNWp1R3FselMzc2syZkh2Z1NfbWQ3Q093MXBxNU9kUDkyNVpqY0U?oc=5",
    "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-23",
-   "ticker": "DIG",
-   "spolka": "Digital Network",
-   "tytul": "Digital Network (DIG) – notowania i pełny przegląd spółki",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zUkJ0ZEdIaGZBUC1hMC1teXBXcGlDcDdfRkU4OU01NGVaUmVvVEVZaUo5ZnlFTUxTSllBVFp4Q0hON29MYllKN0xrUzVQdW1NMlZDV3FVdFFTYU9EaGVCbUt3?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik (SNT) – notowania i pełny przegląd spółki",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tQzJIUE5EMU5WZl8yVFd2MjIxT0xjekhoNFZCcTRNV1c5LTBTdkZTbDIydnd6WFFCMEszS0F4WFFIb2JCb2k3bTRwNWtCNi1SXzBQTW1wVEs?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "SYNEKTIK (SNT)",
-   "streszczenie": "",
-   "zrodlo": "Interia Biznes",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GMjhYaElIYV9CVHdVTUJwZnE3QkxTOVdIenNrUjVVeU9tR1lCV2tRT0V6bVJidTFJTGtwZklHeGpQYUhJdmc1cWx5eFJvaV93SjlMczA2ZnpxakZfR3VfT2JWXzRoT2d1bkRGT2NfaDgtcWEwakZBaGRCOFk?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "WIG20 powyżej 4 100 pkt! Allegro zyskuje ponad 3,6%, Budimex i Modivo mocno w górę",
-   "streszczenie": "",
-   "zrodlo": "Inwestycje.pl",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmN6MnJlc3R2dXBnNDd2c2FMTVhNWG9EUTFJUFpyeFVkaDVsTjBDUjZvQjNTVWV0OEo4REVPaERZdXFnaTBtdlBsUnNoR2ZPcjRLejFrU2dCWXlKRUJSdnpKTlc2NGgyYkIyeUI1MkZiUmw2SEZ1T0tfbkdPMmR3ekVXWGFVV0F2ejZRZERxRVlINVY1bW83ZUlpU1kwWUd3LTloNVQ3M1JZVEM2?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "ASBISc Enterprises PLC (ASB) – notowania i pełny przegląd spółki",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhNGh0VUQ4cXpFSjFocHk2ZGI1TEk1elUweURMMjlxMTNSbkZmZ29oQkZHNi00dEZ6Q2YxcUtxQzZkMnZ2UjVRdmlIcTh5U05XTzdnYVF2T0dzcVJZWjY4TGdxbHo1eVF2LXBB?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
    "ticker": "NVDA",
    "spolka": "Nvidia",
-   "tytul": "Ustawa Kongresu uderza w branżę tech. Akcje Nvidii i AMD gwałtownie spadają",
-   "streszczenie": "",
-   "zrodlo": "Bankier.pl",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlVFUWNUTG14cWZWbzBPVE5iVk1tc2RxNmRFck5sa0FjYURhbzV2UzFuRUJxS2RfbkNKSDlWSVM2WkJ2Xy1jdno4V0s4VkVkaXpJTk9kTTZ4SjNYVzh4SzVieXMzQlJKU3RlaGQ1Z0hBM05xZmFxU3NJeGpWQ2djQXlvcUhoNFQwQXctZjVzXzBxRUhrajRycWJHd3VfelZXcWw1SzNuWGhjbUZsT3Y5eEN4UXk0SThyTGtZUg?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "SanDisk (SNDK.US): akcje, notowania i kurs",
-   "streszczenie": "",
-   "zrodlo": "XTB.com",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53cTl3NTROanBZbzRHLV9keW9tSzdaTE9LbmVDbV9YOU5BUW54ajRkSnNHc09fRURsWUxiSUlkSlEwMDdwS045eEVLRWI?oc=5",
-   "wydzwiek": "neutralna"
+   "tytul": "USA i Chiny przedłużają rozejm handlowy o pół roku, do 10 lipca 2027 r.",
+   "streszczenie": "Sekretarz skarbu USA ogłosił przedłużenie porozumienia, które ogranicza cła i utrzymuje dostawy metali ziem rzadkich z Chin. Informacja zbiegła się z ok. 4-procentowym wzrostem kursu Nvidii.",
+   "zrodlo": "Journalarta",
+   "url": "https://journalarta.com/en/2026/12/24/nvidia-jumps-4-36-as-china-truce-extension-fuels-cramers-openai-theory/",
+   "wydzwiek": "pozytywna"
   },
   {
    "data": "2026-12-22",
@@ -422,72 +232,12 @@
   },
   {
    "data": "2026-12-22",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Bank Polska Kasa Opieki (Pekao) (PEO) - Notowania - kurs i sesje",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeDlCSWtuTXpUS01SVTBQTEtxelhaYklON0tseFBxa1A1X1k3bjNqOERybEJxMnIwTmF5YjJuSFZROVg5TDNQc1BwTjR0QVhNZE1UY2o2NmF1NzROVmpLOHBDZk85TWc1eEkwbUoxckZMTVp5Rmo0X3ZuMkg3NFpCVG53?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "Dlaczego akcje ASML spadają? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWIwQi1DeTdFSWxicmZ4MFA1MURBVlJYWldyT0dpYW5FTzRuMHR5M1hFM3NlUURLajFaUHZyZTd6MGhWMnA4eXp1aDRla2s2azVSeUFLZDVvY1MwY2ZtalhHQkhYMmMyQ1d1SGN0SXpzZ3V6X1BKM0lyQ3ZPT0t3UEVtdGRtbnB1LUczcG5TSVViZw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "ASML Holding NV – akcje, notowania i kurs ASML.NL",
-   "streszczenie": "",
-   "zrodlo": "XTB.com",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMHEteVgtX3RNUG9ySm9jdzBCUndMeV9xMkE2UnBKOWNZNW9taWFlRkNxREpPT1drbGlSNUFoNUFYM2VnS3h6Ym9YWWo?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
    "ticker": "ASB",
    "spolka": "Asbis",
    "tytul": "Asbis rozszerzył umowę dystrybucyjną z VAST Data o rynki Bliskiego Wsch. i Afryki Płn.",
    "streszczenie": "",
    "zrodlo": "Inwestycje.pl",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU0Ywd3NmZDRaMTRDZFJpNUhGWmlMeFl3ejFnWC1HZ2pnOUlrSHM4WnJjTDVSQXZGcU5TRS04SzhjYUJpYUhZdm41UWtwVXNjNXF6UW10dWlhekJSalFBQzFBVGdPZ2dLQlFLUEsxTEFBdU1VSmVqQ0pON2cyVFJVVjRvT3hubkxZeDlZMDVQV1Q0ZDdacWhGT3dwUWlNVFJTN0hfdjJiZlpubl90Q3kzVTRBWFM?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "MU",
-   "spolka": "Micron",
-   "tytul": "Akcje Micron znów pod presją: analityk obniża cenę docelową o $300",
-   "streszczenie": "",
-   "zrodlo": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pakc3ZUZCRzBBNWVQblVhdlBpSWFwUmpCUFFkUXAzWVF4SVlZZjZUOXJsazAxMUFOek1yZDNXZk1Rd01CMXg1akhtOU1yU185VC1TMmRrUGQ0WWJvZmh3S2tuTm1pams?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Nvidia – akcje, kurs i notowania NVDA.US",
-   "streszczenie": "",
-   "zrodlo": "XTB.com",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwczVBMGRpYlRjZWgxc1luaHpBUlhqZFFvSy1Kby14amhwMHQ2S0tVbWxHS3kxempHUkRqNWhPNFNMRUVXdVRSWnJzcmw1bWc?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Niepokój o eksport chipów do Chin. Nvidia i Nasdaq tracą na Wall Street",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFRQaFVfVkh4Uklldk9EVHpMdXBZVG03bU5aR0NEQWxvQ05keGQ2dmxfUGYxMThJeWF5a3FQM3JGZElLZWVQOG5aMWdIUGZldzExQXE5LU1DSU5uYkdHY0M5RS1admJaYS1qVllNeEd3Mmo5djcyQm16SzY1NnR5Y0ZhNWpNcU11MFVYeUFNb0k4REtVOXZQNFBnaGw?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -608,16 +358,6 @@
    "streszczenie": "",
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTc3SGxaR21Sa2gwdHRmbEwwNXNQNV9ZeVhCRVFmalFOZzJxMFE2TFE0WGlib2lGckNtdldTam50eHJmcDFCNmR1Y0tkZFozWFQ5SzlYYjVvNE8ta0RVRGVLVEs4Vl96ZWE3aEJJczZsaExpYTdtTEVYbzZSTjhFeUI0Y1p6azQ4dFdJcTh2VE83UnhSSGpXaFN0M3BMVU9n?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "S2B (+4.73%) - Syn2bio SA",
-   "streszczenie": "",
-   "zrodlo": "Stooq",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mMmpSRjJ3emFnNHlVU09yMUhLTVh1THk4N3o4NWNPZXNSUnk1OFdhY2s5UHhzN3dHZ0JyNjZUVDBIcW9qLTFpOXg2STY?oc=5",
    "wydzwiek": "neutralna"
   },
   {
