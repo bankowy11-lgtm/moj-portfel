@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-25T22:38+01:00",
+ "aktualizacja": "2026-12-26T02:43+01:00",
  "rows": [
   {
    "ticker": "ANT",
@@ -75,8 +75,8 @@
    "nazwa": "Digital Network",
    "cena": 313.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": null,
-   "uwagi": "kurs nieaktualny",
+   "zmiana_1d_pct": 1.62,
+   "uwagi": "",
    "yahoo": "DIG.WA",
    "data_kursu": "2026-12-23"
   },
