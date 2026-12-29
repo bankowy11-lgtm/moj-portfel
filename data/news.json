@@ -11,6 +11,56 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-29",
+   "ticker": "PEO",
+   "spolka": "Pekao",
+   "tytul": "Od oszczędzania do inwestowania - Bank Pekao S.A. stawia na kompleksową ofertę OKI",
+   "streszczenie": "",
+   "zrodlo": "Bankier.pl",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZHdFM0ZlcmlJNVh4M3FOQ3d5NGQ4dUpDcnhsY0dVZzB3YTNnbFZTV1huMEtRM19rcF9VQ3lYemFpX2hadEhTcFZGY2N3UDlCeVRnNUZ0R25fY2w3YlpfSnB3VmZfMjZkQ0ZHbklqX3NzNHkyRmM2ZVlVZTVkUlR2Q1UtMGUxQ2hhUTBNWmlDME15Q1FWWDhsRURMTkZSdUFrcVJYdUs5MGtxUGFNWUdhbFk1RWhrTUFLRTd5ZVJLT0VHdw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-29",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Asbis, PKO BP, PGE, Azoty i CI Games - analiza gigantów GPW. Analitycy mają powody do optymizmu? Kto zaskoczy w 2027 roku?",
+   "streszczenie": "",
+   "zrodlo": "Comparic.pl",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHpORzJFR2lyVXJIalV6ZE94c1A1T0FqZHd4bkJzeUtfYmZFNHV4VDZ6VFhPUlBBajFXbXVUU2Qya0Z2d2pYemxSUXVXSUdHZFVLUGVRWGZpQlpmODdIUE5DcmJ3X0dZNWFUaUotZlczVng4Q3ZGSHJwM3pIQ3I4NldwR1c1XzNZVHMyY2lyTlM1bmdsejVDZkFEczRPRUlDOERCeWpxUjMzSmw0SGkwMGM5ZlVlblVGeGR1WTBBN0o1M3otcUg4bWVXeERKYTVq?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-29",
+   "ticker": "DIA",
+   "spolka": "Diagnostyka",
+   "tytul": "Diagnostyka [DIA] – profil spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CTFFEZ0lucU1Saks3NHlKVXIwcW5BcXNlUjBSUEhlNFdUUkVGdmsyWHo4X01SZlBjX29ueEFIOHF5NzlBdUZQV3hkX183WDlrX2RVUHJQeEVnTE5SbmNFcTV5anNXZw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-29",
+   "ticker": "MU",
+   "spolka": "Micron",
+   "tytul": "Dlaczego akcje Micron Technology spadają? Przez Investing.com",
+   "streszczenie": "",
+   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGtTNXhPaXNXOUZleUtGMWIyVjRFckdoWjZnWDk3ZWhQQzBOUkYwOEtZNVBNZGhtNGR0UWFrMVh1Tng4Xzk3TXBqcTUtdEczV053cnAwTWVKNFZ0UGdEcnFqMkItdkhpb3lhdnZ6TVQ1OVNsanJxVU83WUJNVTFzemNjVV9KWE53RzVKMTM0YVVtMjUtS1VVZDZPM0lmZ3NWanlV?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-29",
+   "ticker": "SNDK",
+   "spolka": "SanDisk",
+   "tytul": "Akcje SanDisk spadają we wtorek: oto dlaczego",
+   "streszczenie": "",
+   "zrodlo": "Invezz",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEMzejRSWVpwdnJSTGZYUTdhV1hnZ3hBTTNDbXVYNHJOSm5aUmxweC1LeGxESG5fYmdXQTNmaE4tUXZ3RUVuaGo4UW83bGFGZ1M3TG9maUgtS1pqbkt4dnpjN2VvSHBaUDRmUi1iYlZCR2NZSm80bEYzX3ptdFhQVV9NcDZuSHJQV2I3d19UbkhXalU?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-28",
    "ticker": "PEO",
    "spolka": "Pekao",
@@ -118,6 +168,16 @@
    "streszczenie": "",
    "zrodlo": "MamBiznes.pl",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEFXVTV2VGZ4ZzBIZHNQMk5WX3pfMUk2VFZSVlppVEs1S09hZ0hzdldkcFl4MnhYNkU3dUF3U1ZhVXZaZ1BiUnBONDAyZjFJYnlnelVLRXBObXVnekIwSzhsT2N5UUtfZUxDSVMwUGozeG1BeFdLZ19DWXMtQkxkRW1NeEFwM0tsTVVOdjl5WkYweXpOcTVqREZRT0RDRUc1MFVacGtkVEgxcEpOeEo3Zi15SQ?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-28",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "ASBISc Enterprises PLC [ASB] – wiadomości",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QdlBoeTdPUVhzR0lpbUF6R2RDSkxuQkZhNkhvRVpvQzJPNzkzTnJ0elh4Y1pKd2NDNlEwbE9mUTlsSEZ6bF9DUldQU0VFM3MzZjdZNUhJckdZTHYyRHFwenI1dktycGtBU0VSX09QcmZhX3JiWE9kbjdRTWN6UQ?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -321,6 +381,26 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-24",
+   "ticker": "AVGO",
+   "spolka": "Broadcom",
+   "tytul": "Dyrektor prawny Broadcom sprzedał akcje za ok. 5,05 mln $ Przez Investing.com",
+   "streszczenie": "",
+   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLU5pTDI2MVhpc21mTWpOdXl3Uk9aUlZGb2dROTJwYU1FOG9xVjZ0dC1CazF2cTJ2WmpmSWFYWWRBQWhYOG1tUFBNTmVzUHlCTHZZUkNiNzhiNWF5SzZmVWlQT1lfNGk3RVhtZ2RUQ3lya3V0VHBtcV9mbzUybThHQzBLRHVOWGF5c3dBZzg4MFEwaTFZcmcxQm9QcTdwUWt3aGNzNENWb2U2TjI4QnRwOFNSelp5MVNkanc?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-24",
+   "ticker": "AVGO",
+   "spolka": "Broadcom",
+   "tytul": "Nie Nvidia. Nie Broadcom. Oto moja ulubiona spółka z sektora układów AI, którą warto kupić przed 2027 rokiem",
+   "streszczenie": "",
+   "zrodlo": "WEEX",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRS1LMTdCWHFaZDUybWVrQmJMYUNTX2RHcUdUUi1mV1hMT3E3NllpZlViX1JNY3pIYl8zeGdva2JPRkpvUG5mQ2FCM0VBNDJQZ3NvU1hnWmo4dGNDTFJrRDZObGhOamMyTmFHbU9VSjVJYnFpb3ZjU0VWbXlDVjR3ZnZybjBxNTZCUXU1em11emF0dnhNaVNYc3B1T1EyQzY2SVh6RWx6YzdxaHNPVDFhcXJiQXpaMUtlSS1NZXg2bHE0UHQzUGRscWZKR2I?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-23",
    "ticker": "ANT",
    "spolka": "Anthropic",
@@ -508,6 +588,26 @@
    "streszczenie": "",
    "zrodlo": "Inwestycje.pl",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkdQSF9tTHMyR1VReTBVMEZjQW9xMmZ0REJ5Wjc3RFJrSDNCYVNfNmZ5a3VPUVoyUXJOX2lGdzF6d0NCSU5hQ0dXVUxFdFVWV2ozUDViaUJodlA0QlN6M2FOUVRuU1dHNGxfcFBIZThBQkg3ZzlIVXRESUJlNTZGUkNTTEU1RFczVmZQUDRtajNNbk1ESklkX2ZpUWdBak0z?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-23",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Mija rok hossy na Wasko: +710% po latach nudy zostawia Asbis w tyle!",
+   "streszczenie": "",
+   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWZhQjRUaHpuSWFFSEhBR1doN2VUSW83LVVVVUE0TExoc2NyLUFxWENrUzQxcmRCbnFQQXBNdUIwVktSakpmSHN0bmRpNnViZkpJQk9LNEVqRUJrZVlWRWlOaFllb3NLR2RLODJSNWhuLVNaZk9Mb2hkWUZTTWtYdC1XSk1PS242MkthdUJiYldFalpUSVY0LU1NRno0aTZjREt4bXluendWUXlh?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-23",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "ASBIS zarabia na boomie AI. Jak zmienia się rynek dystrybucji IT?",
+   "streszczenie": "",
+   "zrodlo": "Brandsit",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUnFiWU5Ma3A3VWl3b2ctblhyaEhFZGF3b3FLTmVrMlNyNzlxRVp2aUVOOUhXejR1NTM4V0RKaHU0TVBvSElVT3F0Y2pOZGxoM1lUT3F5bC1PNDVUeG5pV2I1ZWN5aFd3TERHYXNWNEJldG13XzFUamtHbzRyNUtXbVFVTmRIQmRxMllLaQ?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -799,26 +899,6 @@
    "zrodlo": "Comparic.pl",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlhfQUhRYkg2eXJrOU1IRHd6YVJNZmdCYmdKcmxua1VTcXZGQnZhcTRrZTlDVGJFOEJRQ2o4S0p5emJod2hicVhOUFRNakZrUURiZ1hDT2RMZXRtc3NMU3RPM2NYOHNka0tidjE0bjVCSGFJaFhDbW5Sd1p1NGlpV2xOYVM?oc=5",
    "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-20",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Pekao szykuje ofertę na konta OKI. Nawet 100 tys. zł z ulgą",
-   "streszczenie": "Pekao przygotowuje ofertę Osobistych Kont Inwestycyjnych, które ruszają od stycznia; w ramach OKI zyski do ok. 100 tys. zł mają być zwolnione z podatku Belki. Nowy produkt może przyciągnąć do banku oszczędności i opłaty z inwestycji.",
-   "zrodlo": "Bankier.pl",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmxJNjhlRVV0aXdSQ3l1bHF5UWR4aVdKeTE0RS0zSU05aGhHejhUeGtTazBVSGlDc0pOX2dfZGRNQi02cFpNUElCVFVuN1IyQVdKcDM3SHNQX2hRY3VBQ0RnV0d3SWVaX1hOQ3F0bVRCZXVvRHpidHBwQTh4Tzh0U1c1bExwTlBoazFfZFI2RVNlbEJEcFM5aHlXM3diZjhUQ1RDTkFR?oc=5",
-   "wydzwiek": "pozytywna"
-  },
-  {
-   "data": "2026-12-19",
-   "ticker": "ANT",
-   "spolka": "Anthropic",
-   "tytul": "Akcje Anthropic poszły mocno w górę. Wartość twórcy Claude’a po raz pierwszy przebiła 2 bln dolarów",
-   "streszczenie": "Po kolejnym wzroście o ok. 13% kapitalizacja Anthropic po raz pierwszy przekroczyła 2 bln USD. Popyt podbijały zakupy funduszy indeksowych przed wejściem spółki do Nasdaq-100 21 grudnia.",
-   "zrodlo": "XYZ",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaFQtRzBSU1VKMTRPT2Ntc0cwWWY2QVZ3aHJSN09mTnhicFVHRkFQWkpPMzBXdUt2eGt0cEhvNElFaTVrWEQzWENlQTJid0Z6dV9iaXR2NlJWSUtaTHFKandYa05LZmRGcEUtbW1OQ2dfYXVCTWhGTDExX3NHdVdldHZOeDltbVVibXdQT2Fia05vUTNWTU1DMHphUG1MMXA5cUdIOVdCQ1NxV204SUpTeU1xbElNRV9ZWnV4eWRTVHV6cVZySF9n?oc=5",
-   "wydzwiek": "pozytywna"
   }
  ]
 }
