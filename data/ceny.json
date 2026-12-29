@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-29T04:58+01:00",
+ "aktualizacja": "2026-12-29T14:39+01:00",
  "rows": [
   {
    "ticker": "ANT",
@@ -23,32 +23,32 @@
   {
    "ticker": "PEO",
    "nazwa": "Pekao",
-   "cena": 232.4,
+   "cena": 243.1,
    "waluta": "PLN",
-   "zmiana_1d_pct": -0.39,
+   "zmiana_1d_pct": 2.66,
    "uwagi": "",
    "yahoo": "PEO.WA",
-   "data_kursu": "2026-12-23"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "ASML",
    "nazwa": "ASML",
-   "cena": 1298.0,
+   "cena": 1303.2,
    "waluta": "EUR",
-   "zmiana_1d_pct": 2.06,
+   "zmiana_1d_pct": 0.4,
    "uwagi": "",
    "yahoo": "ASML.AS",
-   "data_kursu": "2026-12-28"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "ASB",
    "nazwa": "Asbis",
-   "cena": 157.4,
+   "cena": 167.4,
    "waluta": "PLN",
-   "zmiana_1d_pct": 2.14,
+   "zmiana_1d_pct": 4.23,
    "uwagi": "",
    "yahoo": "ASB.WA",
-   "data_kursu": "2026-12-23"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "AVGO",
@@ -63,22 +63,22 @@
   {
    "ticker": "DIA",
    "nazwa": "Diagnostyka",
-   "cena": 143.5,
+   "cena": 146.8,
    "waluta": "PLN",
-   "zmiana_1d_pct": 0.07,
+   "zmiana_1d_pct": 1.03,
    "uwagi": "",
    "yahoo": "DIA.WA",
-   "data_kursu": "2026-12-23"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "DIG",
    "nazwa": "Digital Network",
-   "cena": 313.0,
+   "cena": 325.6,
    "waluta": "PLN",
-   "zmiana_1d_pct": 1.62,
+   "zmiana_1d_pct": 1.75,
    "uwagi": "",
    "yahoo": "DIG.WA",
-   "data_kursu": "2026-12-23"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "MU",
@@ -122,22 +122,22 @@
   {
    "ticker": "S2B",
    "nazwa": "Syn2bio",
-   "cena": 52.0,
+   "cena": 59.16,
    "waluta": "PLN",
-   "zmiana_1d_pct": 0.81,
+   "zmiana_1d_pct": 4.93,
    "uwagi": "",
    "yahoo": "S2B.WA",
-   "data_kursu": "2026-12-23"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "SNT",
    "nazwa": "Synektik",
-   "cena": 337.0,
+   "cena": 353.8,
    "waluta": "PLN",
-   "zmiana_1d_pct": 0.0,
+   "zmiana_1d_pct": 1.49,
    "uwagi": "",
    "yahoo": "SNT.WA",
-   "data_kursu": "2026-12-23"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "CASH",
@@ -150,26 +150,26 @@
   {
    "ticker": "USDPLN",
    "nazwa": "Kurs USD/PLN",
-   "cena": 4.1433,
+   "cena": 4.1538,
    "waluta": "PLN",
-   "zmiana_1d_pct": -0.26,
-   "uwagi": "kurs średni NBP z 28.12"
+   "zmiana_1d_pct": 0.25,
+   "uwagi": "kurs średni NBP z 29.12"
   },
   {
    "ticker": "EURPLN",
    "nazwa": "Kurs EUR/PLN",
-   "cena": 4.4261,
+   "cena": 4.4313,
    "waluta": "PLN",
-   "zmiana_1d_pct": -0.29,
-   "uwagi": "kurs średni NBP z 28.12"
+   "zmiana_1d_pct": 0.12,
+   "uwagi": "kurs średni NBP z 29.12"
   },
   {
    "ticker": "GBPPLN",
    "nazwa": "Kurs GBP/PLN",
-   "cena": 5.2884,
+   "cena": 5.3117,
    "waluta": "PLN",
-   "zmiana_1d_pct": -0.3,
-   "uwagi": "kurs średni NBP z 28.12"
+   "zmiana_1d_pct": 0.44,
+   "uwagi": "kurs średni NBP z 29.12"
   }
  ]
 }
