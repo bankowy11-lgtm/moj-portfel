@@ -1,46 +1,46 @@
 {
- "data": "2026-12-26",
- "skrot": "Portfel jest wart ok. 137,6 tys. zł (ceny z 23–24.12, kursy NBP z 23.12), ok. 13,6% powyżej kosztu, czyli ok. 16,4 tys. zł zysku na papierze. Do 1 stycznia Trump ma podpisać ustawę o eksporcie chipów, a Chiny, Holandia i Japonia ją krytykują – to główne ryzyko dla ok. 36,5% portfela w półprzewodnikach.",
+ "data": "2026-12-29",
+ "skrot": "Portfel jest wart ok. 137,6 tys. zł (ceny z 28.12, polskie akcje z 23.12, kursy NBP z 28.12), ok. 13,6% powyżej kosztu, czyli ok. 16,4 tys. zł zysku na papierze. Ustawa chipowa wejdzie w życie 1 stycznia bez podpisu Trumpa, ale rynek przyjął to spokojnie – ASML odbił, a Nvidia zamknęła dzień bez zmian.",
  "punkty": [
   {
    "typ": "r",
-   "tytul": "Ustawa chipowa tuż przed podpisem",
-   "tekst": "Trump potwierdził, że podpisze ustawę ograniczającą eksport chipów AI i maszyn do ich produkcji do Chin (termin do 1.01), choć sugeruje, że może ją łagodzić. Chiny zapowiadają odwet, a Holandia i Japonia krytykują objęcie przepisami zagranicznych producentów, co bezpośrednio dotyczy ASML."
+   "tytul": "Ustawa chipowa wchodzi w życie",
+   "tekst": "Trump nie podpisze ustawy, ale też jej nie zawetuje, więc od 1.01 obowiązuje m.in. zakaz sprzedaży chipów Blackwell do Chin i nacisk na sojuszników (Holandia, Japonia) w sprawie maszyn do chipów. Chiny zapowiadają odwet, a jego forma to dziś największa niewiadoma dla części portfela w półprzewodnikach."
   },
   {
    "typ": "r",
-   "tytul": "Półprzewodniki to ponad 1/3 portfela",
-   "tekst": "Nvidia, ASML, Broadcom, Micron i SanDisk to razem ok. 36,5% wartości (ok. 50 tys. zł). Jeden czynnik polityczny – kontrola eksportu – może więc jednocześnie poruszyć pięć pozycji."
+   "tytul": "Półprzewodniki to ok. 37% portfela",
+   "tekst": "Nvidia, ASML, Broadcom, Micron i SanDisk to razem ok. 50,5 tys. zł, czyli ok. 36,7% wartości. Jeden czynnik – kontrola eksportu lub cykl cen pamięci – może jednocześnie poruszyć pięć pozycji."
   },
   {
    "typ": "r",
    "tytul": "Koncentracja w kilku nazwach",
-   "tekst": "Digital Network (ok. 19%), Synektik z Syn2bio (ok. 18,5%), Nvidia (ok. 11%), ASML (ok. 10,5%) i Asbis (ok. 10%) to razem ok. 69% portfela. Wynik całości zależy głównie od komunikatów tych kilku spółek."
+   "tekst": "Digital Network (ok. 19,3%), Synektik z Syn2bio (ok. 18,4%), Nvidia i ASML (po ok. 10,7%) oraz Asbis (ok. 9,7%) to razem ok. 69% portfela. Wynik całości zależy głównie od tych pięciu spółek."
   },
   {
    "typ": "r",
    "tytul": "Pamięci i Nvidia pod kreską",
-   "tekst": "SanDisk (ok. −54%), Nvidia (ok. −20%) i Micron (ok. −20%) dają razem ok. 12,3 tys. zł straty na papierze. Insiderzy Microna i Broadcomu sprzedawali w grudniu akcje, co samo w sobie nie przesądza o kierunku, ale warto to odnotować."
+   "tekst": "SanDisk (ok. −54%), Micron (ok. −22%) i Nvidia (ok. −20%) dają razem ok. 12,5 tys. zł straty na papierze. Nvidia jest ok. 41% poniżej szczytu, a do tego rozwija własne modele AI konkurujące z jej największymi klientami."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (ok. +163%), Digital Network (ok. +42%) oraz Synektik z Syn2bio (ok. +41% łącznie) dają ok. 23,6 tys. zł zysku, więcej niż cały zysk portfela. Bez nich portfel byłby na niewielkim minusie."
+   "tekst": "Asbis (ok. +163%), Digital Network (ok. +42%) oraz Synektik z Syn2bio (ok. +40% łącznie) dają ok. 23,6 tys. zł zysku, więcej niż cały zysk portfela. Ich wycena w aplikacji pochodzi jednak z 23.12, więc po pierwszych sesjach po świętach może się zmienić."
   },
   {
    "typ": "p",
-   "tytul": "Rozejm USA–Chiny przedłużony",
-   "tekst": "Przedłużenie rozejmu handlowego o pół roku, do 10.07.2027, ogranicza ryzyko nowych ceł i przerw w dostawach metali ziem rzadkich. To częściowa przeciwwaga dla ustawy chipowej; portfel odrobił od 22.12 ok. 2,1% (do ok. 137,6 tys. zł)."
+   "tytul": "ASML: ryzyko w dużej mierze w cenie",
+   "tekst": "ASML odbił 28.12 o ok. 2% w Amsterdamie, a pozycja ma ok. 13% zysku. Udział Chin w sprzedaży spółki spadł do ok. 20%, a główne skutki nowych przepisów mają przyjść najwcześniej w 2027 r.; więcej powie raport z 27 stycznia."
   },
   {
    "typ": "i",
-   "tytul": "Anthropic: rekord i lock-upy",
-   "tekst": "Kurs zamknął 24.12 na rekordzie 157,05 USD, a pozycja (ok. 5,5% portfela) ma ok. 46% zysku. Od 5 stycznia wygasają kolejne lock-upy, które mogą zwiększać podaż akcji i wahania – warto z góry ustalić, jaki udział tej jednej spółki jest akceptowalny."
+   "tytul": "Anthropic i lock-upy",
+   "tekst": "Pozycja (ok. 5,4% portfela) ma ok. 42% zysku, a kurs jest blisko rekordu z 24.12. Od 5 stycznia do 2 lutego wygasają kolejne lock-upy, które mogą zwiększać podaż akcji i wahania – warto z góry ustalić, jaki udział jednej spółki jest akceptowalny."
   },
   {
    "typ": "i",
-   "tytul": "Waluty i Synektik",
-   "tekst": "Ok. 31,6% portfela jest w USD i ok. 10,5% w EUR, więc mocniejszy złoty obniża wycenę niezależnie od akcji. Walne Synektiku 22.01 zagłosuje nad dywidendą 12 zł na akcję (ok. 780 zł na IKE), wypłacaną ze zysku zawyżonego jednorazowo przez wydzielenie Syn2bio."
+   "tytul": "Waluty i dywidenda Synektiku",
+   "tekst": "Ok. 31,5% portfela jest w USD i ok. 10,7% w EUR, więc mocniejszy złoty obniża wycenę niezależnie od akcji. Walne Synektiku 22.01 zagłosuje nad dywidendą 12 zł na akcję (ok. 780 zł na IKE), wypłacaną z zysku podwyższonego jednorazowo przez wydzielenie Syn2bio."
   },
   {
    "typ": "i",
@@ -55,19 +55,15 @@
   },
   {
    "data": "2027-01-01",
-   "tekst": "Termin decyzji Trumpa ws. ustawy o eksporcie chipów AI do Chin (zapowiedział podpis); wchodzi w życie ustawa o OKI; nowy roczny limit wpłat na IKE"
+   "tekst": "Ustawa o kontroli eksportu chipów wchodzi w życie bez podpisu prezydenta; startuje OKI; nowy roczny limit wpłat na IKE"
   },
   {
    "data": "2027-01-05",
    "tekst": "Anthropic: koniec kolejnego lock-upu (ok. 303 mln akcji)"
   },
   {
-   "data": "2027-01-10",
-   "tekst": "Pierwotny koniec rozejmu handlowego USA–Chiny – przedłużony do 10.07.2027"
-  },
-  {
    "data": "2027-01-15",
-   "tekst": "Syn2bio: spodziewane wyniki analizy pośredniej badania SYN2 i wniosek IND do FDA (przełom XII/I, data przybliżona)"
+   "tekst": "Syn2bio: spodziewane wyniki analizy pośredniej badania SYN2 (przełom XII/I, data przybliżona)"
   },
   {
    "data": "2027-01-19",
@@ -87,7 +83,7 @@
   },
   {
    "data": "2027-01-28",
-   "tekst": "SanDisk: wyniki za II kwartał roku obrotowego 2027 (data szacunkowa, niepotwierdzona)"
+   "tekst": "SanDisk: wyniki za II kwartał roku obrotowego 2027 (koniec stycznia, data niepotwierdzona)"
   },
   {
    "data": "2027-01-29",
