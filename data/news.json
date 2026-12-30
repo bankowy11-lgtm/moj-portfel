@@ -2,73 +2,33 @@
  "rows": [
   {
    "data": "2026-12-29",
-   "ticker": "DIG",
-   "spolka": "Digital Network",
-   "tytul": "Grenevia SA",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMGRlbjIxb1FpVFlHYm5UQkpGTVpHUEtRX05zSFZDcnR4ZGx0ZnQ4eTB3Qkp0amZ5LWlldHdvRHYwN2c2M0toS3pYU2l2SE1udDROTW5wNlBBbC1ocV9ycFl0TkhRZmwzTHBLSg?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
    "ticker": "PEO",
    "spolka": "Pekao",
    "tytul": "Od oszczędzania do inwestowania - Bank Pekao S.A. stawia na kompleksową ofertę OKI",
-   "streszczenie": "",
+   "streszczenie": "Pekao zapowiada, że od początku stycznia uruchomi Osobiste Konta Inwestycyjne (OKI) z pakietem funduszy, akcji i ETF-ów. Bank chce w ten sposób przyciągnąć klientów przenoszących oszczędności z depozytów do inwestycji.",
    "zrodlo": "Bankier.pl",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZHdFM0ZlcmlJNVh4M3FOQ3d5NGQ4dUpDcnhsY0dVZzB3YTNnbFZTV1huMEtRM19rcF9VQ3lYemFpX2hadEhTcFZGY2N3UDlCeVRnNUZ0R25fY2w3YlpfSnB3VmZfMjZkQ0ZHbklqX3NzNHkyRmM2ZVlVZTVkUlR2Q1UtMGUxQ2hhUTBNWmlDME15Q1FWWDhsRURMTkZSdUFrcVJYdUs5MGtxUGFNWUdhbFk1RWhrTUFLRTd5ZVJLT0VHdw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Asbis, PKO BP, PGE, Azoty i CI Games - analiza gigantów GPW. Analitycy mają powody do optymizmu? Kto zaskoczy w 2027 roku?",
-   "streszczenie": "",
-   "zrodlo": "Comparic.pl",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHpORzJFR2lyVXJIalV6ZE94c1A1T0FqZHd4bkJzeUtfYmZFNHV4VDZ6VFhPUlBBajFXbXVUU2Qya0Z2d2pYemxSUXVXSUdHZFVLUGVRWGZpQlpmODdIUE5DcmJ3X0dZNWFUaUotZlczVng4Q3ZGSHJwM3pIQ3I4NldwR1c1XzNZVHMyY2lyTlM1bmdsejVDZkFEczRPRUlDOERCeWpxUjMzSmw0SGkwMGM5ZlVlblVGeGR1WTBBN0o1M3otcUg4bWVXeERKYTVq?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "DIA",
-   "spolka": "Diagnostyka",
-   "tytul": "Diagnostyka [DIA] – profil spółki",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CTFFEZ0lucU1Saks3NHlKVXIwcW5BcXNlUjBSUEhlNFdUUkVGdmsyWHo4X01SZlBjX29ueEFIOHF5NzlBdUZQV3hkX183WDlrX2RVUHJQeEVnTE5SbmNFcTV5anNXZw?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "pozytywna"
   },
   {
    "data": "2026-12-29",
    "ticker": "MU",
    "spolka": "Micron",
    "tytul": "Dlaczego akcje Micron Technology spadają? Przez Investing.com",
-   "streszczenie": "",
+   "streszczenie": "Micron tracił na początku tygodnia razem z innymi producentami pamięci. Inwestorzy obawiają się większej konkurencji ze strony chińskiego CXMT po zdjęciu go z listy Pentagonu oraz skutków nowej ustawy o eksporcie chipów.",
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGtTNXhPaXNXOUZleUtGMWIyVjRFckdoWjZnWDk3ZWhQQzBOUkYwOEtZNVBNZGhtNGR0UWFrMVh1Tng4Xzk3TXBqcTUtdEczV053cnAwTWVKNFZ0UGdEcnFqMkItdkhpb3lhdnZ6TVQ1OVNsanJxVU83WUJNVTFzemNjVV9KWE53RzVKMTM0YVVtMjUtS1VVZDZPM0lmZ3NWanlV?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "negatywna"
   },
   {
    "data": "2026-12-29",
    "ticker": "SNDK",
    "spolka": "SanDisk",
    "tytul": "Akcje SanDisk spadają we wtorek: oto dlaczego",
-   "streszczenie": "",
+   "streszczenie": "SanDisk kontynuował spadki we wtorek (ok. −1,3%, do ok. 86,5 USD), a w ciągu tygodnia stracił ok. 11%. Na nastroje wpływają obawy o ceny pamięci i konkurencję z Chin, mimo że spółka jest wyceniana na ok. 5–6-krotność zysków.",
    "zrodlo": "Invezz",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEMzejRSWVpwdnJSTGZYUTdhV1hnZ3hBTTNDbXVYNHJOSm5aUmxweC1LeGxESG5fYmdXQTNmaE4tUXZ3RUVuaGo4UW83bGFGZ1M3TG9maUgtS1pqbkt4dnpjN2VvSHBaUDRmUi1iYlZCR2NZSm80bEYzX3ptdFhQVV9NcDZuSHJQV2I3d19UbkhXalU?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "TQQQ: Czy ten ETF na Nasdaq 100 odbije po skoku napływów?",
-   "streszczenie": "",
-   "zrodlo": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEWjJheDF5Z0lDTUNvMlBPMWprNFJxTkNpMTFjemtUdUJFeG1YSzllbEoxMV9tWXpMdUZIWHJ2MUhNdS0wb3pnenkxWDQ3eHRORUVDekRsNmxrOEd3dTZ1Sko0Zl9KNGc?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "negatywna"
   },
   {
    "data": "2026-12-28",
@@ -125,70 +85,40 @@
    "ticker": "ANT",
    "spolka": "Anthropic",
    "tytul": "Akcje Anthropic zyskały po wejściu do Nasdaq 100. Dlaczego mogą spaść w 2027 r.",
-   "streszczenie": "",
+   "streszczenie": "Kurs Anthropic wzrósł po wejściu do indeksu Nasdaq-100 i ustanowił rekord 24 grudnia. Autor zwraca uwagę, że w styczniu i na początku lutego wygasają kolejne lock-upy (do ok. 300–350 mln akcji naraz), co może zwiększyć podaż akcji.",
    "zrodlo": "TradingView",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wVHpBbDlGc05ZdjlvcEFkZUFmWlZVNldVUjdWMDJtNi1tR1o4YkJjek8wcXNHVlZYaWNpcVdRNWtRYkRZY3ppRW9DY1ZaRTJKOVJpc3VYeE52eUVOLWI5S1NUN3BDZw?oc=5",
    "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-28",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "Dlaczego akcje ASML rosną dzisiaj? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWF91NDNuOEJVUG9sdnRyMlAzdzBJSlVzZ0g1T2E3ejg0QmRqRUFMS1huU1RUSklPRU1zX1NTSVZJcWpoZ1I2eGM5Z054YmlRMC1SRTgyNmYtcExpR2dENGhKRGlNZDQ0YjRZOUNfNS1pQXRSZFFwd2Z4aEswZ01aOURUakkybmJDX2labUlPSDE5NzNmVDlXRUhR?oc=5",
-   "wydzwiek": "neutralna"
+   "ticker": "NVDA",
+   "spolka": "Nvidia",
+   "tytul": "Singapur stawia zarzuty byłemu klientowi Nvidii; akcje tracą przed sesją",
+   "streszczenie": "Prokuratura w Singapurze oskarżyła firmę Megaspeed o przekazanie serwerów z chipami Nvidii (wartych ok. 162 mln USD) podmiotowi trzeciemu; samej Nvidii nie postawiono zarzutów. Akcje traciły przed sesją ok. 3% także przez zbliżające się wejście w życie ustawy eksportowej.",
+   "zrodlo": "Kalkine Media",
+   "url": "https://kalkine.com/news/technology/why-is-nvidia-nasdaqnvda-down-about-3-to-13771-before-the-bell-as-the-chip-law-nears-and-singapore-charges-former-customer-megaspeed",
+   "wydzwiek": "negatywna"
   },
   {
    "data": "2026-12-28",
-   "ticker": "DIG",
-   "spolka": "Digital Network",
-   "tytul": "Od absolwenta elektroniki do twórcy giełdowej spółki. Zmarł Jacek Papaj",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMWtvMXd5TUdWc3hqUFpEcE4xUkxyUHBRVkt4OEJES1M0dE52b29zM1U5V0lCX3VFLTQ3U3BEUWJoQUUzaG5heVJJMzEzV2p6cnhmaFRfU3Z0ZS14b01jYnVpRS1TaEZCZVpnX1dFUVU0NnRSQTF3NlRaYkYzT3FkN2tQUXYxTllsSDBzZA?oc=5",
-   "wydzwiek": "neutralna"
+   "ticker": "SNDK",
+   "spolka": "SanDisk",
+   "tytul": "Pentagon zdejmuje chińskiego CXMT z listy firm wojskowych; SanDisk i Micron tracą",
+   "streszczenie": "USA usunęły producenta pamięci DRAM CXMT z listy chińskich firm powiązanych z wojskiem, co rynek odebrał jako zapowiedź ostrzejszej konkurencji. SanDisk tracił ok. 2%, choć sam produkuje głównie pamięci NAND, a nie DRAM.",
+   "zrodlo": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/28/why-sandisk-stock-dropped-on-monday/",
+   "wydzwiek": "negatywna"
   },
   {
    "data": "2026-12-28",
    "ticker": "MU",
    "spolka": "Micron",
-   "tytul": "Wall Street zaczyna tydzień od spadków. Inwestorzy reagują na atak na Kubę",
-   "streszczenie": "",
-   "zrodlo": "Business Insider Polska",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGxFajlYZU9OZHBqUVUzM21QaExBcHBvb0IyOXBmNVU4NWRTc1piYXlyNHFOcnBuYVczeFc3NzlHM09MUjU3MXVBUkp0aU4xVmo0cUNvXzBEeXZ2d1BMRnhzdUZ4eGNjaUs1VXg0cFVrMmZOYkhDenBuMktndzN4cXZnVXRsemVlQ1BoamhYcnIxd1lweWRWSC1IeWc3YkZ6M1N2cGRHd0JpU29HQTBYd0pzbjk1cFFPTng3aW5ZV1c?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-28",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Dlaczego akcje NVIDIA spadają? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSF93c2FheUJ6Ul9nTDBxVDQ3MmQ4X2cwZ1JmQXBtaGh1Q1VxejgxTjhOdUlUUWVtUTlyUnBiM3pNWWpHNEhqd2hfOUN1WDhFSndWeFVoajNwMThTYzdCeDZfdHhqaWdLdXlQNURQc1B2NlJSajhIckJicnhEWGY4TDFmUERHM1ZDLV83ZmtLVUpXbUlN?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-28",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Zarząd Synektik z rekomendacją dywidendy. Spółka podzieli się zyskiem z akcjonariuszami",
-   "streszczenie": "",
-   "zrodlo": "MamBiznes.pl",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEFXVTV2VGZ4ZzBIZHNQMk5WX3pfMUk2VFZSVlppVEs1S09hZ0hzdldkcFl4MnhYNkU3dUF3U1ZhVXZaZ1BiUnBONDAyZjFJYnlnelVLRXBObXVnekIwSzhsT2N5UUtfZUxDSVMwUGozeG1BeFdLZ19DWXMtQkxkRW1NeEFwM0tsTVVOdjl5WkYweXpOcTVqREZRT0RDRUc1MFVacGtkVEgxcEpOeEo3Zi15SQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-28",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "ASBISc Enterprises PLC [ASB] – wiadomości",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QdlBoeTdPUVhzR0lpbUF6R2RDSkxuQkZhNkhvRVpvQzJPNzkzTnJ0elh4Y1pKd2NDNlEwbE9mUTlsSEZ6bF9DUldQU0VFM3MzZjdZNUhJckdZTHYyRHFwenI1dktycGtBU0VSX09QcmZhX3JiWE9kbjdRTWN6UQ?oc=5",
-   "wydzwiek": "neutralna"
+   "tytul": "Micron spada o 3,4% po zapowiedzi wejścia w życie ustawy chipowej",
+   "streszczenie": "Kurs Microna spadł w poniedziałek o ok. 3,4%, do ok. 734 USD, w ślad za całym sektorem po deklaracji Trumpa, że ustawa eksportowa wejdzie w życie bez podpisu. Sprzedaż Microna do Chin i Hongkongu wyniosła w ostatnim roku ok. 14,6 mld USD.",
+   "zrodlo": "FourWeekMBA",
+   "url": "https://fourweekmba.com/micron-stock-mu-falls-as-chips-open-lower-chip-bill-1228/",
+   "wydzwiek": "negatywna"
   },
   {
    "data": "2026-12-27",
@@ -221,16 +151,6 @@
    "wydzwiek": "negatywna"
   },
   {
-   "data": "2026-12-26",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Czy państwo powinno łączyć wielkie spółki? Ekspert podaje powody",
-   "streszczenie": "",
-   "zrodlo": "Business Insider Polska",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1ZsdUN2LWdFekRwS293emd5eFVMeDNGU0tYQ2lvZDdXWmktUndTc3J1THdmWlM2a2FQQzBpRkg1X0JvQUhiVkVIbHladnlhb3FBV2hUdnA0d2tGcWRfMm5EdnVzWFhOb0c5RE9jRFBfOTd0RkQ2VlVqTGZxaW1qeG1ubWJxaGhMX2M0SUJBaXlNblF1dUQtUENlWVFMYXZjYzE1T0QyVEZpX25Zb3g0cE84Zm1RNnNleWRmR2ZmWGJvcU83MnlQNGY2OA?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
    "data": "2026-12-25",
    "ticker": "ASML",
    "spolka": "ASML",
@@ -239,36 +159,6 @@
    "zrodlo": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
    "wydzwiek": "negatywna"
-  },
-  {
-   "data": "2026-12-25",
-   "ticker": "ANT",
-   "spolka": "Anthropic",
-   "tytul": "Anthropic - akcje, notowania i kurs ANT.US",
-   "streszczenie": "",
-   "zrodlo": "XTB.com",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjM0c5akJZQ0MtekNLZm1zaFY0LWd6M0lvaWZtSWtySS16RVV4YkRtdG1YSHpkLVNKZTlrZ0M3c29CeGxlbTZNQndwQQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-25",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "ASML Holding NV – akcje, notowania i kurs ASML.NL",
-   "streszczenie": "",
-   "zrodlo": "XTB.com",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnMHEteVgtX3RNUG9ySm9jdzBCUndMeV9xMkE2UnBKOWNZNW9taWFlRkNxREpPT1drbGlSNUFoNUFYM2VnS3h6Ym9YWWo?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-25",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "SanDisk (SNDK.US): akcje, notowania i kurs",
-   "streszczenie": "",
-   "zrodlo": "XTB.com",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53cTl3NTROanBZbzRHLV9keW9tSzdaTE9LbmVDbV9YOU5BUW54ajRkSnNHc09fRURsWUxiSUlkSlEwMDdwS045eEVLRWI?oc=5",
-   "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-24",
@@ -348,76 +238,6 @@
    "streszczenie": "",
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1duMWotTkZQUTZBSF9SamdraTgydUhVdlVFZmgxc2ZRZ2FBOWZlMXp3VzdaSGdVUDZaY21LLTg0WnRMQjZDTEVJdVlNMnFRd1VjM3FqYnNkbVZpS0tINmNLRmczd0xXM1h1TElNdjM4Z08xWnp1anpTYVpUbWY1M05TMmRTNEwzV2ZCbjllb2x4Y05sRUkyVGpOcGNGUQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Prezes Broadcom Hock Tan sprzedał akcje za 17,2 mln $ Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlJVdnhFN0hCYzhjTVh5WFczMDN0b1Rmd1AzSzB0S1hZMUdLOWNKVXliM3JwYkg3dm5oUVBNMGZGQ2VrdHkyYnE5TEs5RTA0aUdhUHdTVWt4aU5XVDFidDJ1dGxKUHRFZ0lnaTRULWI4Z2huSTdfYVF6VXR1ZU1PUl9NZDJsRm9LcjU0U3VHV3lPWWpfOWRvd2k5QmlSVmgwbGtZbkdld0JBS3o4NTlhSHdTdnJlZw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Dyrektor finansowa Broadcom sprzedała akcje za 310 227 $ Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGFnNUtoc3VDREUtSHBXVi1aOVItSUNCaU0tQjZEUzJ5dlc1RlNxMDhkV055b2xLRVVNdkdXN29tdnRTLWd4V0pMeHhMQWFnN3ozVFVkRS1Fc2hfdmdQeUhRTDloWFBmdHdnTzRtTTE5UzNjZ01lclpWWXBtM0VnaVQ0ejQ5b2tfcnhITUp4Ry1sZWpMZFcwajVKd3hjdFdPTVhxamY2RzhybHVxX3FOamhCOUtWTElQX2g0?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "MU",
-   "spolka": "Micron",
-   "tytul": "Dyrektor Micron, MaryAnn Wright, sprzedała akcje za 3,9 mln $ Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2VPUV84d1BLak9qM0t4RGlGaU9uQXFRUWxWMzFxdEhlRVlERFRrb1lTZEJXQ29UY3ZyZFlRY29fREJoRl9nUzNwN183eDdiZ1NOb3ZOVndQYVR1MTNYTWEtUnpoc083Vjdrb2xrX080OV9tbDFhaU5NbUtvYl9zY1IzRWJaTzlwOU1UWWFJc0haa2h3U3c5S2t5S0h6S3ZuMlIxMm0xRlhINkhyRjZHWV9lWjQ4cFZMRjhOczRB?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "MU",
-   "spolka": "Micron",
-   "tytul": "Pięć spółek technologicznych na radarze Bank of America. Jedna ma ogromny potencjał",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2FIMUMyTUpZZ19lcVZkS1drR2diS0lZZFdrQzBseHBpZnlPV19fSkNBa01CQ2tIUVByRmpGd0YtdHQ2b2k3blRjbWpsN1ZVQjJrNWJSUzcwV3lfNE1iWi1GNW1FS1R5N0VsOC1yNWZ4UG9hNG5HSXJPVmlSeFBSVFZsX3VBM0d6XzgtbHZnVEVlb2RiZ01FdE1Pejc2cTZtcldPbno0b1h2dVl3NVdsRjM3Mzc5UnhiUGdYRG9ra0V5MWkyZVE?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Dyrektor prawny Broadcom sprzedał akcje za ok. 5,05 mln $ Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLU5pTDI2MVhpc21mTWpOdXl3Uk9aUlZGb2dROTJwYU1FOG9xVjZ0dC1CazF2cTJ2WmpmSWFYWWRBQWhYOG1tUFBNTmVzUHlCTHZZUkNiNzhiNWF5SzZmVWlQT1lfNGk3RVhtZ2RUQ3lya3V0VHBtcV9mbzUybThHQzBLRHVOWGF5c3dBZzg4MFEwaTFZcmcxQm9QcTdwUWt3aGNzNENWb2U2TjI4QnRwOFNSelp5MVNkanc?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Nie Nvidia. Nie Broadcom. Oto moja ulubiona spółka z sektora układów AI, którą warto kupić przed 2027 rokiem",
-   "streszczenie": "",
-   "zrodlo": "WEEX",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRS1LMTdCWHFaZDUybWVrQmJMYUNTX2RHcUdUUi1mV1hMT3E3NllpZlViX1JNY3pIYl8zeGdva2JPRkpvUG5mQ2FCM0VBNDJQZ3NvU1hnWmo4dGNDTFJrRDZObGhOamMyTmFHbU9VSjVJYnFpb3ZjU0VWbXlDVjR3ZnZybjBxNTZCUXU1em11emF0dnhNaVNYc3B1T1EyQzY2SVh6RWx6YzdxaHNPVDFhcXJiQXpaMUtlSS1NZXg2bHE0UHQzUGRscWZKR2I?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Początek rajdu Świętego Mikołaja? Big techy ciągną Wall Street w górę",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcFo4ajBYRE4yZkNadDRfUVlQMUdZYS1TQWlmVVVibUlMdzc5MjRaTDBOdklhMGlLZFlfR1cwVW1RN3MxLWUxRGZHcVNqMzItaGRCSzZDeW9ObDBXYUFTVW1KWWlDSVNNQ0hkUElKNmRWNnpkd01PcEY0dk9GUHB1MUQwWWlqWTE5bktaR2ZpOEdoTTZCQTFjdEJR?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -532,72 +352,12 @@
   },
   {
    "data": "2026-12-23",
-   "ticker": "ANT",
-   "spolka": "Anthropic",
-   "tytul": "Dlaczego akcje Anthropic gwałtownie rosną? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRXhia0tuXy0xVU1leElQRGpEOGRSd0xQX2RWRERmZUZiNDZzelQtSmkwRldxNGZoNmJMN1A5aVoycEVmZzNDdmoxR21EWU51MWhmX1NDc3Qwejd3VG1UcHNuUUlkU2Z2NHo2di1BNzNnM0wtdzlJQVIwUGlfNi1rLU1UWEhWYUFTcFBDVVpxdk1yTGlOTWU3N2FhQmRrZkRrNXFGLQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Pekao sfinansuje inwestycje Portu Lotniczego Gdańsk",
-   "streszczenie": "",
-   "zrodlo": "StockWatch.pl",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3VSNUIwUzlvOEFTeXZ6M0xKVE80V3VoMm9hSXA3amFSdGlId0ZxQjdscFFrMTFEZXdLSTVDYXhLVjlOSzVLcEJLeTM5OXMyOGVNMkVVQmtjTGpVZHM3SU0tOHdITUpTNHdpQTNnN2JETUcxb3pCX2dxTk96QWR0bzl2MUhJanA2ZVdEWFV6SHNfTjhkc3dlU1hiZk5ZZHAxcEhwUnlZejRnRW1vSDVj?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
    "ticker": "ASML",
    "spolka": "ASML",
    "tytul": "Kurs ASML mocno w dół. Nowe restrykcje USA, Chiński rynek i nowe przepisy budzą obawy",
    "streszczenie": "",
    "zrodlo": "Comparic.pl",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX21NTlNmVG5EbmQwM0d6UTBSTXp1VnBxazBQOFI1Vm0taG8ydXpZQ2JNcEVmVW5QLVBWaUpnblZNWm1zZkVod2hieWxZc3NFVFh3eGFVYXBVdFRjUlREbTBIbEFTa3pDX1gyVWFQSUpId2c3SUtLTHVKSnd1bE9pTUFSRG5ZdTdEUU5SVk8yQ2ZwdkdaS3RNMk1WWFJhdU9OdFhVbGJVSQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Akcje Broadcom rosną po podwyższeniu rekomendacji do „Kupuj”",
-   "streszczenie": "",
-   "zrodlo": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbHR3Zlhld2xjOWlONHZORmR2SkpuVjBIaDk4QjB2TUFVbTVkU0I2OTlFYlZVdlRWSDg0WmppLURSWU9DZUljcDA4WWJhVGVGNUNYTlZSSWxkOUJmdkY0SElpXzhDUnp5QmNOMnctT3JRckMtdDhtclp2Z2FFT19PMzg0RjRKZ2Y3RjFhTG9BeUhnOGZmMHUxVGtCN1VVRzVYcm1qRmln?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Synektik rekomenduje 12 zł dywidendy na akcję. Spółka konsekwentnie dzieli się zyskami z akcjonariuszami",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUwzTUhsR2JtejFXT0xYMkxyaEp5WFV4M3VyY1N2WEtFal83Ym1ickpkRnFNRm9oOURwX2hsQ3pYN0FkVDJfLXZFblk0X3RzOWtfRS0xQThhUXhsbTVGeTczbkdHN2dmWEdEQjJJSGtPVDBOemp3dVhuMjFsUjJUUHR6aEtoeENHcUZhN0wweUtiS0VHdkZ2Mnc4SE9xaF9ENmFOVUNrdmdnYkhiWnFOQzFsVDBRSmxrb2hhN0RUZ1ozTGs?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Synektik rekomenduje 12 zł dywidendy na akcję",
-   "streszczenie": "",
-   "zrodlo": "StockWatch.pl",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjFUQ2l3dnU2a3pyeVRBUGt2QW13RjFwNkt5U0poWFQ1YkZsSl9aUFhnbG0tdm5qTGZnS3dsNmFEN2xtWFYwRVNuWll1YnQ5TFJYd0ZFd1JPVmx4R3lfTDNmMFhweWJNWnVpM1BoeWtDOUxfRjBoVDg2SnN3allnU0o3MWR6d1RQcHZ3ckk1OVFTbzJkV3RSZkktSzhEZUFib3c?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Synektik z najwyższą w historii dywidendą i potencjałem na jeszcze wyższe przyszłe dywidendy",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rdHRBc1AxZ0ZKTndtRGwzZDFtQUh4QWZITldXOXJhYmM3ZFR1cDBFTVl2Z3I1Q0ZxSFV2b0k4MVowa2Q5YVBWc0xZaWdYMHNSSzladGt5OVNRWlVwNVhRbEl3WV9Yc05Tak1yQzRn?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -732,26 +492,6 @@
   },
   {
    "data": "2026-12-22",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Polimex-Mostostal, Asbis, XTB, CD Projekt, KGHM i Modivo. Na GPW wrze!",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1Z6R2RUaXVBTHpkVy1Rek1DSHM2VGw0OW82TGZGb2VkUkYtTG1ab0xZOHYyTlY1T21TZ0RZU3dnUGR1T3IyQTQtMkN5WVZjRkhkWDBwOXhfR1hyQWNabkFmeUZRNTQwZHk4SXlsdzM1eU41M21kSV9SSDR1Y21lZ0cxSFN3TTdOTlJsdm5ab3hiMzlqdFlZQld3SWJTVy1CcnRxZFU2WGl3Wms?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Akcje Tauron, Orlen, Mirbud i Asbis mogą dziś wykazać zmienność. Oto, co dziś wydarzy się na GPW",
-   "streszczenie": "",
-   "zrodlo": "FXMAG",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZURzRGNiSFVXRVhhSXVfUUxzVmQxQ3RidnZoYUhoTnhwYXpDb2wyWkNLRTJlWXFGWV9CaDVQamkxc1pxbVZvVDJDNTlBMUgyQ2k1V2tuV3FIeTVMTkI4VVpHT1lwdl93UDBHaGNJd3ktMEFfdXFyamhtZy1MTVptRUNlRXNxLWJmLS1yaVpKX2d4eTM1SDJCSTlMampCUFFqQmNka3NUN3pKNGFjRVFWSVFoRFVpc2V1cHRVdQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
    "ticker": "AVGO",
    "spolka": "Broadcom",
    "tytul": "Akcje Broadcom testują wsparcie na poziomie $377,54 w obliczu spadków",
@@ -772,42 +512,12 @@
   },
   {
    "data": "2026-12-22",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Bank Polska Kasa Opieki (Pekao) (PEO) - Finanse - wyniki finansowe",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jVE5ZWm5yNW1nNzR1eWJMWDVwaFRNVFZuZ3pMVnJ3REVCdFh0UmNyQ0JhV3NjWmxnZHVneFc3VHBycjItSGg4cXFCdnZ3R1o1eFNXV182VENlVnh2dFgtRmFLM2IyNzdoMldXZV9vX3lkT1A2aXRaRm9pTUNUdkU?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
    "ticker": "NVDA",
    "spolka": "Nvidia",
    "tytul": "Niepokój o eksport chipów do Chin. Nvidia i Nasdaq tracą na Wall Street",
    "streszczenie": "",
    "zrodlo": "Puls Biznesu",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFRQaFVfVkh4Uklldk9EVHpMdXBZVG03bU5aR0NEQWxvQ05keGQ2dmxfUGYxMThJeWF5a3FQM3JGZElLZWVQOG5aMWdIUGZldzExQXE5LU1DSU5uYkdHY0M5RS1admJaYS1qVllNeEd3Mmo5djcyQm16SzY1NnR5Y0ZhNWpNcU11MFVYeUFNb0k4REtVOXZQNFBnaGw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "Dlaczego akcje SanDisk spadają dzisiaj? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYkZ2cHpVMkJNejllMlBpQlEwMk40bjNEVVZTMjd4OU50dnRNeHV6Z3llSjNlbUdQRFhYSmtEWEJ4dUZLVlFPY2dfeVhHLUpXVXd2RklmbmpUek9CN2RuSW1YVDh1cVEwNVZzaHpuR05GcENXLS1yOGdha0JHUTZYV0JCZGRPaFZDdTA4R2s3aUhHQVFGUHVSSlFHWmRNWUpC?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-22",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "Dlaczego we wtorek spadają akcje Micron, SK Hynix i SanDisk?",
-   "streszczenie": "",
-   "zrodlo": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUdvb2hMSG05S2FxbWJ4eGFMWWFiRlYxMW9lVjFCN1NMN0xoTmc4TUpra2YwOGdySHBXT1J5ekh2bnVPNURCRmk2V1ZLNGU4MzFyS3FxMFMtRkFnMXVoMUluTXV2NGhJVlc3N3d1T3ROUjU0VkdlU0h3a052cmJVYlBvWXlCT2pyZmhTbmhRSll0YUdLZHVQREttdGRNSDJ4WHdWOVlB?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -879,26 +589,6 @@
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTc3SGxaR21Sa2gwdHRmbEwwNXNQNV9ZeVhCRVFmalFOZzJxMFE2TFE0WGlib2lGckNtdldTam50eHJmcDFCNmR1Y0tkZFozWFQ5SzlYYjVvNE8ta0RVRGVLVEs4Vl96ZWE3aEJJczZsaExpYTdtTEVYbzZSTjhFeUI0Y1p6azQ4dFdJcTh2VE83UnhSSGpXaFN0M3BMVU9n?oc=5",
    "wydzwiek": "negatywna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Świąteczny tydzień na GPW, w grze KGHM, Asbis i CD Projekt Red",
-   "streszczenie": "",
-   "zrodlo": "StockWatch.pl",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2xjdVZYQ2k3anlZQWFHc3QyY3F0SWIyS2Z5RUpoOTRORDlkME1iZTFaYWlKUDZXN09qT3lCdDFvdmhzblMwWVJuYnZwMVg0TGwwLXpmeVI0SS1NeV9nWnpJbW5CREY0em9SenNRajhQckVFM2NXblVhQVU4LWFzSWxxZFFRZEtJYUNtSUIyWjlvQ3hBVVo0UXczX0pxN29xWlB3MHMtZ2RyeGpqdk00?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-21",
-   "ticker": "DIG",
-   "spolka": "Digital Network",
-   "tytul": "Digital Network [DIG] – analiza techniczna",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91Sm8zTE9UZ01paDU0NVF1ZnY1Mm9jN2dMeU5vRlZuUVl4ZVdWd2c5V3MzX3R3VWRfX1BRN0EzUmlCdk5qb1VXQVJOazM0b1U1N2VwWmloUmp4ZUVsMEZESXA5cHlkZUkxdGFWMkQxZGpjeUo4Z25aNVV0UQ?oc=5",
-   "wydzwiek": "neutralna"
   }
  ]
 }
