@@ -2,11 +2,6 @@
  "opis": "Wartość obecnego składu portfela w kolejnych dniach (symulacja wstecz).",
  "rows": [
   {
-   "data": "2025-12-29",
-   "wartosc_pln": 91492.89,
-   "koszt_pln": 121199.72
-  },
-  {
    "data": "2025-12-30",
    "wartosc_pln": 92019.05,
    "koszt_pln": 121199.72
@@ -1308,7 +1303,12 @@
   },
   {
    "data": "2026-12-29",
-   "wartosc_pln": 141190.55,
+   "wartosc_pln": 139921.86,
+   "koszt_pln": 121199.72
+  },
+  {
+   "data": "2026-12-30",
+   "wartosc_pln": 139921.86,
    "koszt_pln": 121199.72
   }
  ]
