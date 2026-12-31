@@ -1,15 +1,15 @@
 {
- "aktualizacja": "2026-12-30T23:32+01:00",
+ "aktualizacja": "2026-12-31T02:55+01:00",
  "rows": [
   {
    "ticker": "ANT",
    "nazwa": "Anthropic",
-   "cena": 153.37,
+   "cena": 150.34,
    "waluta": "USD",
-   "zmiana_1d_pct": 2.02,
+   "zmiana_1d_pct": -2.48,
    "uwagi": "",
    "yahoo": "ANT",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "GOEV",
@@ -23,82 +23,82 @@
   {
    "ticker": "PEO",
    "nazwa": "Pekao",
-   "cena": 242.3,
+   "cena": 244.1,
    "waluta": "PLN",
-   "zmiana_1d_pct": -0.74,
+   "zmiana_1d_pct": 3.08,
    "uwagi": "",
    "yahoo": "PEO.WA",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "ASML",
    "nazwa": "ASML",
-   "cena": 1294.6,
+   "cena": 1297.2,
    "waluta": "EUR",
-   "zmiana_1d_pct": -0.2,
+   "zmiana_1d_pct": -0.06,
    "uwagi": "",
    "yahoo": "ASML.AS",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "ASB",
    "nazwa": "Asbis",
-   "cena": 167.2,
+   "cena": 167.9,
    "waluta": "PLN",
-   "zmiana_1d_pct": -0.42,
+   "zmiana_1d_pct": 4.55,
    "uwagi": "",
    "yahoo": "ASB.WA",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "AVGO",
    "nazwa": "Broadcom",
-   "cena": 393.69,
+   "cena": 397.98,
    "waluta": "USD",
-   "zmiana_1d_pct": -1.08,
+   "zmiana_1d_pct": -1.52,
    "uwagi": "",
    "yahoo": "AVGO",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "DIA",
    "nazwa": "Diagnostyka",
-   "cena": 146.0,
+   "cena": 148.1,
    "waluta": "PLN",
-   "zmiana_1d_pct": -1.42,
+   "zmiana_1d_pct": 1.93,
    "uwagi": "",
    "yahoo": "DIA.WA",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "DIG",
    "nazwa": "Digital Network",
-   "cena": 320.2,
+   "cena": 325.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": -1.48,
+   "zmiana_1d_pct": 1.56,
    "uwagi": "",
    "yahoo": "DIG.WA",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "MU",
    "nazwa": "Micron",
-   "cena": 698.22,
+   "cena": 712.35,
    "waluta": "USD",
-   "zmiana_1d_pct": -1.98,
+   "zmiana_1d_pct": -4.54,
    "uwagi": "",
    "yahoo": "MU",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "NVDA",
    "nazwa": "Nvidia",
-   "cena": 136.67,
+   "cena": 140.11,
    "waluta": "USD",
-   "zmiana_1d_pct": -2.46,
+   "zmiana_1d_pct": -1.23,
    "uwagi": "",
    "yahoo": "NVDA",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "PFC",
@@ -112,32 +112,32 @@
   {
    "ticker": "SNDK",
    "nazwa": "SanDisk",
-   "cena": 85.55,
+   "cena": 86.52,
    "waluta": "USD",
-   "zmiana_1d_pct": -1.12,
+   "zmiana_1d_pct": -1.35,
    "uwagi": "",
    "yahoo": "SNDK",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "S2B",
    "nazwa": "Syn2bio",
-   "cena": 60.1,
+   "cena": 60.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": 0.17,
+   "zmiana_1d_pct": 6.42,
    "uwagi": "",
    "yahoo": "S2B.WA",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "SNT",
    "nazwa": "Synektik",
-   "cena": 346.2,
+   "cena": 356.0,
    "waluta": "PLN",
-   "zmiana_1d_pct": -2.75,
+   "zmiana_1d_pct": 2.12,
    "uwagi": "",
    "yahoo": "SNT.WA",
-   "data_kursu": "2026-12-30"
+   "data_kursu": "2026-12-29"
   },
   {
    "ticker": "CASH",
