@@ -1,51 +1,51 @@
 {
- "data": "2026-12-30",
- "skrot": "Portfel jest wart ok. 139,9 tys. zł (ceny z 28.12, kursy NBP z 29.12), ok. 15,4% powyżej kosztu, czyli ok. 18,7 tys. zł zysku na papierze. Po świętach polskie spółki podbiły wynik o ok. 1,7%, a pamięci (SanDisk, Micron) dalej słabną po zdjęciu chińskiego CXMT z listy Pentagonu.",
+ "data": "2026-12-31",
+ "skrot": "Portfel jest wart ok. 141,5 tys. zł (ceny z 29.12, kursy NBP z 30.12), ok. 16,7% powyżej kosztu, czyli ok. 20,3 tys. zł zysku na papierze. Od Wigilii wycena wzrosła o ok. 2,8% dzięki polskim spółkom, a jutro wchodzi w życie ustawa chipowa, która dotyczy ok. 35% portfela.",
  "punkty": [
   {
    "typ": "r",
-   "tytul": "Ustawa chipowa od 1 stycznia",
-   "tekst": "Przepisy wchodzą w życie bez podpisu prezydenta: zakaz licencji na Blackwell dla Chin, śledzenie dostaw i wyższe kary. Reakcja Chin i ewentualne naciski na Holandię to dziś główna niewiadoma dla ok. 36% portfela w półprzewodnikach."
+   "tytul": "Ustawa chipowa wchodzi jutro",
+   "tekst": "Od 1 stycznia obowiązuje zakaz sprzedaży układów Blackwell do Chin, limity wolumenu i dodatkowa kontrola Kongresu nad licencjami; Pekin zapowiada odwet. Pierwsza sesja w USA po święcie (4.01) pokaże reakcję rynku na ok. 50 tys. zł w półprzewodnikach."
   },
   {
    "typ": "r",
-   "tytul": "Półprzewodniki to ok. 36% portfela",
-   "tekst": "Nvidia, ASML, Broadcom, Micron i SanDisk to razem ok. 50,6 tys. zł. Jeden czynnik – kontrola eksportu albo cykl cen pamięci – porusza wszystkie pięć pozycji naraz."
+   "tytul": "Półprzewodniki to ok. 35% portfela",
+   "tekst": "Nvidia, ASML, Broadcom, Micron i SanDisk razem ważą ok. 50,1 tys. zł. Wtorkowa sesja (29.12) pokazała, jak działa ta korelacja: Micron −4,5%, Broadcom −1,5%, SanDisk i Nvidia ok. −1,3% jednego dnia."
   },
   {
    "typ": "r",
-   "tytul": "Pamięci pod presją konkurencji",
-   "tekst": "SanDisk (ok. −54%) i Micron (ok. −21%) tracą dalej po usunięciu CXMT z listy firm wojskowych, co rynek czyta jako ostrzejszą konkurencję z Chin. Razem z Nvidią (ok. −20%) to ok. 12,4 tys. zł straty na papierze."
+   "tytul": "Pamięci i Nvidia ciągną w dół",
+   "tekst": "SanDisk (ok. −54%), Micron (ok. −24%) i Nvidia (ok. −20%) dają razem ok. 12,8 tys. zł straty na papierze. Rynek wycenia ostrzejszą konkurencję z Chin w pamięciach i utratę chińskiego popytu na najlepsze chipy AI."
   },
   {
    "typ": "r",
-   "tytul": "Pięć nazw to ok. 69% portfela",
-   "tekst": "Digital Network (ok. 19,4%), Synektik z Syn2bio (ok. 18,8%), Nvidia i ASML (po ok. 10,5%) oraz Asbis (ok. 9,8%) decydują o wyniku całości. Dwie pozycje przekraczają typowy limit 10–15% na jedną spółkę."
+   "tytul": "Pięć nazw to ok. 70% portfela",
+   "tekst": "Digital Network (ok. 19,5%), Synektik z Syn2bio (ok. 19,2%), ASML i Nvidia (po ok. 10,4%) oraz Asbis (ok. 10,1%) decydują o wyniku całości. Dwie pozycje wyraźnie przekraczają typowy limit 10–15% na jedną spółkę."
   },
   {
    "typ": "p",
-   "tytul": "Polskie spółki ciągną wynik",
-   "tekst": "Asbis (ok. +168%), Digital Network (ok. +46%) oraz Synektik z Syn2bio (ok. +47% łącznie) dają ok. 25,5 tys. zł zysku – więcej niż cały portfel. Pierwsza sesja po świętach (28.12) dodała Syn2bio ok. 8%, a Synektikowi ok. 3%."
+   "tytul": "Polskie spółki niosą wynik",
+   "tekst": "Asbis (ok. +180%), Digital Network (ok. +48%) oraz Synektik z Syn2bio (ok. +51% łącznie) dają ok. 27,2 tys. zł zysku – więcej niż cały portfel. Na sesji 29.12 Asbis zyskał ok. 4,6%, a Syn2bio ok. 6,4%."
   },
   {
    "typ": "p",
-   "tytul": "ASML i Broadcom na plusie",
-   "tekst": "ASML (ok. +13%) odbił po spadkach z 18–25.12, bo rynek uznał ryzyko ustawy za w dużej mierze wycenione; Broadcom (ok. +11%) zyskał ok. 32% w miesiąc. Więcej o skutkach dla ASML powie raport z 27 stycznia."
+   "tytul": "Asbis z miliardem sprzedaży",
+   "tekst": "Listopadowe przychody (ok. 1,03 mld USD, +161% r/r) potwierdzają efekt boomu na serwery AI, choć dynamika słabnie z miesiąca na miesiąc. Dane za grudzień ok. 20 stycznia pokażą, czy trend się utrzymuje."
+  },
+  {
+   "typ": "i",
+   "tytul": "Spór prawny w Digital Network",
+   "tekst": "Największa pozycja (ok. 19,5%) ma nowe powództwo o unieważnienie uchwały NWZA z grudnia 2025 r. Warto śledzić kolejne raporty, bo przy takim udziale nawet spór korporacyjny realnie wpływa na ryzyko portfela."
   },
   {
    "typ": "i",
    "tytul": "Anthropic przed lock-upami",
-   "tekst": "Pozycja (ok. 5,3% portfela) ma ok. 43% zysku, a kurs jest blisko rekordu z 24.12. Od 5 stycznia do 2 lutego wygasają kolejne lock-upy, co może zwiększać podaż i wahania – warto mieć z góry ustalony akceptowalny udział jednej spółki."
+   "tekst": "Pozycja (ok. 5,2% portfela) ma ok. 40% zysku. 5 stycznia do sprzedaży może trafić do 303 mln akcji, a 19 stycznia do 353 mln, co zwykle zwiększa podaż i wahania kursu."
   },
   {
    "typ": "i",
-   "tytul": "Waluty i dywidenda Synektiku",
-   "tekst": "Ok. 31% portfela jest w USD, a ok. 10,5% w EUR, więc mocniejszy złoty obniża wycenę niezależnie od akcji. Walne Synektiku 22.01 zagłosuje nad dywidendą 12 zł na akcję (ok. 780 zł na IKE); ostatni dzień zakupu z prawem do niej to 27.01."
-  },
-  {
-   "typ": "i",
-   "tytul": "Jutro koniec limitu IKE za 2026",
-   "tekst": "Wpłaty w limicie za 2026 r. muszą być zaksięgowane do 31 grudnia, od stycznia rusza nowy limit i OKI. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu stopniowo zmniejszałoby zależność od kilku spółek i jednego sektora."
+   "tytul": "Dziś koniec limitu IKE, od jutra OKI",
+   "tekst": "Wpłaty w limicie za 2026 r. trzeba zaksięgować dziś, a od jutra rusza nowy limit i OKI (Pekao uruchamia je w styczniu). Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu stopniowo zmniejszałoby zależność od kilku spółek, sektora chipów i dolara (ok. 30% portfela w USD)."
   }
  ],
  "wydarzenia": [
