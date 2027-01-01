@@ -31,6 +31,26 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2027-01-01",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "O akwizycjach - Forum",
+   "streszczenie": "",
+   "zrodlo": "Bankier.pl",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Rb3FMSmFXYTYycXgzMDRUazVUUV9TT04zOUtoOVh4US1CUUdLOTJvWXZROFU4SU5WWFZja3FMd3RkSzJlZU5IUWdhVnA1LS1xanhnS000TWJ1bWRzN3BIWWRKSFlXMGdxdF9YUjNFTzk1aTNiWDFB?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2027-01-01",
+   "ticker": "SNDK",
+   "spolka": "SanDisk",
+   "tytul": "Sandisk czy Micron: oto akcje spółki, która moim zdaniem jest lepiej zabezpieczona na wypadek spadku cen pamięci",
+   "streszczenie": "",
+   "zrodlo": "WEEX",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUmQzNVB0emRleXVFX2wyQWN1ZFI0dm5SQ3k3VXI4eFMxMlJxUjhreExkVWlzUFl2Nkpnd2NjM3FQZl82dW1zMHBOUDd1bDc5Ql9YeDB2b2x5bDZNTnZRRE1sbzBhSTJYaFM5bUtPeVZVcl9DQ0NtSW1uNXhTQ2hlV0pNU3VSM1Mzdjdld0JUOHZlWTdtUEYxVUxKcTBPcGE4MXBHTGtKTE9FVEZXclBZMk1sc21tVU4zTkdqZURRTjVFTnp0SVA0NTE3X2Rfa2FRSTk4YTBVNmdWSTVw?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-31",
    "ticker": "DIA",
    "spolka": "Diagnostyka",
@@ -251,6 +271,36 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-30",
+   "ticker": "AVGO",
+   "spolka": "Broadcom",
+   "tytul": "Broadcom: akcje, notowania i kurs AVGO.US",
+   "streszczenie": "",
+   "zrodlo": "XTB.com",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fejhiQ0d5QmozVXRsaDNYVnFHOUItYlhxdGVNREJiSmhwTjlKVUhoNC15a2x3UW5pdFFodkRsNENKclh0Q19DWmdZRzJvZU9CNGc?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-30",
+   "ticker": "DIG",
+   "spolka": "Digital Network",
+   "tytul": "Digital Network (DIG) – notowania i pełny przegląd spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zUkJ0ZEdIaGZBUC1hMC1teXBXcGlDcDdfRkU4OU01NGVaUmVvVEVZaUo5ZnlFTUxTSllBVFp4Q0hON29MYllKN0xrUzVQdW1NMlZDV3FVdFFTYU9EaGVCbUt3?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-30",
+   "ticker": "SNT",
+   "spolka": "Synektik",
+   "tytul": "Synektik (SNT) – notowania i pełny przegląd spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tQzJIUE5EMU5WZl8yVFd2MjIxT0xjekhoNFZCcTRNV1c5LTBTdkZTbDIydnd6WFFCMEszS0F4WFFIb2JCb2k3bTRwNWtCNi1SXzBQTW1wVEs?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-29",
    "ticker": "PEO",
    "spolka": "Pekao",
@@ -398,6 +448,16 @@
    "streszczenie": "",
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSU5JLVpFb2tUZFVMa1A2QkpLR1ZJMkFhaGNxOFpmNWpRcHhHczRxUW5EMXp2bHJGNG8wbHhxRWxSa3pNS1VsRWtPRlpYUU5Nc0dvbVVTNERaZkk1dm15cE5kbEE1TEhVaGt6Zll3Mk80QXQ3TDk2QXE4RF9NSDlxcDZqUUNYcVRIZVRTcjhfYjhZMnpvX185NXgwUHdZMEVVY05ZUW8tZU41MWZ5NnVoMFlBYkVmb2pNdExYeW9vUFVYaDJCWnhnUmpB?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-29",
+   "ticker": "S2B",
+   "spolka": "Syn2bio",
+   "tytul": "Akcje Tauron, Creepy Jar i Scanway narażone na zmienność. GPW we wtorek, 29 grudnia",
+   "streszczenie": "",
+   "zrodlo": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vZXRpRXdXT2kyYWV3dE5MRUlLOFRjV3IwVGxHLUFmcmtJYjBvcWd5bDNvXzBFNWwyamZZM0xJb2xCTHJtcnhka2k5aFB0NHQ2MkJ2R1hRS1Z5d1hfMWZsOWtacjU?oc=5",
    "wydzwiek": "neutralna"
   },
   {
@@ -661,6 +721,16 @@
    "wydzwiek": "negatywna"
   },
   {
+   "data": "2026-12-26",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "Niedobra prognoza dla Polski. Przyszły rok może przynieść pogorszenie",
+   "streszczenie": "",
+   "zrodlo": "Strefa Biznesu",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPck1YVF9BNnV3aFQ4Qk84a2JFb2hiTkhGMEdOWmFwa0thZ0d0bkQxaGtJRFRyWUxjaC1NdXhCRmFpaGV4akN6TGwzb0E1UnBtbHRlVmlKM3JHVjZWNk9PSG9YZVhXZnpUUFJwVU1MY3dqdkZobTRhY3hMcWhQc1JkQkpBaVA5VURhWmNiUnU4VTRMOHpaVThCMk93NzAyYUFLSzRtemQ0U0xXWTJpeU4w?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-25",
    "ticker": "ASML",
    "spolka": "ASML",
@@ -828,76 +898,6 @@
    "streszczenie": "",
    "zrodlo": "Rankia Polska",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nX2NwcWNOeHZhc2ptWThnYUNCN2Z4MkpCdWpwbnluSVhDYzRBWW8wV3dZRW9pa1JYVGdDX29scmNXNE9ERy1RM2w3T09MV1ZJWk5tVTdreW14UQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "ANT",
-   "spolka": "Anthropic",
-   "tytul": "Anthropic odbija o ok. 11% po serii pozytywnych rekomendacji",
-   "streszczenie": "Po dwóch spadkowych sesjach kurs wzrósł o blisko 11%; Citi (cel 185 USD) i Jefferies (165 USD) podtrzymały ocenę „Kupuj”, a rynek pozytywnie przyjął nowe modele Claude zaprezentowane na początku tygodnia.",
-   "zrodlo": "The Motley Fool",
-   "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/",
-   "wydzwiek": "pozytywna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "NVDA",
-   "spolka": "Nvidia",
-   "tytul": "Nvidia odrabia straty; Trump nie podpisał jeszcze ustawy eksportowej",
-   "streszczenie": "Kurs Nvidii wzrósł o ok. 4% po wtorkowej przecenie. Prezydent Trump nie podpisał ustawy o kontroli eksportu chipów i ostrzegł, że może ona wywołać wojnę handlową, a USA i Chiny przedłużyły rozejm handlowy do lipca 2027 r.",
-   "zrodlo": "StockTitan",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
-   "wydzwiek": "pozytywna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Bank Pekao sfinansuje ok. 65 proc. inwestycji Portu Lotniczego Gdańsk",
-   "streszczenie": "Według doniesień Pekao ma sfinansować ok. 65% nakładów na rozbudowę Portu Lotniczego Gdańsk. To kolejny duży projekt infrastrukturalny w kredytach korporacyjnych banku.",
-   "zrodlo": "StockWatch.pl",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3VSNUIwUzlvOEFTeXZ6M0xKVE80V3VoMm9hSXA3amFSdGlId0ZxQjdscFFrMTFEZXdLSTVDYXhLVjlOSzVLcEJLeTM5OXMyOGVNMkVVQmtjTGpVZHM3SU0tOHdITUpTNHdpQTNnN2JETUcxb3pCX2dxTk96QWR0bzl2MUhJanA2ZVdEWFV6SHNfTjhkc3dlU1hiZk5ZZHAxcEhwUnlZejRnRW1vSDVj?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Erste podnosi rekomendację dla Broadcom do „Kupuj”; pozytywne prognozy na 2027",
-   "streszczenie": "Analitycy Erste Group podnieśli rekomendację dla Broadcom do „Kupuj”, wskazując na mocny popyt na układy i sieci do centrów danych AI oraz dobre perspektywy na 2027 r. W środę kurs rósł o ok. 3% razem z odbiciem spółek chipowych.",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHBScWo4Z2JsdXpJVVFhalE2UFVVMDNFdzgxZ0pTVnFkcXJRZ0JHX2JjMjFfcGl1MldqTnRNZkFfNmVYOGF2eTlEZk45ek1ocXN2djUzeWR1T1hzZVd4S2RsTGlla29CTzA2T0VvQm1aRW5IQzBaUFNyWVlZTkdOeVZjQjgtamJiSFRuWFFNSE9LOVdvZDBqZ1V5X05Id2N3M1ppdTNvNXBubnhkOEJqMUNJMGpFWFpadTBpQWVOaFZhUVYtU1FrLS1n?oc=5",
-   "wydzwiek": "pozytywna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik rekomenduje rekordową dywidendę 12 zł na akcję (102,3 mln zł)",
-   "streszczenie": "Zarząd rekomenduje 12 zł dywidendy na akcję (łącznie ok. 102,3 mln zł, o 12% więcej niż rok wcześniej); dzień dywidendy to 29 stycznia, a wypłata 4 lutego 2027 r. Ostateczną decyzję podejmie walne zgromadzenie.",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTl9ZdUdzang1VVR4Z0JDYTlFUTdUSlZ3cS1CU1otV3NhSkNkZTBkZlh5anFSX0JGNm5oYzRYMEdjbDlZSFlkRjREYlFNaVFuVGloMUowd0ZPeWRuRkRUeUhwZ2lSQVk0aV9qSGhUakEteGJwTC1sVFVMdXlSajBkY1lRem1PaVVoWWc?oc=5",
-   "wydzwiek": "pozytywna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "SNT",
-   "spolka": "Synektik",
-   "tytul": "Synektik zwołuje zwyczajne walne zgromadzenie na 22 stycznia 2027 r.",
-   "streszczenie": "Akcjonariusze zagłosują m.in. nad podziałem zysku za rok obrotowy 2025/26 i rekomendowaną dywidendą 12 zł na akcję. Uchwała walnego przesądzi o dniu dywidendy 29 stycznia i wypłacie 4 lutego.",
-   "zrodlo": "Bankier.pl",
-   "url": "https://www.bankier.pl/wiadomosc/SYNEKTIK-S-A-Ogoszenie-o-zwoaniu-Zwyczajnego-Walnego-Zgromadzenia-Akcjonariuszy-na-dzien-22-stycznia-2027-roku-9243718.html",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-23",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Prognozy dywidend na 2027 r. dla 9 banków z GPW",
-   "streszczenie": "StockWatch zestawił prognozy dywidend z zysków za 2026 r. dla dziewięciu banków z GPW. Pekao w strategii na lata 2025–2027 zakłada wypłatę 50–75% zysku, więc należy do grupy banków z wysoką oczekiwaną stopą dywidendy.",
-   "zrodlo": "StockWatch.pl",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXA3c1ZISHFOWHptNmcxTFQtQU1pTkgwM1dlLW05T2lQa0YySk5adDZRWG1ER25QbkltZHVITTA4c0phdnh0ZkNLeXR2S3NHMWdkTTJ2a2swY0ItbVlSMkY1emRaVVhvY2o0dXBYVG5SdVhRckNnb1JyLXJFWVVFbHBUZldvOTVVQThDNVQ4dHhHNWp1R3FselMzc2syZkh2Z1NfbWQ3Q093MXBxNU9kUDkyNVpqY0U?oc=5",
    "wydzwiek": "neutralna"
   }
  ]
