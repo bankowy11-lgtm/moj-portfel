@@ -1,61 +1,61 @@
 {
- "data": "2026-12-31",
- "skrot": "Portfel jest wart ok. 141,5 tys. zł (ceny z 29.12, kursy NBP z 30.12), ok. 16,7% powyżej kosztu, czyli ok. 20,3 tys. zł zysku na papierze. Od Wigilii wycena wzrosła o ok. 2,8% dzięki polskim spółkom, a jutro wchodzi w życie ustawa chipowa, która dotyczy ok. 35% portfela.",
+ "data": "2027-01-01",
+ "skrot": "Portfel jest wart ok. 139,6 tys. zł (ceny z 30.12, kursy NBP z 31.12), ok. 15,2% powyżej kosztu, czyli ok. 18,4 tys. zł zysku na papierze. Od dziś obowiązuje ustawa chipowa, a pierwsza sesja w USA (4.01) pokaże jej wpływ na ok. 35% portfela w półprzewodnikach.",
  "punkty": [
   {
    "typ": "r",
-   "tytul": "Ustawa chipowa wchodzi jutro",
-   "tekst": "Od 1 stycznia obowiązuje zakaz sprzedaży układów Blackwell do Chin, limity wolumenu i dodatkowa kontrola Kongresu nad licencjami; Pekin zapowiada odwet. Pierwsza sesja w USA po święcie (4.01) pokaże reakcję rynku na ok. 50 tys. zł w półprzewodnikach."
+   "tytul": "Ustawa chipowa już obowiązuje",
+   "tekst": "Od 1 stycznia działają nowe ograniczenia eksportu zaawansowanych chipów do Chin. Rynek w USA jest dziś zamknięty, więc reakcję na ok. 49 tys. zł w półprzewodnikach zobaczymy dopiero na sesji 4 stycznia."
   },
   {
    "typ": "r",
    "tytul": "Półprzewodniki to ok. 35% portfela",
-   "tekst": "Nvidia, ASML, Broadcom, Micron i SanDisk razem ważą ok. 50,1 tys. zł. Wtorkowa sesja (29.12) pokazała, jak działa ta korelacja: Micron −4,5%, Broadcom −1,5%, SanDisk i Nvidia ok. −1,3% jednego dnia."
+   "tekst": "Nvidia, ASML, Broadcom, Micron i SanDisk ważą razem ok. 49,3 tys. zł i zwykle poruszają się razem. Na sesji 30.12 Micron stracił ok. 2%, a SanDisk i Broadcom po ok. 1%."
   },
   {
    "typ": "r",
    "tytul": "Pamięci i Nvidia ciągną w dół",
-   "tekst": "SanDisk (ok. −54%), Micron (ok. −24%) i Nvidia (ok. −20%) dają razem ok. 12,8 tys. zł straty na papierze. Rynek wycenia ostrzejszą konkurencję z Chin w pamięciach i utratę chińskiego popytu na najlepsze chipy AI."
+   "tekst": "SanDisk (ok. −55%), Nvidia (ok. −23%) i Micron (ok. −26%) dają razem ok. 13,5 tys. zł straty na papierze. W Nvidii do presji eksportowej dochodzą pytania o ład korporacyjny: obniżka ratingu przez S&P i termin 3.01 na wyjaśnienia dla senatora Bookera."
   },
   {
    "typ": "r",
-   "tytul": "Pięć nazw to ok. 70% portfela",
-   "tekst": "Digital Network (ok. 19,5%), Synektik z Syn2bio (ok. 19,2%), ASML i Nvidia (po ok. 10,4%) oraz Asbis (ok. 10,1%) decydują o wyniku całości. Dwie pozycje wyraźnie przekraczają typowy limit 10–15% na jedną spółkę."
+   "tytul": "Pięć nazw to ok. 69% portfela",
+   "tekst": "Digital Network (ok. 19,5%), Synektik z Syn2bio (ok. 18,9%), ASML (ok. 10,5%), Asbis (ok. 10,2%) i Nvidia (ok. 10,1%) decydują o wyniku całości. Dwie pierwsze pozycje wyraźnie przekraczają typowy limit 10–15% na jedną spółkę."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki niosą wynik",
-   "tekst": "Asbis (ok. +180%), Digital Network (ok. +48%) oraz Synektik z Syn2bio (ok. +51% łącznie) dają ok. 27,2 tys. zł zysku – więcej niż cały portfel. Na sesji 29.12 Asbis zyskał ok. 4,6%, a Syn2bio ok. 6,4%."
+   "tekst": "Asbis (ok. +179%), Digital Network (ok. +46%) oraz Synektik z Syn2bio (ok. +47% łącznie) dają ok. 26 tys. zł zysku – więcej niż cały portfel. Złotówkowe pozycje to ok. 59% wartości."
   },
   {
    "typ": "p",
-   "tytul": "Asbis z miliardem sprzedaży",
-   "tekst": "Listopadowe przychody (ok. 1,03 mld USD, +161% r/r) potwierdzają efekt boomu na serwery AI, choć dynamika słabnie z miesiąca na miesiąc. Dane za grudzień ok. 20 stycznia pokażą, czy trend się utrzymuje."
+   "tytul": "Dywidenda Synektiku w drodze",
+   "tekst": "Zarząd rekomenduje rekordowe 12 zł na akcję, co przy obecnym kursie daje ok. 3,5% stopy dywidendy. Walne zgromadzenie zdecyduje 22 stycznia, a wypłata planowana jest na 4 lutego."
   },
   {
    "typ": "i",
-   "tytul": "Spór prawny w Digital Network",
-   "tekst": "Największa pozycja (ok. 19,5%) ma nowe powództwo o unieważnienie uchwały NWZA z grudnia 2025 r. Warto śledzić kolejne raporty, bo przy takim udziale nawet spór korporacyjny realnie wpływa na ryzyko portfela."
+   "tytul": "Rezerwa podatkowa Diagnostyki",
+   "tekst": "Spółka tworzy ok. 134 mln zł rezerwy po kontroli skarbowej dotyczącej podatku od dywidend z lat 2021–2024 i zapowiada spór w sądzie. Pozycja jest mała (ok. 1,3% portfela, ok. −9%), ale warto sprawdzić, czy teza inwestycyjna nadal się broni."
   },
   {
    "typ": "i",
-   "tytul": "Anthropic przed lock-upami",
-   "tekst": "Pozycja (ok. 5,2% portfela) ma ok. 40% zysku. 5 stycznia do sprzedaży może trafić do 303 mln akcji, a 19 stycznia do 353 mln, co zwykle zwiększa podaż i wahania kursu."
+   "tytul": "Anthropic między lock-upem a newsami",
+   "tekst": "Pozycja (ok. 5,3% portfela) ma ok. 43% zysku. Kurs rósł po wpisie Muska o umowie z Teslą i tracił po aferze z testem śledzenia w Claude Desktop, a 5 stycznia wygasa lock-up na do ok. 303 mln akcji, co może zwiększyć wahania."
   },
   {
    "typ": "i",
-   "tytul": "Dziś koniec limitu IKE, od jutra OKI",
-   "tekst": "Wpłaty w limicie za 2026 r. trzeba zaksięgować dziś, a od jutra rusza nowy limit i OKI (Pekao uruchamia je w styczniu). Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu stopniowo zmniejszałoby zależność od kilku spółek, sektora chipów i dolara (ok. 30% portfela w USD)."
+   "tytul": "Nowy limit IKE i start OKI",
+   "tekst": "Od dziś obowiązuje nowy roczny limit wpłat na IKE i rusza OKI. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu stopniowo zmniejszałoby zależność od kilku spółek, sektora chipów i dolara (ok. 30% portfela w USD)."
   }
  ],
  "wydarzenia": [
   {
-   "data": "2026-12-31",
-   "tekst": "Ostatni dzień na wpłaty na IKE w limicie za 2026 r.; Broadcom wypłaca dywidendę 0,72 USD na akcję"
+   "data": "2027-01-03",
+   "tekst": "Nvidia: termin odpowiedzi rady nadzorczej na pytania senatora Bookera w sprawie przywrócenia Jensena Huanga"
   },
   {
-   "data": "2027-01-01",
-   "tekst": "Ustawa o kontroli eksportu chipów wchodzi w życie; startuje OKI (Pekao uruchamia je na początku stycznia); nowy roczny limit wpłat na IKE"
+   "data": "2027-01-04",
+   "tekst": "Pierwsza sesja w USA w 2027 r. i pierwsza po wejściu w życie ustawy chipowej"
   },
   {
    "data": "2027-01-05",
@@ -83,7 +83,7 @@
   },
   {
    "data": "2027-01-28",
-   "tekst": "SanDisk: wyniki za II kwartał roku obrotowego 2027 (koniec stycznia, data niepotwierdzona)"
+   "tekst": "SanDisk: wyniki za II kwartał roku obrotowego 2027 (szacunkowo po sesji, data niepotwierdzona)"
   },
   {
    "data": "2027-01-29",

@@ -2,73 +2,43 @@
  "rows": [
   {
    "data": "2026-12-31",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "VanEck ujawnia 6 akcji do obserwowania na 2027",
-   "streszczenie": "",
-   "zrodlo": "BeInCrypto",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IY2Q2NTRnSDV3VjZXQlQxanZQMEtLVzQzMFlhVjlwQi1acXRGVFM0N2NxbWktdGdXU0poLUwtS2dmSF9KV2FRcXJCUUhGTTdOX2dHdzNkeTV1ZzFNTVY3d3ZweFAyeG5CN2JJUy1XNlY?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-31",
    "ticker": "DIA",
    "spolka": "Diagnostyka",
-   "tytul": "Diagnostyka utworzyła 133,96 mln zł rezerwy na poczet zobowiązań podatkowych",
-   "streszczenie": "",
+   "tytul": "Diagnostyka tworzy ok. 134 mln zł rezerwy po kontroli skarbowej",
+   "streszczenie": "Urząd celno-skarbowy zakwestionował niepobranie podatku u źródła od dywidend wypłaconych byłemu udziałowcowi w 2021 r.; spółka obejmuje rezerwą także lata 2022–2024. Zarząd nie zgadza się z ustaleniami i zapowiada spór przed sądem administracyjnym, ale rezerwa obciąży wynik za 2026 r.",
    "zrodlo": "Inwestycje.pl",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzdYOE9ZS0toR29lb1JNRlJhcXpMM0hoVnRCY1d1eDN3Y1MyMVYyVUZjeE95M2NXcHcybkxFTVJUZUNfT2lUbmZQMmR0R3RFdkluZHAwSmZoSU1ZczJoSC1TVU8wQ1BpM2RYM0d1T25faEFYVTVmZnlWUE9iNHRjWExjRk9HaVBpM0JNQjlnUEZKV2ZhWHpjMng3SklfQjFkak15UE1JcjM?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-31",
-   "ticker": "DIA",
-   "spolka": "Diagnostyka",
-   "tytul": "Voxel zwiększa zyski i stawia na rozwój diagnostyki. Analitycy wyceniają akcje nawet na 184,10 zł",
-   "streszczenie": "",
-   "zrodlo": "Inwestycje.pl",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVBXYU1oS2l3Mm83bTZXWDBMbFV6b0hlYmE0bGlIUmVoWjhqVG9zRjRRTmdQNXNfOVZkUlFHalUxZFVPRFUyaUh6LVVmMVdYSWZENFE2LUMxSlUybW1LcnhjMGwtbnE5ZGpfMndKOFFlM21QcTlQOUNFb0dNcjk0UGlYWWhVTzQ0U2kwaFdYYjE5QWZfYkR6NWFMMk9zTlhfQ1JVWFRaNTNQNERUQTBCVlJIYS1CQjdBa0ZUZi1UZGhuRkE?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "negatywna"
   },
   {
    "data": "2026-12-31",
    "ticker": "ANT",
    "spolka": "Anthropic",
-   "tytul": "Dlaczego akcje Anthropic spadają dzisiaj? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDVYVXZDcHhRYXpPYmRPTzlwSnF2dWNRb1daQXN5MGtiSzl2cEZPU2pQMXpGdkNpZUJkVlpncDQ3N01mWWs4WVRPQ0RKcnpzUkZXLXlKZm5UU0g1XzVlRDN2SVZyRlhjcmk5RlBReUtuRkFUeS1Zd3pIb0Z0dXhDSUxMcTN1NVE5UkljcUxLNWR5bWlENUZ4TWlkMlVjWHZkbmk0?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-31",
-   "ticker": "ANT",
-   "spolka": "Anthropic",
-   "tytul": "Akcje Anthropic tracą 144 mld USD w związku ze skandalem prywatności Claude",
-   "streszczenie": "",
+   "tytul": "Anthropic pod presją po aferze z ukrytym testem śledzenia w Claude Desktop",
+   "streszczenie": "Po wykryciu ukrytego testu śledzenia urządzeń w aplikacji Claude Desktop Anthropic przerwał eksperyment i obiecał usunąć zebrane dane, a część użytkowników anulowała subskrypcje. Kurs spadł na sesji 29.12 o ok. 2,5%, a wartość rynkowa spółki jest wyraźnie niższa niż na grudniowym szczycie.",
    "zrodlo": "BeInCrypto",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHBSXy1GWkMtVE9LS3lEMmpBLVBFWENmOVVhZVN3ZGtxeTlaRkZKRGJDSFVxbk1ONlpWblJsVlZxd2lhcm1FVzE0d1pta1VMbE93WGJnZTZNMGRTRExoVVV5Uk04QnNESE5jb2I5MWZSWEhwR0c0Z0o3NmRQWFhCZmhFUjFPX1RqbktubzkyUQ?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "negatywna"
   },
   {
    "data": "2026-12-31",
    "ticker": "NVDA",
    "spolka": "Nvidia",
-   "tytul": "Akcje Nvidia kończą najgorszy rok od 2022 z ostrzeżeniem 95 USD",
-   "streszczenie": "",
+   "tytul": "Nvidia kończy najsłabszy rok od 2022 r.",
+   "streszczenie": "Nvidia kończy 2026 r. ok. 25% poniżej kursu z końca 2025 r., a ciążą jej zawirowania wokół prezesa Jensena Huanga, obniżka ratingu przez S&P do AA- i nowe ograniczenia eksportu chipów od 1 stycznia. Senator Cory Booker dał radzie nadzorczej czas do 3 stycznia na wyjaśnienia w sprawie przywrócenia Huanga.",
    "zrodlo": "BeInCrypto",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3dlNyTW5QdTEtdENfVFNIeVBpQ3RSMmIxVGJ0UWQyZUZpZ04zWDJHVmkyUGx6TWtyS29Qb1otVV9PdFJZMGE2OU9UZFZqdC1tZFNGTWNxNDFkVGx4cmFyaThoMVpGYnY3NGVyRVp3bS1HeVU?oc=5",
-   "wydzwiek": "neutralna"
+   "wydzwiek": "negatywna"
   },
   {
    "data": "2026-12-31",
-   "ticker": "DIG",
-   "spolka": "Digital Network",
-   "tytul": "Najlepsze spółki warszawskiej giełdy 2026 r. Sprawdź zwycięzców 21 kategorii",
-   "streszczenie": "",
-   "zrodlo": "Business Insider Polska",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcHFwNXo3S3NwZ1BSeG1TSy1VeDU0amk4ZDA0d2pwbTRpX04zWDJkSHlwVHY0SG5mTkxQLUc1QTl4dUJRWS1TRHVIVkp0ZV96cFZxUWY5T3pyQmpreW5wYlEzZEcxaER1TGJZMkRJVWczSUZsZk9UbGlxYmxVOWp4OHBiN1FocENOTXJhaXY5TFowMVNRaHRjamEtQk40QmFReXhTZm1GS0JyOFN4VW1LN0pSbkRrRzQ?oc=5",
-   "wydzwiek": "neutralna"
+   "ticker": "ANT",
+   "spolka": "Anthropic",
+   "tytul": "Musk: Tesla podpisała długoterminową umowę z Anthropic",
+   "streszczenie": "Elon Musk napisał, że Tesla zawarła z Anthropic długoterminową umowę na korzystanie z jego modeli; żadna ze spółek nie podała warunków ani wartości. Na sesji 30.12 kurs wzrósł o ok. 2%, do 153,37 USD, a 5 stycznia wygasa kolejny lock-up (do ok. 303 mln akcji).",
+   "zrodlo": "FinanceFeeds",
+   "url": "https://financefeeds.com/anthropic-ant-stock-153-thursday-musk-tesla-deal-bull-165-bear-138/",
+   "wydzwiek": "pozytywna"
   },
   {
    "data": "2026-12-30",
@@ -121,76 +91,6 @@
    "wydzwiek": "neutralna"
   },
   {
-   "data": "2026-12-30",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Bank Polska Kasa Opieki (Pekao) [PEO] – wiadomości",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDRhUUl4SGR2RzZrMnNlUGtRVldUWEtHUjdMM0ljbDJVeHctUzBjaEM4dWNVYmxINVYwS05UQnJmUlFwanBrNzJyNW5mV0x2TmNtcERVSktzU2IyMkpWSEdRVVFLRmwzbGR6MTdfMUwzUzFrQkdPd2NtbEJiZ2lrRHc5ZDA5Zw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-30",
-   "ticker": "PEO",
-   "spolka": "Pekao",
-   "tytul": "Bank Pekao przygotował nowe oferty - OKI odmienią sposoby oszczędzania i inwestowania",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDZnc3VjM3NCcXUzenlEMkp6QzA3TzJybUNMWGxNdjRmMFN0LXZCcmtiTU82N2U2NmcwMktuSkV5YVRPT25HWFdSTFktYko0Q3J5WC0xbHRjX0lqb3hRUHdJTklWakpqMzdXVk1LYmxMR1VVTGd5SUgzS1JUQkhWZUJvWkttUnlOTmh2ZXVnXzhHY2RKSmxob0lWYzRnczY5RTJiNmIxQjAtTDgxWEE?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-30",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "Dlaczego akcje SK Hynix rosną? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGRmUW15aGpxTnlaejJ2cGFER0xON0E5dUxDemloUmJBRHJIN0RfTzY3Y2pNdmFKdVYxSUtpQmRxdUh4TUktOXJGZHpEWDF2M2NLQmdvNXdTMm1iUFJpOFhWVzhUUFFZaHFjOGtWNjdyTVY4Vnc5Rm5mc0NEZUZWaFd1SFREeUI2QTYtZGVWSnoxMTM2?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-30",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Zbrojenia, AI i kupowanie przyszłości. Najlepsze akcje z GPW dały zarobić po kilkaset procent",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOakpqVEU2cU5TUFBuS0ttaTZXRWR3NklFRm9LaWw1a0YyUzdSNFNiTXZreG5FQzNhS3FGSDh3dTU0cVdDUkpnY3VmUzA0cGpWbFNLQVZNQVNmS2NvTWF4eXNPTmFsREgybE81c1BzbFI3MVhNVlVWek8xS0FUQzVvTVB6SHhDelQ0QkF5bVBXTFZaRHQ5WGJ5bUp2bVR5eU1pVS04VjJaY0R5ckVpamdXLURSTFl1OHhs?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-30",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Syn2bio (S2B) - Notowania - kurs i sesje",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvdThLaWRXeFBGdVJlWG9WYkJZWUx2a2xRT0VYN0hiaXViMTRleGFzeDNMWnhsWEQ2ajVGWVd3TUtUN21OejVMU0JOUDRObFRLOWpIemFRLVZDY1VKTDdsSG1aUVg?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-30",
-   "ticker": "S2B",
-   "spolka": "Syn2bio",
-   "tytul": "Ponad 21 mld zł transakcji kapitałowych. Czy na GPW wraca rynek IPO?",
-   "streszczenie": "",
-   "zrodlo": "Inwestycje.pl",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3VVNG85T194SkdLeWxaUERNQlB0QTBGUTZxZW1rcTdxUFAtaXFjbXdCLTV6V3J2M19mNFdmOS1JQWt2eFRzdmJNaTYtNEl0YkEtZE1HeFNCMEJyUVNvOUtSZVdVakMxVzVDeG1EaTROS2t6XzUwazFubjczMkhxZUk2OWJIVmFvS1hZNUpnWTNrQnJSNmZmMzUtY1g?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-30",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "SK Hynix wyda 7 mld USD na maszyny ASML. Walka o rynek chipów AI przyspiesza",
-   "streszczenie": "",
-   "zrodlo": "Puls Biznesu",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2FVWVE0dmdYTXZmM1RHX25KdnI1TnE0dm5XNk84bjhUNTlHOV9xelQ0UkgtQ2FoZEJOdldZWXlsVVd5UnFZS3d5MThkeGhERksxTEFKN0YtRGgyWHVaak5zdHVuX1JwRnZ0MXNDbHNldW5GODFFdjltb3JNNGRhMEVwQlpGWkFXeW1pUWVKRVNkdnlRbHN3eDlVOEE4UG92NWdZ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
    "data": "2026-12-29",
    "ticker": "PEO",
    "spolka": "Pekao",
@@ -239,116 +139,6 @@
    "zrodlo": "Gotrade",
    "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
    "wydzwiek": "negatywna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "ANT",
-   "spolka": "Anthropic",
-   "tytul": "Dlaczego akcje Anthropic rosną dzisiaj? Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1lvTDZ3NElsZjdYOTFCRkhwZUNFbHQ5RlQyX3BwRXFNR1ZoVndXMUVyVk1Jdm1lVmhSNzJFcmdUY3NDZUlzSGFzaXNiRlktTnBVWl9Kb3pJRTN1TzJxU19QUkZVQ2lhOVQtWFR0LUs4bm5ZVl8ycUE3Y3prR0xjREtXYkpoOGJ6V0tHRVhwcVlBMG1RLXYxbWRzQjNCSmlH?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "ANT",
-   "spolka": "Anthropic",
-   "tytul": "Użytkownicy Claude’a odwołują subskrypcje ze złości, ale inwestorzy Anthropic nie sprzedają",
-   "streszczenie": "",
-   "zrodlo": "BeInCrypto",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRGlHbmxJQ2pUSm5IaHNXRXFWYmdMMEZLbGtEN1BuT040ZXFBeWI0VjB3bEJjdHduWWM0eVZ6UDZIb1VHZG45NDZVRWpTVFBsZDk2VlFmZXRXVEJUUHIwYTZVLS1uOFRZOWpiNzFuMDZJbWtkQ0luT19OTG9WUXBZQnNfVTJzWnh6OGc?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Asbis, PKO BP, PGE, Azoty i CI Games - analiza gigantów GPW. Analitycy mają powody do optymizmu? Kto zaskoczy w 2027 roku?",
-   "streszczenie": "",
-   "zrodlo": "Comparic.pl",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHpORzJFR2lyVXJIalV6ZE94c1A1T0FqZHd4bkJzeUtfYmZFNHV4VDZ6VFhPUlBBajFXbXVUU2Qya0Z2d2pYemxSUXVXSUdHZFVLUGVRWGZpQlpmODdIUE5DcmJ3X0dZNWFUaUotZlczVng4Q3ZGSHJwM3pIQ3I4NldwR1c1XzNZVHMyY2lyTlM1bmdsejVDZkFEczRPRUlDOERCeWpxUjMzSmw0SGkwMGM5ZlVlblVGeGR1WTBBN0o1M3otcUg4bWVXeERKYTVq?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "ASB",
-   "spolka": "Asbis",
-   "tytul": "Hiperskalerzy AI - Prognozowane nakłady 2027",
-   "streszczenie": "",
-   "zrodlo": "Bankier.pl",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80dHdRVmd3VTV1c0EyVjJZVUZ3dHU4S1lLX3hJQURYSjJQcE9GUFprU24zTXE1M09PWDRQc0hWVTQ5SHQxX3ltQXJvS2V3czZYX2k4?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Czego oczekiwać od akcji spółek technologicznych w 2027 roku?",
-   "streszczenie": "",
-   "zrodlo": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBubk5jazBsMXgyRFZtWGxPUk4wNXFEWFdJTkFFekxLREk4aTF5cmhNa1FGT2FkRkljRTFKLTFyZTRlSlp4XzM2ZGIzNFR5OGdpcmlHZFdyaF9qZG5yT0FLbk95MTRDQQ?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "DIA",
-   "spolka": "Diagnostyka",
-   "tytul": "Diagnostyka [DIA] – profil spółki",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CTFFEZ0lucU1Saks3NHlKVXIwcW5BcXNlUjBSUEhlNFdUUkVGdmsyWHo4X01SZlBjX29ueEFIOHF5NzlBdUZQV3hkX183WDlrX2RVUHJQeEVnTE5SbmNFcTV5anNXZw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "ASML",
-   "spolka": "ASML",
-   "tytul": "Wykres S&P 500 Was okłamuje! Po czym naprawdę poznam bessę?",
-   "streszczenie": "",
-   "zrodlo": "DNA Rynków",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVDZYa0JMcXRURlZYa0xNRmExVjZ5UW94b0lTTWdINnZITjJ2ZFY3VEI4YTdHc0lRcGxlenBrMk1zaGJlQjhaSFJfZFBSeURlZHJoZ0kxMlN0aDZZazB4OUhlekY4UUs4SFZLbWItQjh5TkJzdE9GbDdxZ2k2ODQyWTg0eFo?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "DIG",
-   "spolka": "Digital Network",
-   "tytul": "Grenevia SA",
-   "streszczenie": "",
-   "zrodlo": "Strefa Inwestorów",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xMGRlbjIxb1FpVFlHYm5UQkpGTVpHUEtRX05zSFZDcnR4ZGx0ZnQ4eTB3Qkp0amZ5LWlldHdvRHYwN2c2M0toS3pYU2l2SE1udDROTW5wNlBBbC1ocV9ycFl0TkhRZmwzTHBLSg?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "MU",
-   "spolka": "Micron",
-   "tytul": "Dlaczego we wtorek spadają akcje Micron?",
-   "streszczenie": "",
-   "zrodlo": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlazcxWFo5ZXRnLXh2ZjdSWEtUYzZmWEtrVkYxdEtKZUhEWmJvUjlKZlBEMzFZRzRMY2IxQ2VFeFdQT19BeGxrMGJwcldjcGxIemV2eHctNFJCT1ExMkdHbGR4LU1Gdw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "SanDisk (SNDK.US): akcje, notowania i kurs",
-   "streszczenie": "",
-   "zrodlo": "XTB.com",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53cTl3NTROanBZbzRHLV9keW9tSzdaTE9LbmVDbV9YOU5BUW54ajRkSnNHc09fRURsWUxiSUlkSlEwMDdwS045eEVLRWI?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-29",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "Taka cena już nie wróci! InvestingPro w promocji za mniej niż 1 zł dziennie Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSU5JLVpFb2tUZFVMa1A2QkpLR1ZJMkFhaGNxOFpmNWpRcHhHczRxUW5EMXp2bHJGNG8wbHhxRWxSa3pNS1VsRWtPRlpYUU5Nc0dvbVVTNERaZkk1dm15cE5kbEE1TEhVaGt6Zll3Mk80QXQ3TDk2QXE4RF9NSDlxcDZqUUNYcVRIZVRTcjhfYjhZMnpvX185NXgwUHdZMEVVY05ZUW8tZU41MWZ5NnVoMFlBYkVmb2pNdExYeW9vUFVYaDJCWnhnUmpB?oc=5",
-   "wydzwiek": "neutralna"
   },
   {
    "data": "2026-12-28",
