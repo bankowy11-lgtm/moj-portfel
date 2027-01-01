@@ -1,15 +1,15 @@
 {
- "aktualizacja": "2026-12-31T23:38+01:00",
+ "aktualizacja": "2027-01-01T03:06+01:00",
  "rows": [
   {
    "ticker": "ANT",
    "nazwa": "Anthropic",
-   "cena": 144.7,
+   "cena": 153.37,
    "waluta": "USD",
-   "zmiana_1d_pct": -5.65,
+   "zmiana_1d_pct": 2.02,
    "uwagi": "",
    "yahoo": "ANT",
-   "data_kursu": "2026-12-31"
+   "data_kursu": "2026-12-30"
   },
   {
    "ticker": "GOEV",
@@ -33,12 +33,12 @@
   {
    "ticker": "ASML",
    "nazwa": "ASML",
-   "cena": 1290.2,
+   "cena": 1294.6,
    "waluta": "EUR",
-   "zmiana_1d_pct": -0.34,
+   "zmiana_1d_pct": -0.2,
    "uwagi": "",
    "yahoo": "ASML.AS",
-   "data_kursu": "2026-12-31"
+   "data_kursu": "2026-12-30"
   },
   {
    "ticker": "ASB",
@@ -53,12 +53,12 @@
   {
    "ticker": "AVGO",
    "nazwa": "Broadcom",
-   "cena": 386.85,
+   "cena": 393.69,
    "waluta": "USD",
-   "zmiana_1d_pct": -1.74,
+   "zmiana_1d_pct": -1.08,
    "uwagi": "",
    "yahoo": "AVGO",
-   "data_kursu": "2026-12-31"
+   "data_kursu": "2026-12-30"
   },
   {
    "ticker": "DIA",
@@ -83,20 +83,20 @@
   {
    "ticker": "MU",
    "nazwa": "Micron",
-   "cena": 680.03,
+   "cena": 698.22,
    "waluta": "USD",
-   "zmiana_1d_pct": -2.61,
+   "zmiana_1d_pct": -1.98,
    "uwagi": "",
    "yahoo": "MU",
-   "data_kursu": "2026-12-31"
+   "data_kursu": "2026-12-30"
   },
   {
    "ticker": "NVDA",
    "nazwa": "Nvidia",
    "cena": 134.85,
    "waluta": "USD",
-   "zmiana_1d_pct": -1.33,
-   "uwagi": "",
+   "zmiana_1d_pct": null,
+   "uwagi": "kurs nieaktualny",
    "yahoo": "NVDA",
    "data_kursu": "2026-12-31"
   },
@@ -112,12 +112,12 @@
   {
    "ticker": "SNDK",
    "nazwa": "SanDisk",
-   "cena": 83.77,
+   "cena": 85.55,
    "waluta": "USD",
-   "zmiana_1d_pct": -2.08,
+   "zmiana_1d_pct": -1.12,
    "uwagi": "",
    "yahoo": "SNDK",
-   "data_kursu": "2026-12-31"
+   "data_kursu": "2026-12-30"
   },
   {
    "ticker": "S2B",
