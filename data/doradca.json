@@ -1,51 +1,51 @@
 {
- "data": "2027-01-01",
- "skrot": "Portfel jest wart ok. 139,6 tys. zł (ceny z 30.12, kursy NBP z 31.12), ok. 15,2% powyżej kosztu, czyli ok. 18,4 tys. zł zysku na papierze. Od dziś obowiązuje ustawa chipowa, a pierwsza sesja w USA (4.01) pokaże jej wpływ na ok. 35% portfela w półprzewodnikach.",
+ "data": "2027-01-02",
+ "skrot": "Portfel jest wart ok. 138,7 tys. zł (ceny USA z 31.12, GPW z 30.12, kursy NBP z 31.12), ok. 14,5% powyżej kosztu, czyli ok. 17,5 tys. zł zysku na papierze. Poniedziałkowa sesja w USA (4.01) jako pierwsza pokaże reakcję na ustawę chipową, a dzień później wygasa kolejny lock-up Anthropic.",
  "punkty": [
   {
    "typ": "r",
-   "tytul": "Ustawa chipowa już obowiązuje",
-   "tekst": "Od 1 stycznia działają nowe ograniczenia eksportu zaawansowanych chipów do Chin. Rynek w USA jest dziś zamknięty, więc reakcję na ok. 49 tys. zł w półprzewodnikach zobaczymy dopiero na sesji 4 stycznia."
+   "tytul": "Pierwsza sesja pod ustawą chipową",
+   "tekst": "Ustawa wymaga licencji na zaawansowane chipy dla odbiorców powiązanych z Chinami i zakazuje tam sprzedaży układów Blackwell. Rynek w USA oceni ją dopiero 4 stycznia, a dotyczy to ok. 35% portfela (ok. 48,8 tys. zł) w półprzewodnikach."
   },
   {
    "typ": "r",
-   "tytul": "Półprzewodniki to ok. 35% portfela",
-   "tekst": "Nvidia, ASML, Broadcom, Micron i SanDisk ważą razem ok. 49,3 tys. zł i zwykle poruszają się razem. Na sesji 30.12 Micron stracił ok. 2%, a SanDisk i Broadcom po ok. 1%."
-  },
-  {
-   "typ": "r",
-   "tytul": "Pamięci i Nvidia ciągną w dół",
-   "tekst": "SanDisk (ok. −55%), Nvidia (ok. −23%) i Micron (ok. −26%) dają razem ok. 13,5 tys. zł straty na papierze. W Nvidii do presji eksportowej dochodzą pytania o ład korporacyjny: obniżka ratingu przez S&P i termin 3.01 na wyjaśnienia dla senatora Bookera."
+   "tytul": "Pamięci i Nvidia pod kreską",
+   "tekst": "SanDisk (ok. −56%), Micron (ok. −28%) i Nvidia (ok. −23%) dają razem ok. 13,8 tys. zł straty na papierze. W ostatniej sesji roku wszystkie trzy spadły o 1,3–2,6%."
   },
   {
    "typ": "r",
    "tytul": "Pięć nazw to ok. 69% portfela",
-   "tekst": "Digital Network (ok. 19,5%), Synektik z Syn2bio (ok. 18,9%), ASML (ok. 10,5%), Asbis (ok. 10,2%) i Nvidia (ok. 10,1%) decydują o wyniku całości. Dwie pierwsze pozycje wyraźnie przekraczają typowy limit 10–15% na jedną spółkę."
+   "tekst": "Digital Network (ok. 19,6%), Synektik z Syn2bio (ok. 19,0%), ASML (ok. 10,5%), Asbis (ok. 10,2%) i Nvidia (ok. 10,2%) decydują o wyniku całości. Dwie pierwsze pozycje wyraźnie przekraczają typowy limit 10–15% na jedną spółkę."
+  },
+  {
+   "typ": "r",
+   "tytul": "Wartość cofa się od szczytu",
+   "tekst": "Od rekordowych ok. 141,1 tys. zł z 29 grudnia portfel stracił ok. 2,4 tys. zł (ok. −1,7%), głównie przez spółki chipowe i Anthropic, który 31.12 spadł o ok. 5,7%."
   },
   {
    "typ": "p",
    "tytul": "Polskie spółki niosą wynik",
-   "tekst": "Asbis (ok. +179%), Digital Network (ok. +46%) oraz Synektik z Syn2bio (ok. +47% łącznie) dają ok. 26 tys. zł zysku – więcej niż cały portfel. Złotówkowe pozycje to ok. 59% wartości."
+   "tekst": "Asbis (ok. +179%), Digital Network (ok. +46%) oraz Synektik z Syn2bio (ok. +47% łącznie) dają ok. 26 tys. zł zysku – więcej niż cały portfel. Pozycje w złotych to ok. 60% wartości, co ogranicza ryzyko walutowe."
   },
   {
    "typ": "p",
    "tytul": "Dywidenda Synektiku w drodze",
-   "tekst": "Zarząd rekomenduje rekordowe 12 zł na akcję, co przy obecnym kursie daje ok. 3,5% stopy dywidendy. Walne zgromadzenie zdecyduje 22 stycznia, a wypłata planowana jest na 4 lutego."
+   "tekst": "Zarząd rekomenduje 12 zł na akcję (ok. 3,5% przy obecnym kursie, ok. 780 zł dla tej pozycji). Walne zgromadzenie zdecyduje 22 stycznia, a wypłata planowana jest na 4 lutego."
   },
   {
    "typ": "i",
-   "tytul": "Rezerwa podatkowa Diagnostyki",
-   "tekst": "Spółka tworzy ok. 134 mln zł rezerwy po kontroli skarbowej dotyczącej podatku od dywidend z lat 2021–2024 i zapowiada spór w sądzie. Pozycja jest mała (ok. 1,3% portfela, ok. −9%), ale warto sprawdzić, czy teza inwestycyjna nadal się broni."
+   "tytul": "Anthropic: podaż akcji i polityka",
+   "tekst": "Pozycja (ok. 5,1% portfela) ma ok. 35% zysku. 5 i 19 stycznia oraz 2 lutego wygasają kolejne lock-upy, a na 9 lutego wstępnie zaplanowano przesłuchanie prezesa w Kongresie, co może zwiększać wahania kursu."
   },
   {
    "typ": "i",
-   "tytul": "Anthropic między lock-upem a newsami",
-   "tekst": "Pozycja (ok. 5,3% portfela) ma ok. 43% zysku. Kurs rósł po wpisie Muska o umowie z Teslą i tracił po aferze z testem śledzenia w Claude Desktop, a 5 stycznia wygasa lock-up na do ok. 303 mln akcji, co może zwiększyć wahania."
+   "tytul": "Diagnostyka: sprawdzić tezę",
+   "tekst": "Spółka tworzy ok. 134 mln zł rezerwy po kontroli skarbowej i zapowiada spór w sądzie. Pozycja jest mała (ok. 1,3% portfela, ok. −9%), ale warto sprawdzić, czy pierwotny powód inwestycji nadal jest aktualny."
   },
   {
    "typ": "i",
-   "tytul": "Nowy limit IKE i start OKI",
-   "tekst": "Od dziś obowiązuje nowy roczny limit wpłat na IKE i rusza OKI. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu stopniowo zmniejszałoby zależność od kilku spółek, sektora chipów i dolara (ok. 30% portfela w USD)."
+   "tytul": "Nowy limit IKE jako narzędzie",
+   "tekst": "Od 1 stycznia obowiązuje nowy roczny limit wpłat na IKE. Kierowanie nowych wpłat do szerokiego ETF-u jako trzonu stopniowo zmniejszałoby zależność od kilku spółek, sektora chipów i dolara (ok. 30% portfela w USD)."
   }
  ],
  "wydarzenia": [
@@ -96,6 +96,10 @@
   {
    "data": "2027-02-04",
    "tekst": "Synektik: planowana wypłata dywidendy 12 zł na akcję"
+  },
+  {
+   "data": "2027-02-09",
+   "tekst": "Anthropic: wstępnie zaplanowane przesłuchanie prezesa Dario Amodeia przed komisją Izby Reprezentantów"
   }
  ]
 }
