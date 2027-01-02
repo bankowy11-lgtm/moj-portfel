@@ -301,6 +301,26 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-30",
+   "ticker": "ASB",
+   "spolka": "Asbis",
+   "tytul": "ASBISc Enterprises PLC (ASB) – notowania i pełny przegląd spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhNGh0VUQ4cXpFSjFocHk2ZGI1TEk1elUweURMMjlxMTNSbkZmZ29oQkZHNi00dEZ6Q2YxcUtxQzZkMnZ2UjVRdmlIcTh5U05XTzdnYVF2T0dzcVJZWjY4TGdxbHo1eVF2LXBB?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
+   "data": "2026-12-30",
+   "ticker": "DIA",
+   "spolka": "Diagnostyka",
+   "tytul": "Diagnostyka (DIA) – notowania i pełny przegląd spółki",
+   "streszczenie": "",
+   "zrodlo": "Parkiet.com",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PTUdvTlJiSWxDdFpGMU1SZ0RYTGVyRXlyRHF1QXNvLVEzaE5Zemx3Vi1hNUs5cnlxUTFRVU8yZ0FOZVNOSTRlU3hjcTdoRmVIZXF3NkdqczBZVDA2?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-29",
    "ticker": "PEO",
    "spolka": "Pekao",
@@ -681,6 +701,16 @@
    "wydzwiek": "neutralna"
   },
   {
+   "data": "2026-12-28",
+   "ticker": "MU",
+   "spolka": "Micron",
+   "tytul": "Wyścig o układy AI zaostrza się. SK Hynix przyspiesza produkcję pamięci HBM4E. Samsung i Micron zwiększają presję",
+   "streszczenie": "",
+   "zrodlo": "Puls Biznesu",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3JUVG9aejA5UTJsaG1CRFpBWHFvblJvWWM4RWFuX1VmNWl4SThYTzBQanFseURVbGZzdjEyYmwxRENXbFhINXJtUlJUN2MybEo0WlM2ZG9HWnZENWRwRXkzR0V1MTRDQnF3eGZXUVJPMzlfMnpySDhFWVF5SEQ5Wmdsa1JiSnN6VUpaczUyOW8tM3M2MTduUTdSRUtwWG9pYWhaNldsTFcxTjZ0RTZHTXBGYkRFN3psdVAxTm1PdUlFVzlHV1IzcE83TlVramRyR0lJ?oc=5",
+   "wydzwiek": "neutralna"
+  },
+  {
    "data": "2026-12-27",
    "ticker": "PEO",
    "spolka": "Pekao",
@@ -868,36 +898,6 @@
    "streszczenie": "",
    "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlJVdnhFN0hCYzhjTVh5WFczMDN0b1Rmd1AzSzB0S1hZMUdLOWNKVXliM3JwYkg3dm5oUVBNMGZGQ2VrdHkyYnE5TEs5RTA0aUdhUHdTVWt4aU5XVDFidDJ1dGxKUHRFZ0lnaTRULWI4Z2huSTdfYVF6VXR1ZU1PUl9NZDJsRm9LcjU0U3VHV3lPWWpfOWRvd2k5QmlSVmgwbGtZbkdld0JBS3o4NTlhSHdTdnJlZw?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "AVGO",
-   "spolka": "Broadcom",
-   "tytul": "Dyrektor prawny Broadcom sprzedał akcje za ok. 5,05 mln $ Przez Investing.com",
-   "streszczenie": "",
-   "zrodlo": "Investing.com Polska: Kursy walut, kryptowalut, notowania akcji",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLU5pTDI2MVhpc21mTWpOdXl3Uk9aUlZGb2dROTJwYU1FOG9xVjZ0dC1CazF2cTJ2WmpmSWFYWWRBQWhYOG1tUFBNTmVzUHlCTHZZUkNiNzhiNWF5SzZmVWlQT1lfNGk3RVhtZ2RUQ3lya3V0VHBtcV9mbzUybThHQzBLRHVOWGF5c3dBZzg4MFEwaTFZcmcxQm9QcTdwUWt3aGNzNENWb2U2TjI4QnRwOFNSelp5MVNkanc?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "MU",
-   "spolka": "Micron",
-   "tytul": "Pięć spółek technologicznych na radarze Bank of America. Jedna ma ogromny potencjał",
-   "streszczenie": "",
-   "zrodlo": "Parkiet.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN2FIMUMyTUpZZ19lcVZkS1drR2diS0lZZFdrQzBseHBpZnlPV19fSkNBa01CQ2tIUVByRmpGd0YtdHQ2b2k3blRjbWpsN1ZVQjJrNWJSUzcwV3lfNE1iWi1GNW1FS1R5N0VsOC1yNWZ4UG9hNG5HSXJPVmlSeFBSVFZsX3VBM0d6XzgtbHZnVEVlb2RiZ01FdE1Pejc2cTZtcldPbno0b1h2dVl3NVdsRjM3Mzc5UnhiUGdYRG9ra0V5MWkyZVE?oc=5",
-   "wydzwiek": "neutralna"
-  },
-  {
-   "data": "2026-12-24",
-   "ticker": "SNDK",
-   "spolka": "SanDisk",
-   "tytul": "Najdroższe akcje na świecie: ranking i ceny w zł",
-   "streszczenie": "",
-   "zrodlo": "Rankia Polska",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nX2NwcWNOeHZhc2ptWThnYUNCN2Z4MkpCdWpwbnluSVhDYzRBWW8wV3dZRW9pa1JYVGdDX29scmNXNE9ERy1RM2w3T09MV1ZJWk5tVTdreW14UQ?oc=5",
    "wydzwiek": "neutralna"
   }
  ]
