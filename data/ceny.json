@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2027-01-02T03:12+01:00",
+ "aktualizacja": "2027-01-02T13:21+01:00",
  "rows": [
   {
    "ticker": "ANT",
@@ -35,8 +35,8 @@
    "nazwa": "ASML",
    "cena": 1290.2,
    "waluta": "EUR",
-   "zmiana_1d_pct": -0.34,
-   "uwagi": "",
+   "zmiana_1d_pct": null,
+   "uwagi": "kurs nieaktualny",
    "yahoo": "ASML.AS",
    "data_kursu": "2026-12-31"
   },
@@ -45,8 +45,8 @@
    "nazwa": "Asbis",
    "cena": 167.2,
    "waluta": "PLN",
-   "zmiana_1d_pct": null,
-   "uwagi": "kurs nieaktualny",
+   "zmiana_1d_pct": -0.42,
+   "uwagi": "",
    "yahoo": "ASB.WA",
    "data_kursu": "2026-12-30"
   },
